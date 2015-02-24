@@ -1,3 +1,8 @@
+On this page we will show how to install and setup an ioBroker development environment. Webstorm is used for the main development, maybe Nodeclipse is an alternative IDE. This documentation is like a "cook book" but without explanation about Javascript, NodeJS, HTML5 etc. 
+
+Feel free to extend the following information.
+
+
 ### Download and install Webstorm on Ubuntu 14.04
 
 
