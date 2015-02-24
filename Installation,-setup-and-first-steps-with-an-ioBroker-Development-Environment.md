@@ -7,7 +7,12 @@ Feel free to extend the following information.
 
 Goto the the Webpage from [Jetbrains](https://www.jetbrains.com/webstorm/download/) and download Webstorm for your OS. We will focus on Ubuntu 14.04.
 
-Maybe you have to install Java JDK.
+Maybe you have to install Java JDK:
+
+1. sudo apt-add-repository ppa:webupd8team/java
+1. sudo apt-get update
+1. sudo apt-get install oracle-java8-installer
+
 
 Install NodeJS
 
