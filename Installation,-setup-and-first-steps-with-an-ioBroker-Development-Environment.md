@@ -9,7 +9,6 @@ Goto the the Webpage from [Jetbrains](https://www.jetbrains.com/webstorm/downloa
 Go to the download directory and unzip/untar the 
 
 **Maybe you have to install Java JDK:**
-
 1. sudo apt-add-repository ppa:webupd8team/java
 1. sudo apt-get update
 1. sudo apt-get install oracle-java8-installer
@@ -17,9 +16,12 @@ Go to the download directory and unzip/untar the
 
 **Install NodeJS:**
 1. sudo apt-get install nodejs (don't do a "sudo apt-get install node" because node is not nodejs)
-1. https://www.jetbrains.com/webstorm/download/
+1. Create a alias "node" with the help of "sudo ln -s /usr/bin/nodejs /usr/bin/node"
 
-Don't confuse NodeJS with node.
+
+**Install NodeJS:**
+1. sudo apt-get install npm
+
 
 
 
