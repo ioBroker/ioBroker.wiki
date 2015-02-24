@@ -33,6 +33,8 @@ Go to the download directory and move the file to /opt directory with "mv WebSto
 1. Open a terminal and go to the /opt directory.
 1. Create a new directory "mkdir iobroker" and "cd iobroker"
 1. Install iobroker with "npm install iobroker.js-controller"
+Testrun with "cd  node_modules/iobroker.js-controller/" and "node controller.js"
+Open your Browser with "http://localhost:8081"
 
 
 ### Config Webstorm for running and debugging ioBroker
