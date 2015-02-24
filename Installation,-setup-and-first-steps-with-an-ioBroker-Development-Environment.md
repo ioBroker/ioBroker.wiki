@@ -6,20 +6,23 @@ Feel free to extend the following information.
 ### Download and install Webstorm on Ubuntu 14.04
 
 Goto the the Webpage from [Jetbrains](https://www.jetbrains.com/webstorm/download/) and download Webstorm for your OS. We will focus on Ubuntu 14.04.
-Go to the download directory and unzip/untar the 
+Go to the download directory and move the file to /opt directory with "mv WebStorm-9.0.3.tar.gz /opt/". Unzip/untar it "tar xvzf WebStorm-9.0.3.tar.gz. Open the  "WebStorm-139.1112/bin" and type "./webstorm.sh". Maybe you have to install the Java JDK...
 
-**Maybe you have to install Java JDK:**
+**Install Java JDK:**
+
 1. sudo apt-add-repository ppa:webupd8team/java
 1. sudo apt-get update
 1. sudo apt-get install oracle-java8-installer
 
 
 **Install NodeJS:**
+
 1. sudo apt-get install nodejs (don't do a "sudo apt-get install node" because node is not nodejs)
 1. Create a alias "node" with the help of "sudo ln -s /usr/bin/nodejs /usr/bin/node"
 
 
 **Install NodeJS:**
+
 1. sudo apt-get install npm
 
 
