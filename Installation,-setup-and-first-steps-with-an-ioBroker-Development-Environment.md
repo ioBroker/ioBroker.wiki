@@ -36,7 +36,7 @@ Go to the download directory and move the file to /opt directory with "mv WebSto
 1. Testrun with "cd  node_modules/iobroker.js-controller/" and "node controller.js"
 1. Open your Browser with "http://localhost:8081" you should see the ioBroker welcome screen.
 ![](https://github.com/sthufnagl/iobrokerWiki/blob/master/images/WelcomeScreen.png)
-1. Go to the terminal window and type "<ctrl> + c" to interupt iobroker
+1. Go to the terminal window and type "ctrl + c" to interupt iobroker
 
 
 
