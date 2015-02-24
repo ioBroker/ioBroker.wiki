@@ -18,10 +18,10 @@ Go to the download directory and move the file to /opt directory with "mv WebSto
 **Install NodeJS:**
 
 1. sudo apt-get install nodejs (don't do a "sudo apt-get install node" because node is not nodejs)
-1. Create a alias "node" with the help of "sudo ln -s /usr/bin/nodejs /usr/bin/node"
+1. Create an alias "node" with the help of "sudo ln -s /usr/bin/nodejs /usr/bin/node"
 
 
-**Install NodeJS:**
+**Install NPM:**
 
 1. sudo apt-get install npm
 
@@ -30,7 +30,9 @@ Go to the download directory and move the file to /opt directory with "mv WebSto
 
 ### Download of the newest ioBroker Sourcen and import into a Webstorm Project
 
-
+1. Open a terminal and go to the /opt directory.
+1. Create a new directory "mkdir iobroker" and "cd iobroker"
+1. Install iobroker with "npm install iobroker.js-controller"
 
 
 ### Config Webstorm for running and debugging ioBroker
