@@ -43,8 +43,13 @@ Go to the download directory and move the file to /opt directory with "mv WebSto
 ### Config Webstorm for running and debugging ioBroker
 
 Open Webstorm with "./webstorm.sh" 
-Click File->"New Project from existing files..."
+1. Click File->"New Project from existing files..."
+1. Select the following...
 ![](https://github.com/sthufnagl/iobrokerWiki/blob/master/images/CreateNewProject01.png)
+1. Choose your ioBroker directory...(right mouse click on directory to set the project root)
+![](https://github.com/sthufnagl/iobrokerWiki/blob/master/images/CNP03.png)
+1. Your new Webstormproject should look like this...
+![test](https://github.com/sthufnagl/iobrokerWiki/blob/master/images/NewProject01.png)
 
 
 
