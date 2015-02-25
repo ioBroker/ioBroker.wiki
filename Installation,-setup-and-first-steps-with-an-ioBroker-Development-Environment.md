@@ -51,7 +51,12 @@ Open Webstorm with "./webstorm.sh"
 1. Your new Webstormproject should look like this...
 ![test](https://github.com/sthufnagl/iobrokerWiki/blob/master/images/NewProject01.png)
 
+**Config the ioBroker "run"**
 
+Go to Run->"Edit Configuration..."
+![](https://github.com/sthufnagl/iobrokerWiki/blob/master/images/RC01.png)
+1. Select the "+" and add a NodeJS Config like on the picture below...
+![](https://github.com/sthufnagl/iobrokerWiki/blob/master/images/RC02.png)
 
 
 ### How to start ioBroker from Webstorm
