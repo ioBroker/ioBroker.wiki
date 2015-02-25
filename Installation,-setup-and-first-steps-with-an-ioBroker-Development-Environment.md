@@ -51,11 +51,12 @@ Go to the download directory and move the file to /opt directory with "mv WebSto
 1. Your new Webstormproject should look like this...
 1. ![test](https://github.com/sthufnagl/iobrokerWiki/blob/master/images/NewProject01.png)
 
-**Config the ioBroker "run"**
+
+**Create the "run config" ioBroker**
 
 Go to Run->"Edit Configuration..."
 ![](https://github.com/sthufnagl/iobrokerWiki/blob/master/images/RC01.png)
-1. Select the "+" and add a NodeJS Config like on the picture below...
+Select the "+" and add a NodeJS Config like on the picture below...
 ![](https://github.com/sthufnagl/iobrokerWiki/blob/master/images/RC02.png)
 
 
