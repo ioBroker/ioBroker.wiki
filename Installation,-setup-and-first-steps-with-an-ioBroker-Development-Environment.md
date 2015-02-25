@@ -61,12 +61,17 @@ Select the "+" and add a NodeJS Config like on the picture below...
 ![](https://github.com/sthufnagl/iobrokerWiki/blob/master/images/RunConfigIoBroker.png)
 
 
+
 ### How to start ioBroker from Webstorm
 
-Start ioBroker with selecting...
-![](https://github.com/sthufnagl/iobrokerWiki/blob/master/images/RunIobroker01.png)
-You may ask yourself how to stop ioBroker? Open a Terminal inside Webstorm and type ...
-![](https://github.com/sthufnagl/iobrokerWiki/blob/master/images/TerminalRun01.png)
+1. Start ioBroker with selecting...
+1. ![](https://github.com/sthufnagl/iobrokerWiki/blob/master/images/RunIobroker01.png)
+1. You may ask yourself how to stop ioBroker? Open a Terminal inside Webstorm and type ...
+1. ![](https://github.com/sthufnagl/iobrokerWiki/blob/master/images/TerminalRun01.png)
+
+
+
+
 
 ### How to debug ioBroker from Webstorm
 
