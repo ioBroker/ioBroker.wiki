@@ -52,7 +52,8 @@ Go to the download directory and move the file to /opt directory with "mv WebSto
 1. ![test](https://github.com/sthufnagl/iobrokerWiki/blob/master/images/NewProject01.png)
 
 
-**Create the "run config" ioBroker**
+
+**Create the "Run Configuration" ioBroker**
 
 Go to Run->"Edit Configuration..."
 ![](https://github.com/sthufnagl/iobrokerWiki/blob/master/images/RC01.png)
