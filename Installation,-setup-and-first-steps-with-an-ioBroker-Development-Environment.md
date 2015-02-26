@@ -28,19 +28,19 @@ Go to the download directory and move the file to /opt directory with "mv WebSto
 
 
 
-### Download of the newest ioBroker Sourcen and import into a Webstorm Project
+### Download of the newest ioBroker Sources and import into a Webstorm Project
 
 1. Open a terminal and go to the /opt directory.
-1. Create a new directory "mkdir iobroker" and "cd iobroker"
+1. Create a new directory with "mkdir iobroker" and then call "cd iobroker"
 1. Install iobroker with "npm install iobroker.js-controller"
-1. Testrun with "cd  node_modules/iobroker.js-controller/" and type "chmod +x iobroker" and later "node controller.js"
+1. Test it with "cd  node_modules/iobroker.js-controller/" and type "chmod +x iobroker" and later "node controller.js"
 1. Open your Browser with "http://localhost:8081" you should see the ioBroker welcome screen.
 1. ![](https://github.com/sthufnagl/iobrokerWiki/blob/master/images/WelcomeScreen.png)
 1. Go to the terminal window and type "ctrl + c" to interupt iobroker
 
 
 
-### Config Webstorm for running and debugging ioBroker
+### Config Webstorm to run and debug the ioBroker
 
 1. Open Webstorm with "./webstorm.sh" 
 1. Click File->"New Project from existing files..."
@@ -48,7 +48,7 @@ Go to the download directory and move the file to /opt directory with "mv WebSto
 1. ![](https://github.com/sthufnagl/iobrokerWiki/blob/master/images/CreateNewProject01.png)
 1. Choose your ioBroker directory...(right mouse click on directory to set the project root)
 1. ![](https://github.com/sthufnagl/iobrokerWiki/blob/master/images/CNP03.png)
-1. Your new Webstormproject should look like this...
+1. Your new Webstorm- project should look like this...
 1. ![test](https://github.com/sthufnagl/iobrokerWiki/blob/master/images/NewProject01.png)
 
 
