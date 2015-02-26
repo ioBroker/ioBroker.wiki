@@ -1,11 +1,11 @@
-On this page we will show how to install and setup an ioBroker development environment. Webstorm is used for the main development, maybe Nodeclipse is an alternative IDE. This documentation is like a "cook book" but without explanation about Javascript, NodeJS, HTML5 etc. 
+On this page we will show how to install and setup an ioBroker development environment. WebStorm is used for the main development, maybe Nodeclipse is an alternative IDE. This documentation is like a "cook book" but without explanation about Javascript, NodeJS, HTML5 etc. 
 
 Feel free to extend the following information.
 
 
-### Download and install Webstorm on Ubuntu 14.04
+### Download and install WebStorm on Ubuntu 14.04
 
-Goto the the Webpage from [jetBrains](https://www.jetbrains.com/webstorm/download/) and download Webstorm for your OS. We will focus on Ubuntu 14.04.
+Goto the the Webpage from [jetBrains](https://www.jetbrains.com/webstorm/download/) and download WebStorm for your OS. We will focus on Ubuntu 14.04.
 Go to the download directory and move the file to /opt directory with "mv WebStorm-9.0.3.tar.gz /opt/". Unzip/untar it "tar xvzf WebStorm-9.0.3.tar.gz. Open the  "WebStorm-139.1112/bin" and type "./webstorm.sh". Maybe you have to install the Java JDK...
 
 **Install Java JDK:**
@@ -28,7 +28,7 @@ Go to the download directory and move the file to /opt directory with "mv WebSto
 
 
 
-### Download of the newest ioBroker Sources and import into a Webstorm Project
+### Download of the newest ioBroker Sources and import into a WebStorm Project
 
 1. Open a terminal and go to the /opt directory.
 1. Create a new directory with "mkdir iobroker" and then call "cd iobroker"
@@ -40,15 +40,15 @@ Go to the download directory and move the file to /opt directory with "mv WebSto
 
 
 
-### Config Webstorm to run and debug the ioBroker
+### Config WebStorm to run and debug the ioBroker
 
-1. Open Webstorm with "./webstorm.sh" 
+1. Open WebStorm with "./webstorm.sh" 
 1. Click File->"New Project from existing files..."
 1. Select the following...
 1. ![](https://github.com/sthufnagl/iobrokerWiki/blob/master/images/CreateNewProject01.png)
 1. Choose your ioBroker directory...(right mouse click on directory to set the project root)
 1. ![](https://github.com/sthufnagl/iobrokerWiki/blob/master/images/CNP03.png)
-1. Your new Webstorm- project should look like this...
+1. Your new WebStorm- project should look like this...
 1. ![test](https://github.com/sthufnagl/iobrokerWiki/blob/master/images/NewProject01.png)
 
 
@@ -62,21 +62,21 @@ Select the "+" and add a NodeJS Config like on the picture below...
 
 
 
-### How to start ioBroker from Webstorm
+### How to start ioBroker from WebStorm
 
 1. Start ioBroker with selecting...
 1. ![](https://github.com/sthufnagl/iobrokerWiki/blob/master/images/RunIobroker01.png)
-1. You may ask yourself how to stop ioBroker? Open a Terminal inside Webstorm and type ...
+1. You may ask yourself how to stop ioBroker? Open a Terminal inside WebStorm and type ...
 1. ![](https://github.com/sthufnagl/iobrokerWiki/blob/master/images/TerminalRun01.png)
 
 
 
 
 
-### How to debug ioBroker from Webstorm
+### How to debug ioBroker from WebStorm
 
 
-### How to debug ioBroker Adapter from Webstorm.
+### How to debug ioBroker Adapter from WebStorm.
 
 
 ### How to create the first own Adapter like HMM (Homematic Manager Integration?)
