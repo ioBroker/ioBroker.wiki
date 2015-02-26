@@ -5,7 +5,7 @@ Feel free to extend the following information.
 
 ### Download and install Webstorm on Ubuntu 14.04
 
-Goto the the Webpage from [Jetbrains](https://www.jetbrains.com/webstorm/download/) and download Webstorm for your OS. We will focus on Ubuntu 14.04.
+Goto the the Webpage from [jetBrains](https://www.jetbrains.com/webstorm/download/) and download Webstorm for your OS. We will focus on Ubuntu 14.04.
 Go to the download directory and move the file to /opt directory with "mv WebStorm-9.0.3.tar.gz /opt/". Unzip/untar it "tar xvzf WebStorm-9.0.3.tar.gz. Open the  "WebStorm-139.1112/bin" and type "./webstorm.sh". Maybe you have to install the Java JDK...
 
 **Install Java JDK:**
