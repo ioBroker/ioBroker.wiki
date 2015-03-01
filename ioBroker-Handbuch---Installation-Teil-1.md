@@ -89,9 +89,9 @@ eine ausreichend gro&szlig;e und schnelle micro-SD-Karte (Class 10)</P>
 <P ALIGN=JUSTIFY STYLE="margin-bottom: 0.2cm; page-break-before: always">
 Dann l&auml;dt man das Debian-Wheezy Image f&uuml;r Cubox von Igor
 Pe<FONT FACE="Times New Roman, serif">&#269;</FONT><FONT FACE="Times New Roman, serif">ovnik
-herunter: <A HREF="http://www.igorpecovnik.com/2013/12/24/cubietruck-debian-wheezy-sd-card-image/">CuBox_Wheezy
+herunter: <A HREF="http://www.igorpecovnik.com/2014/08/19/cubox-i-hummingboard-debian-sd-image/">CuBox_Wheezy
 Download</A></FONT></P>
-<P ALIGN=JUSTIFY STYLE="margin-bottom: 0.2cm"><IMG SRC="//SYN_005/home/Eigene%20Dateien/Dokumente/Privat/Haus/Homematic/Manual_0.2.5_html_579b7092.png" NAME="Grafik1" ALIGN=LEFT WIDTH=567 HEIGHT=716 BORDER=0><BR CLEAR=LEFT><BR><BR>
+<P ALIGN=JUSTIFY STYLE="margin-bottom: 0.2cm"><IMG SRC="https://github.com/Homoran/ioBroker_Wiki/blob/master/Igor_Cubietruck.jpg" NAME="Grafik1" ALIGN=LEFT WIDTH=567 HEIGHT=716 BORDER=0><BR CLEAR=LEFT><BR><BR>
 </P>
 <P ALIGN=JUSTIFY STYLE="margin-bottom: 0.2cm"><BR><BR>
 </P>
@@ -101,19 +101,17 @@ Download</A></FONT></P>
 <FONT FACE="Times New Roman, serif">f&uuml;r den BananaPi l&auml;dt
 man nat&uuml;rlich das entsprechende <A HREF="http://www.igorpecovnik.com/2014/09/07/banana-pi-debian-sd-image/">Image</A>
 herunter.</FONT></P>
-<P ALIGN=LEFT STYLE="margin-bottom: 0.2cm"><IMG SRC="//SYN_005/home/Eigene%20Dateien/Dokumente/Privat/Haus/Homematic/Manual_0.2.5_html_m41f0d815.png" NAME="Grafik22" ALIGN=LEFT WIDTH=529 HEIGHT=760 BORDER=0><BR CLEAR=LEFT><BR><BR>
+<P ALIGN=LEFT STYLE="margin-bottom: 0.2cm"><IMG SRC="https://github.com/Homoran/ioBroker_Wiki/blob/master/Igor_BananaPi.jpg" NAME="Grafik22" ALIGN=LEFT WIDTH=529 HEIGHT=760 BORDER=0><BR CLEAR=LEFT><BR><BR>
 </P>
 <P ALIGN=LEFT STYLE="margin-bottom: 0.2cm; page-break-before: always">
-<IMG SRC="//SYN_005/home/Eigene%20Dateien/Dokumente/Privat/Haus/Homematic/Manual_0.2.5_html_m5529ec28.jpg" NAME="Grafik29" ALIGN=LEFT WIDTH=529 HEIGHT=655 BORDER=0><BR CLEAR=LEFT><FONT FACE="Times New Roman, serif">Und
-f&uuml;r den Cubietruck ebenfalls das entsprechende Image.</FONT></P>
-<P ALIGN=LEFT STYLE="margin-bottom: 0.2cm"><BR><BR>
-</P>
-<P ALIGN=JUSTIFY STYLE="margin-bottom: 0.2cm"><BR><BR>
-</P>
-<P ALIGN=JUSTIFY STYLE="margin-bottom: 0.2cm; page-break-before: always">
-<IMG SRC="//SYN_005/home/Eigene%20Dateien/Dokumente/Privat/Haus/Homematic/Manual_0.2.5_html_2f5bc002.png" NAME="Grafik32" ALIGN=LEFT WIDTH=529 HEIGHT=604 BORDER=0><BR CLEAR=LEFT><FONT FACE="Times New Roman, serif">F&uuml;r
+f&uuml;r den Cubietruck ebenfalls das entsprechende Image.</FONT><A HREF="http://www.igorpecovnik.com/2013/12/24/cubietruck-debian-wheezy-sd-card-image/">CuBox_Wheezy
+Download</A></FONT></P>
+<IMG SRC="https://github.com/Homoran/ioBroker_Wiki/blob/master/Igor_Cubox.jpg" NAME="Grafik29" ALIGN=LEFT WIDTH=529 HEIGHT=655 BORDER=0><BR CLEAR=LEFT><FONT FACE="Times New Roman, serif"><BR><BR>Und f&uuml;r
 einen Raspberry Pi oder Raspberry Pi2 findet man das
 Betriebssystem-Image Raspbian <A HREF="http://www.raspberrypi.org/downloads/">hier</A></FONT></P>
+<P ALIGN=LEFT STYLE="margin-bottom: 0.2cm">
+</P>
+<IMG SRC="https://github.com/Homoran/ioBroker_Wiki/blob/master/RaspBian.jpg" NAME="Grafik32" ALIGN=LEFT WIDTH=529 HEIGHT=604 BORDER=0>
 <P ALIGN=JUSTIFY STYLE="margin-bottom: 0.2cm"><BR><BR>
 </P>
 </BODY>
