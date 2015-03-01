@@ -3,9 +3,9 @@
 	<META HTTP-EQUIV="CONTENT-TYPE" CONTENT="text/html; charset=windows-1252">
 	<TITLE></TITLE>
 	<META NAME="GENERATOR" CONTENT="OpenOffice 4.0.1  (Win32)">
-	<META NAME="AUTHOR" CONTENT="Rainer Vomrath">
+	<META NAME="AUTHOR" CONTENT="Homoran">
 	<META NAME="CREATED" CONTENT="20150301;15495716">
-	<META NAME="CHANGEDBY" CONTENT="Rainer Vomrath">
+	<META NAME="CHANGEDBY" CONTENT="Homoran">
 	<META NAME="CHANGED" CONTENT="20150301;15502813">
 </HEAD>
 <BODY LANG="de-DE" DIR="LTR">
@@ -26,7 +26,7 @@ ist eine funktionierende Installation von node.js</P>
 Vorgehen:</P>
 <UL>
 	<LI><P ALIGN=JUSTIFY STYLE="margin-bottom: 0.2cm">Installation von
-	node.js</P>
+	node.js  <A HREF="http://nodejs.org/">http://nodejs.org/</A></P>
 	<LI><P ALIGN=JUSTIFY STYLE="margin-bottom: 0.2cm">Erstellen eines
 	Installationsordners f&uuml;r ioBroker.</P>
 	<LI><P ALIGN=JUSTIFY STYLE="margin-bottom: 0.2cm">Wechsel dorthin
