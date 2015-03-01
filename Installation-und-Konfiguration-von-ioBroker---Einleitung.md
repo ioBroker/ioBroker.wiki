@@ -11,7 +11,6 @@
 	<!--
 		H4.cjk { font-family: "SimSun" }
 		H4.ctl { font-family: "Mangal" }
-		CODE.cjk { font-family: "NSimSun", monospace }
 	-->
 	</STYLE>
 </HEAD>
@@ -1198,33 +1197,5 @@ MySQL oder Graphite.</SPAN></SPAN><B> </B></FONT></FONT></FONT>
 </TABLE>
 <P ALIGN=LEFT STYLE="margin-bottom: 0.2cm; line-height: 100%"><BR><BR>
 </P>
-<P ALIGN=CENTER STYLE="margin-bottom: 0.2cm; page-break-before: always">
-<FONT SIZE=5><B>Installation von ioBroker</B></FONT></P>
-<P ALIGN=CENTER STYLE="margin-bottom: 0.2cm"><FONT SIZE=4>auf
-verschiedenen Systemen</FONT></P>
-<P ALIGN=JUSTIFY STYLE="margin-bottom: 0.2cm"><BR><BR>
-</P>
-<P ALIGN=JUSTIFY STYLE="margin-bottom: 0.2cm"><FONT SIZE=4><B>&Uuml;bersicht:</B></FONT></P>
-<P ALIGN=JUSTIFY STYLE="margin-bottom: 0.2cm">Die Installation von
-ioBroker ist auf verschiedenen Systemen m&ouml;glich.</P>
-<P ALIGN=JUSTIFY STYLE="margin-bottom: 0.2cm">Einzige Voraussetzung
-ist eine funktionierende Installation von node.js</P>
-<P ALIGN=JUSTIFY STYLE="margin-bottom: 0.2cm"><BR><BR>
-</P>
-<P ALIGN=JUSTIFY STYLE="margin-bottom: 0.2cm">Daher ist das &uuml;bliche
-Vorgehen:</P>
-<UL>
-	<LI><P ALIGN=JUSTIFY STYLE="margin-bottom: 0.2cm">Installation von
-	node.js</P>
-	<LI><P ALIGN=JUSTIFY STYLE="margin-bottom: 0.2cm">Erstellen eines
-	Installationsordners f&uuml;r ioBroker.</P>
-	<LI><P ALIGN=JUSTIFY STYLE="margin-bottom: 0.2cm">Wechsel dorthin
-	und Aufruf von <FONT COLOR="#993366"><FONT FACE="Times New Roman, serif"><I><B>npm
-	install iobroker</B></I></FONT></FONT></P>
-</UL>
-<P ALIGN=JUSTIFY STYLE="margin-bottom: 0.2cm"><BR><BR>
-</P>
-<P ALIGN=JUSTIFY STYLE="margin-bottom: 0.2cm"><BR><BR>
-</P>
-<P ALIGN=JUSTIFY STYLE="margin-bottom: 0.2cm"><BR><BR>
-<
+</BODY>
+</HTML>
