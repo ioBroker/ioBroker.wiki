@@ -1,3 +1,4 @@
+[Setup ioBroker](https://github.com/ioBroker/ioBroker/wiki/Installation,-setup-and-first-steps-with-an-ioBroker-Development-Environment)
 * [Download and Install WebStorm](#download-and-install-webstorm-on-ubuntu-1404)
 * [Download ioBroker Sources](#download-of-the-newest-iobroker-sources-and-import-into-a-webstorm-project)
 * [Configure WebStorm](#config-webstorm-to-run-and-debug-the-iobroker)
