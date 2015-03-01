@@ -1198,4 +1198,6 @@ MySQL oder Graphite.</SPAN></SPAN><B> </B></FONT></FONT></FONT>
 <P ALIGN=LEFT STYLE="margin-bottom: 0.2cm; line-height: 100%"><BR><BR>
 </P>
 </BODY>
+[Weiter](https://github.com/ioBroker/ioBroker/wiki/ioBroker-Handbuch---Installation-Teil-1)
+
 </HTML>
