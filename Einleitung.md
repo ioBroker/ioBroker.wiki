@@ -1,96 +1,26 @@
-<HTML>
-<HEAD>
-	<META HTTP-EQUIV="CONTENT-TYPE" CONTENT="text/html; charset=windows-1252">
-	<TITLE></TITLE>
-	<META NAME="GENERATOR" CONTENT="OpenOffice 4.0.1  (Win32)">
-	<META NAME="AUTHOR" CONTENT="Homoran">
-	<META NAME="CREATED" CONTENT="20150301;15495716">
-	<META NAME="CHANGEDBY" CONTENT="Homoran">
-	<META NAME="CHANGED" CONTENT="20150301;15502813">
-	<STYLE TYPE="text/css">
-	<!--
-		H4.cjk { font-family: "SimSun" }
-		H4.ctl { font-family: "Mangal" }
-	-->
-	</STYLE>
-</HEAD>
-<BODY LANG="de-DE" DIR="LTR">
-<P ALIGN=CENTER STYLE="margin-bottom: 0.2cm"><FONT SIZE=6><B>ioBroker</B></FONT></P>
-<P ALIGN=CENTER STYLE="margin-bottom: 0.2cm"><FONT SIZE=5><B>Handbuch</B></FONT></P>
-<P ALIGN=JUSTIFY STYLE="margin-bottom: 0.2cm; font-style: normal; font-weight: normal; line-height: 100%">
-<BR><BR>
-</P>
-<P ALIGN=JUSTIFY STYLE="margin-bottom: 0.2cm; font-style: normal; line-height: 100%">
-<FONT COLOR="#000000"><FONT FACE="Times New Roman, serif"><FONT SIZE=3><B>Allgemeines</B></FONT></FONT></FONT></P>
-<P ALIGN=JUSTIFY STYLE="margin-bottom: 0.2cm; font-style: normal; font-weight: normal; line-height: 100%">
-<FONT COLOR="#000000"><FONT FACE="Times New Roman, serif"><FONT SIZE=3>ioBroker
-ist eine Integrationsplattform f&uuml;r das <I>Internet der&nbsp;Dinge</I>&nbsp;und
-dient als zentraler Server f&uuml;r Smart Home / Building Automation
-/ Assisted Living. ioBroker kann &uuml;ber modulare &quot;Adapter&quot;
-mit diversen Systemen und Ger&auml;ten kommunizieren, dank der
-Tochterprojekte &quot;DashUI&quot; und &quot;ScriptGUI&quot; kann
-ioBroker Visualisierungen mit v&ouml;lliger Gestaltungsfreiheit
-bieten und erm&ouml;glicht die Erstellung von Automatismen/Abl&auml;ufen
-ohne Programmierkenntnisse.</FONT></FONT></FONT></P>
-<P ALIGN=JUSTIFY STYLE="margin-bottom: 0.2cm; line-height: 100%"><FONT COLOR="#000000"><FONT FACE="Times New Roman, serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">ioBroker
-hat das Ziel ein m&ouml;glicher Ersatz f&uuml;r Software wie z.B.
-</SPAN></SPAN></FONT></FONT></FONT><A HREF="http://www.openhab.org/" TARGET="_blank">OpenHAB</A><FONT COLOR="#000000"><SPAN STYLE="text-decoration: none"><FONT FACE="Times New Roman, serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">
-</SPAN></SPAN></FONT></FONT></SPAN></FONT><FONT COLOR="#000000"><FONT FACE="Times New Roman, serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">oder
-</SPAN></SPAN></FONT></FONT></FONT><A HREF="http://thethingsystem.com/" TARGET="_blank">The
-Thing System</A><FONT COLOR="#000000"><SPAN STYLE="text-decoration: none"><FONT FACE="Times New Roman, serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">
-</SPAN></SPAN></FONT></FONT></SPAN></FONT><FONT COLOR="#000000"><FONT FACE="Times New Roman, serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">zu
-sein.</SPAN></SPAN></FONT></FONT></FONT></P>
-<P ALIGN=JUSTIFY STYLE="margin-bottom: 0.2cm; line-height: 100%"><FONT COLOR="#000000"><FONT FACE="Times New Roman, serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">ioBroker
-ist der Nachfolger von &bdquo;</SPAN></SPAN></FONT></FONT></FONT><A HREF="http://ccu.io/">CCU.IO</A><FONT COLOR="#000000"><SPAN STYLE="text-decoration: none"><FONT FACE="Times New Roman, serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">&ldquo;</SPAN></SPAN></FONT></FONT></SPAN></FONT><FONT COLOR="#000000"><FONT FACE="Times New Roman, serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">,
-ein in der deutschen Homematic-Community recht erfolgreiches Projekt.
-ioBroker wird seinen Vorteil auch aus Fehlern in den CCU.IO Konzepten
-ziehen, viele Dinge werden wesentlich besser von Grund auf neu
-angegangen, aber viele Konzepte und viel Code von CCU.IO wird auch
-wiederverwendet werden k&ouml;nnen, alle verf&uuml;gbaren
-CCU.IO-Addons (&quot;yahui&quot;, &quot;DashUI&quot;, &quot;ScriptGUI&quot;,
-...) und alle CCU.IO-Adapter k&ouml;nnen mit vertretbarem Aufwand auf
-ioBroker portiert werden.</SPAN></SPAN></FONT></FONT></FONT></P>
-<H4 CLASS="western" ALIGN=JUSTIFY STYLE="margin-top: 0cm; margin-bottom: 0.2cm; font-style: normal; line-height: 100%">
-<BR><BR>
-</H4>
-<H4 CLASS="western" ALIGN=JUSTIFY STYLE="margin-top: 0cm; margin-bottom: 0.2cm; font-style: normal; line-height: 100%">
-<FONT COLOR="#333333"><FONT FACE="Times New Roman, serif"><FONT SIZE=3><B>Betriebssystem
-und Hardware</B></FONT></FONT></FONT></H4>
-<P STYLE="margin-bottom: 0.2cm; line-height: 100%"><A HREF="https://github.com/iobroker/ioBroker.nodejs/">ioBroker.nodejs</A><FONT COLOR="#000000"><SPAN STYLE="text-decoration: none"><FONT FACE="Times New Roman, serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal"><SPAN STYLE="background: transparent">
-sollte auf jeder Hardware und Betriebssystem laufen, auf dem </SPAN></SPAN></SPAN></FONT></FONT></SPAN></FONT><A HREF="http://nodejs.org/">Node.js</A><FONT COLOR="#000000"><SPAN STYLE="text-decoration: none"><FONT FACE="Times New Roman, serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal"><SPAN STYLE="background: transparent">
-l&auml;uft </SPAN></SPAN></SPAN></FONT></FONT></SPAN></FONT><FONT COLOR="#000000"><FONT FACE="Times New Roman, serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">(ARM,
-x86, Windows, Linux, OSX). </SPAN></SPAN></FONT></FONT></FONT>
-</P>
-<P STYLE="margin-bottom: 0.2cm; font-style: normal; font-weight: normal; line-height: 100%">
-<FONT COLOR="#000000"><FONT FACE="Times New Roman, serif"><FONT SIZE=3>Da
-ioBroker f&uuml;r jede Adapterinstanz einen neuen Node.js-Prozess
-startet, wird das zur Verf&uuml;gung stehende RAM zum limitierenden
-Faktor. Der ben&ouml;tigte Footprint eines einzelnen Adapters liegt
-bei etwa 10-60MB.</FONT></FONT></FONT></P>
-<P STYLE="margin-bottom: 0.2cm; line-height: 100%"><FONT COLOR="#000000"><FONT FACE="Times New Roman, serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Ein
-x86 oder ARM basierendes System wie </SPAN></SPAN></FONT></FONT></FONT><A HREF="http://www.bananapi.org/p/product.html">BananaPi</A><FONT COLOR="#000000"><SPAN STYLE="text-decoration: none"><FONT FACE="Times New Roman, serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal"><SPAN STYLE="background: transparent">
-</SPAN></SPAN></SPAN></FONT></FONT></SPAN></FONT><FONT COLOR="#000000"><FONT FACE="Times New Roman, serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">oder
-</SPAN></SPAN></FONT></FONT></FONT><A HREF="http://www.exp-tech.de/Mainboards/ARM/Cubietruck.html">Cubietruck</A><FONT COLOR="#000000"><SPAN STYLE="text-decoration: none"><FONT FACE="Times New Roman, serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal"><SPAN STYLE="background: transparent">
-mit einem </SPAN></SPAN></SPAN></FONT></FONT></SPAN></FONT><FONT COLOR="#000000"><FONT FACE="Times New Roman, serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Debian
-Linux als Betriebssystem wird empfohlen.</SPAN></SPAN></FONT></FONT></FONT></P>
-<P ALIGN=JUSTIFY STYLE="margin-bottom: 0.2cm; font-style: normal; font-weight: normal; line-height: 100%">
-<BR><BR>
-</P>
-<P ALIGN=JUSTIFY STYLE="margin-bottom: 0.2cm; font-style: normal; line-height: 100%">
-<FONT COLOR="#000000"><FONT FACE="Times New Roman, serif"><FONT SIZE=3><B>Adapter</B></FONT></FONT></FONT></P>
-<P ALIGN=JUSTIFY STYLE="margin-bottom: 0.2cm; line-height: 100%"><FONT COLOR="#000000"><FONT FACE="Times New Roman, serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">&Uuml;ber
-sogenannte &quot;Adapter&quot; kommuniziert ioBroker mit
-unterschiedlichsten Systemen, aus dem Bereich Smart Home z.B. mit
-HomeMatic, KNX, FS20 und EnOcean, aus dem Bereich Home Entertainment
-mit Sonos-Systemen, Dreamboxen, diversen AV-Receivern und SmartTVs,
-mit unterschiedlichsten Webservices und diverser Software wie z.B.
-MySQL oder Graphite.</SPAN></SPAN><B> </B></FONT></FONT></FONT>
-</P>
-<P ALIGN=JUSTIFY STYLE="margin-bottom: 0.2cm; line-height: 100%"><BR><BR>
-</P>
-<P ALIGN=JUSTIFY STYLE="margin-bottom: 0.2cm; line-height: 100%"><BR><BR>
-</P>
-<TABLE WIDTH=682 BORDER=0 CELLPADDING=2 CELLSPACING=0>
+# ioBroker Handbuch
+
+**Allgemeines**
+
+ioBroker ist eine Integrationsplattform für das *Internet der Dinge* und dient als zentraler Server für Smart Home / Building Automation / Assisted Living. ioBroker kann über modulare "Adapter" mit diversen Systemen und Geräten kommunizieren, dank der Tochterprojekte "iobroker.vis" und "ScriptGUI" kann ioBroker Visualisierungen mit völliger Gestaltungsfreiheit bieten und ermöglicht die Erstellung von Automatismen/Abläufen ohne Programmierkenntnisse.
+
+
+ioBroker hat das Ziel ein möglicher Ersatz für Software wie z.B. [OpenHAB](http://www.openhab.org/) oder [The
+Thing System](http://thethingsystem.com/) zu sein.
+
+ioBroker ist der Nachfolger von "[CCU.IO](http://ccu.io/)", ein in der deutschen Homematic-Community recht erfolgreiches Projekt. ioBroker wird seinen Vorteil auch aus Fehlern in den CCU.IO Konzepten ziehen, viele Dinge werden wesentlich besser von Grund auf neu angegangen, aber viele Konzepte und viel Code von CCU.IO wird auch
+wiederverwendet werden können, alle verfügbaren CCU.IO-Addons ("yahui", "DashUI", "ScriptGUI", ...) und alle CCU.IO-Adapter können mit vertretbarem Aufwand auf ioBroker portiert werden.
+
+## Betriebssystem und Hardware
+[ioBroker.nodejs](https://github.com/iobroker/ioBroker.nodejs/) sollte auf jeder Hardware und Betriebssystem laufen, auf dem [Node.js](http://nodejs.org/) läuft (ARM, x86, Windows, Linux, OSX). 
+
+Da ioBroker für jede Adapterinstanz einen neuen Node.js-Prozess startet, wird das zur Verfügung stehende RAM zum limitierenden Faktor. Der benötigte Footprint eines einzelnen Adapters liegt bei etwa 10-60MB.
+
+Ein x86 oder ARM basierendes System wie [BananaPi](http://www.bananapi.org/p/product.html) oder [Cubietruck](http://www.exp-tech.de/Mainboards/ARM/Cubietruck.html) mit einem Debian Linux als Betriebssystem wird empfohlen.
+
+## Adapter
+Über sogenannte "Adapter" kommuniziert ioBroker mit unterschiedlichsten Systemen, aus dem Bereich Smart Home z.B. mit HomeMatic, KNX, FS20 und EnOcean, aus dem Bereich Home Entertainment mit Sonos-Systemen, Dreamboxen, diversen AV-Receivern und SmartTVs, mit unterschiedlichsten Webservices und diverser Software wie z.B. MySQL oder Graphite.
+
 	<COL WIDTH=111>
 	<COL WIDTH=472>
 	<COL WIDTH=88>
@@ -1198,6 +1128,4 @@ MySQL oder Graphite.</SPAN></SPAN><B> </B></FONT></FONT></FONT>
 <P ALIGN=LEFT STYLE="margin-bottom: 0.2cm; line-height: 100%"><BR><BR>
 </P>
 </BODY>
-[Weiter](https://github.com/ioBroker/ioBroker/wiki/ioBroker-Handbuch---Installation-Teil-1)
-
-</HTML>
+[Weiter](ioBroker-Handbuch---Installation-Teil-1)
