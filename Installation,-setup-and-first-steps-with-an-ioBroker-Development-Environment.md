@@ -96,6 +96,9 @@ Now back to Webstorm let us open the hmm.js file and set a Breakpoint like this 
 Start Debugging the iobroker.hmm Adapter:
 ![](https://github.com/sthufnagl/iobrokerWiki/blob/master/images/WebstormDebugHMM01.png)
 
+When you stop at the first Breakpoint you can control the next steps with 1) resume the program 2) step over:
+![](https://github.com/sthufnagl/iobrokerWiki/blob/master/images/DebugHMM02.png)
+
 
 
 
