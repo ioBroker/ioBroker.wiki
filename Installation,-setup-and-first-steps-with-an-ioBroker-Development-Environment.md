@@ -87,8 +87,14 @@ After installing the Adapter we have to disable the Adapter Instance...
 ![](https://github.com/sthufnagl/iobrokerWiki/blob/master/images/DisableHMMWeb011.png)
 ...next
 ![](https://github.com/sthufnagl/iobrokerWiki/blob/master/images/DisableHMMWeb01.png)
-...next
+...at the end you should see this result:
 ![](https://github.com/sthufnagl/iobrokerWiki/blob/master/images/DisableHMMWeb02.png)
+
+Now back to Webstorm let us open the hmm.js file and set a Breakpoint like this one:
+![](https://github.com/sthufnagl/iobrokerWiki/blob/master/images/WebstormBreakpointsHMM01.png)
+
+Start Debugging the iobroker.hmm Adapter:
+![](https://github.com/sthufnagl/iobrokerWiki/blob/master/images/WebstormDebugHMM01.png)
 
 
 
