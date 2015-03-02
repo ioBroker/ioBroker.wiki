@@ -6,8 +6,8 @@
           - [ioBroker Sources](Installation,-setup-and-first-steps-with-an-ioBroker-Development-Environment#download-of-the-newest-iobroker-sources-and-import-into-a-webstorm-project)
           - [Configure WebStorm](Installation,-setup-and-first-steps-with-an-ioBroker-Development-Environment#config-webstorm-to-run-and-debug-the-iobroker)
           - [Start ioBroker](Installation,-setup-and-first-steps-with-an-ioBroker-Development-Environment#how-to-start-iobroker-from-webstorm)
-          - [Debug ioBroker Adapter](Installation,-setup-and-first-steps-with-an-ioBroker-Development-Environment#how-to-debug-an-iobroker-adapter)
-          - [Create first Adapter](Installation,-setup-and-first-steps-with-an-ioBroker-Development-Environment#how-to-create-the-first-own-adapter-like-hmm-homematic-manager-integration)
+          - [Debug Adapter](Installation,-setup-and-first-steps-with-an-ioBroker-Development-Environment#how-to-debug-an-iobroker-adapter)
+          - [Create Adapter](Installation,-setup-and-first-steps-with-an-ioBroker-Development-Environment#how-to-create-the-first-own-adapter-like-hmm-homematic-manager-integration)
 
 ***
 
