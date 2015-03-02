@@ -73,7 +73,7 @@ Select the "+" and add a NodeJS Config like on the picture below...
 
 
 
-### How to debug ioBroker from WebStorm
+### How to debug an ioBroker Adapter 
 
 In this chapter we will see how to debug a ioBroker Adapter like "iobroker.hmm".
 First start ioBroker like mentioned before, please don't use the "debug mode" for ioBroker only the "run mode".
@@ -81,13 +81,18 @@ Install an Adapter like ioBroker.hmm from the commandline like this
 ![](https://github.com/sthufnagl/iobrokerWiki/blob/master/images/CLIinstallHMM01.png)
 Configure the Webstorm Debugsettings...
 ![](https://github.com/sthufnagl/iobrokerWiki/blob/master/images/DebugSettingsHMM01.png)
-Goto to the ioBroker Webpage http://localhost:8081 and install the iobroker.hmm Adapter
+Goto to the ioBroker Webpage http://localhost:8081 and install the iobroker.hmm Adapter:
 ![](https://github.com/sthufnagl/iobrokerWiki/blob/master/images/InstallHMMfromWeb01.png)
+After installing the Adapter we have to disable the Adapter Instance...
+![](https://github.com/sthufnagl/iobrokerWiki/blob/master/images/DisableHMMWeb011.png)
+...next
+![](https://github.com/sthufnagl/iobrokerWiki/blob/master/images/DisableHMMWeb01.png)
+...next
+![](https://github.com/sthufnagl/iobrokerWiki/blob/master/images/DisableHMMWeb02.png)
 
 
 
 
-### How to debug ioBroker Adapter from WebStorm.
 
 
 ### How to create the first own Adapter like HMM (Homematic Manager Integration?)
