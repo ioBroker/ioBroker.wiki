@@ -75,6 +75,10 @@ Select the "+" and add a NodeJS Config like on the picture below...
 
 ### How to debug ioBroker from WebStorm
 
+In this chapter we will see how to debug a ioBroker Adapter like "iobroker.hmm".
+First start ioBroker like mentioned before, please don't use the "debug mode" for ioBroker only the "run mode".
+
+
 
 ### How to debug ioBroker Adapter from WebStorm.
 
