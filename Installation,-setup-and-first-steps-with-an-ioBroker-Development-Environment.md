@@ -78,7 +78,11 @@ Select the "+" and add a NodeJS Config like on the picture below...
 In this chapter we will see how to debug a ioBroker Adapter like "iobroker.hmm".
 First start ioBroker like mentioned before, please don't use the "debug mode" for ioBroker only the "run mode".
 Install an Adapter like ioBroker.hmm from the commandline like this 
-[](https://github.com/sthufnagl/iobrokerWiki/blob/master/images/CLIinstallHMM01.png)
+![](https://github.com/sthufnagl/iobrokerWiki/blob/master/images/CLIinstallHMM01.png)
+Configure the Webstorm Debugsettings...
+![](https://github.com/sthufnagl/iobrokerWiki/blob/master/images/DebugSettingsHMM01.png)
+Goto to the ioBroker Webpage http://localhost:8081 and install the iobroker.hmm Adapter
+![](https://github.com/sthufnagl/iobrokerWiki/blob/master/images/InstallHMMfromWeb01.png)
 
 
 
