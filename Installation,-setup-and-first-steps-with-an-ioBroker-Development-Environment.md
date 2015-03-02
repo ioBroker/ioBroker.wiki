@@ -76,27 +76,27 @@ Select the "+" and add a NodeJS Config like on the picture below...
 ### How to debug an ioBroker Adapter 
 
 In this chapter we will see how to debug a ioBroker Adapter like "iobroker.hmm".
-First start ioBroker like mentioned before, please don't use the "debug mode" for ioBroker only the "run mode".
+First start ioBroker like mentioned before, please don't use the "debug mode". Use for ioBroker only the "run mode".
 Install an Adapter like ioBroker.hmm from the commandline like this 
 ![](https://github.com/sthufnagl/iobrokerWiki/blob/master/images/CLIinstallHMM01.png)
-Configure the Webstorm Debugsettings...
+Configure the WebStorm "Debug settings" ...
 ![](https://github.com/sthufnagl/iobrokerWiki/blob/master/images/DebugSettingsHMM01.png)
 Goto to the ioBroker Webpage http://localhost:8081 and install the iobroker.hmm Adapter:
 ![](https://github.com/sthufnagl/iobrokerWiki/blob/master/images/InstallHMMfromWeb01.png)
-After installing the Adapter we have to disable the Adapter Instance...
+After installing the adapter we have to disable the adapter instance...
 ![](https://github.com/sthufnagl/iobrokerWiki/blob/master/images/DisableHMMWeb011.png)
 ...next
 ![](https://github.com/sthufnagl/iobrokerWiki/blob/master/images/DisableHMMWeb01.png)
 ...at the end you should see this result:
 ![](https://github.com/sthufnagl/iobrokerWiki/blob/master/images/DisableHMMWeb02.png)
 
-Now back to Webstorm let us open the hmm.js file and set a Breakpoint like this one:
+Now back to WebStorm let us open the hmm.js file and set a breakpoint like this one:
 ![](https://github.com/sthufnagl/iobrokerWiki/blob/master/images/WebstormBreakpointsHMM01.png)
 
-Start Debugging the iobroker.hmm Adapter:
+Start bebugging the iobroker.hmm adapter:
 ![](https://github.com/sthufnagl/iobrokerWiki/blob/master/images/WebstormDebugHMM01.png)
 
-When you stop at the first Breakpoint you can control the next steps with 1) resume the program 2) step over:
+When you stop at the first breakpoint you can control the next steps with 1) resume the program 2) step over:
 ![](https://github.com/sthufnagl/iobrokerWiki/blob/master/images/DebugHMM02.png)
 
 
