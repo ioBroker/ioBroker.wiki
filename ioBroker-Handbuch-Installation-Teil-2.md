@@ -32,24 +32,32 @@ Die Installation endet mit der Info:
 _Auto-start was enabled. Write "update-rc.d -f iobroker.sh remove" to disable auto-start_
 
 _iobroker is started. Go to "http://ip-addr:8081" to open the admin UI._
+   
+   
+   
+   
+Es gibt auch ein nicht mehr ganz aktuelles Debian-Paket (der aktuelle Stand ist [im Forum](http://forum.iobroker.org/viewtopic.php?f=12&t=277) zu finden). Die Nutzung wird jedoch nicht empfohlen
 
-  
-  
-2.) Mit dem Install-Paket:
-(der aktuelle Stand ist im Forum zu finden, kann schon einiges älter sein, daher mit Vorsicht zu genießen)
+`wget http://download.iobroker.org/ioBroker-0.4.2.deb`
 
-wget http://download.iobroker.org/ioBroker-0.4.2.deb
+`dpkg -i ioBroker-0.4.2.deb`
 
-dpkg -i ioBroker-0.4.2.deb
+###Konfiguration der WebUI von ioBroker (admin)
 
 Jetzt kann man jetzt unter der <IP des ioBroker Servers>:8081 den Administrator von ioBroker im Browser aufrufen.
 
 Als erstes öffnet sich ein Fenster mit der Lizenzvereinbarung.
+
 Dieses natürlich mit ok quittieren.
-Sieht man bei dem Reiter „hosts“, dass die Schrift in grün angezeigt wird, ist dies ist ein Zeichen dafür, dass es ein Update für den js-controller gibt. Bei Installation mit npm ist alles auf dem neuesten Stand.
+
+Sieht man bei dem Reiter „hosts“, dass die Schrift in grün angezeigt wird, ist dies ist ein Zeichen dafür, dass es ein Update für den js-controller gibt. 
+
+**Bei Installation mit npm ist alles auf dem neuesten Stand.**
 
 Es wird die verfügbare Version in grün und dahinter die installierte Version angezeigt.
 Nach einem Klick auf den Button „Update“ wird der Controller auf den neuesten Stand gebracht.
+
+![Update nach Installation](https://github.com/Homoran/ioBroker_Wiki/blob/master/ioBroker_controller_update.jpg)
 
 Ist das Update durchgelaufen wechselt man auf den Reiter „Adapter“ Nach einer npm Installation wird dieser Reiter als erstes angezeigt.
 
