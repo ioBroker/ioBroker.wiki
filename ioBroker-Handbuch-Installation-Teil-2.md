@@ -119,25 +119,39 @@ Nun das untergeordnete System neu starten.
 
 Auf dem Hauptsystem erscheint danach unter Hosts auch der neu angelegte Host.
 
-Nun gibt es zwei Möglichkeiten die Aufgaben zu verteilen. 
+Nun gibt es zwei Möglichkeiten die Aufgaben zu verteilen.
+
 Ist es eine Neuinstallation wählt man bei dem Reiter Adapter in dem pulldown-Menü über der Adapterliste den Host aus, auf dem die Instanz des Adapters installiert werden soll:
+
+![Multihost-Admin](https://github.com/Homoran/ioBroker_Wiki/blob/master/ioBroker_multihost_Adapter.jpg)
+
 anschließend fügt man dort die Instanz hinzu, indem man auf das (+) in der rechten Spalte klickt.
 
 Hat man bereits vorher viele Adapter auf einem Host installiert, kann man die Zuordnung der bereits installierten Instanzen nachträglich auf dem Reiter Instanzen ändern:
 
+![Multihost-Instances](https://github.com/Homoran/ioBroker_Wiki/blob/master/ioBroker_multihost_instances.jpg)
 
-Update und Upgrade der Adapter und des Controllers
+### Update und Upgrade der Adapter und des Controllers
+
 Im Reiter Adapter oder hosts wird das update ausgelöst, indem unten links in der Ecke das update-Icon angeklickt wird:
+
+![Adapter-Update](https://github.com/Homoran/ioBroker_Wiki/blob/master/ioBroker_Adapter_Update03.jpg)
 
 Es erscheint dann die Beschriftung des Reiters Adapter, bzw. Hosts bei einer neuen Version des controllers, in grüner Schrift.
 Jetzt kann man über das Upgrade-Icon den jeweiligen Adapter bzw. den js-controller upgraden.
 
 Alternativ kann man über die Konsole wird das Installationsverzeichnis aufgerufen. Darin wird der Befehl:
-./iobroker update
+
+`./iobroker update`
+
 aufgerufen. Es erscheint eine Auflistung der zur Verfügung stehenden Adapter und deren Versionen sowie die installierten Versionen. Sollte es eine neue Version geben, ist dies mit updateable gekennzeichnet.
+
 Bei erneuten Aufruf der WebUI erscheint dann die Beschriftung des Reiters Adapter, bzw hosts bei einer neuen Version des controllers, in grüner Schrift.
 
 Sollte es bei diesem Vorgehen zu Problemen kommen kann man ggf. mit:
-npm install iobroker.adaptername
-./iobroker restart
-die alte Version überschreiben, wobei adaptername durch den Namen des gewünschten Adapters zu ersetzen ist.
+
+`npm install iobroker.adaptername`
+
+`./iobroker restart`
+
+die alte Version überschreiben, wobei _adaptername_ durch den Namen des gewünschten Adapters zu ersetzen ist.
