@@ -78,14 +78,12 @@ und loggen uns wieder als root ein.
 **ACHTUNG! root heißt auch root!!**
 
 
-
-
 ### Installation auf Harddisk
-Da es bei einigen SD-Cardses bei vielen Schreibzugriffen (z.B. der Archivierung vieler Datenpunkte) zu Fehlern im Dateisystem kommen kann, bietet es sich bei Einplatinencomputern mit SATA-Anschluß (Cubietruck, BananaPi, Cubox) an, das gesamte System auf einer Harddisk zu installieren. 
+Da es bei einigen SD-Cardses bei vielen Schreibzugriffen (z.B. der Archivierung vieler Datenpunkte) zu Fehlern im Dateisystem kommen kann, bietet es sich bei Einplatinencomputern mit SATA-Anschluß (Cubietruck, BananaPi, Cubox) an, das gesamte System auf einer Harddisk zu installieren.  
 
 Igors images bieten dazu ein fertiges Script an. Dieses befindet sich im Ordner `/root` mit der Bezeichnung `sata-install.sh`
 
-Ist eine mit Ext4 formatierte Festplatte an die SATA Buchse angeschlossen, lässt sich der Rest ganz einfach bewerkstelligen. 
+Ist eine mit Ext4 formatierte Festplatte an die SATA Buchse angeschlossen, lässt sich der Rest ganz einfach bewerkstelligen.
 
 Wenn wir nicht bereits im Ordner `/root` sind wechseln wir dahin:
 
