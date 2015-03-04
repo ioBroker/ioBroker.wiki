@@ -59,15 +59,28 @@ Nach einem Klick auf den Button „Update“ wird der Controller auf den neueste
 
 ![Update nach Installation](https://github.com/Homoran/ioBroker_Wiki/blob/master/ioBroker_controller_update.jpg)
 
-Ist das Update durchgelaufen wechselt man auf den Reiter „Adapter“ Nach einer npm Installation wird dieser Reiter als erstes angezeigt.
+Ist das Update durchgelaufen wechselt man auf den Reiter „Adapter“. 
+
+**Nach einer npm Installation wird dieser Reiter als erstes angezeigt.**
+
+![Admin nach Installation](https://github.com/Homoran/ioBroker_Wiki/blob/master/ioBroker_Admin_UI20150114.jpg)
 
 Die bisher verfügbaren Adapter werden hier mit ihren verfügbaren (und installierten) Versionen angezeigt. Zur Übersicht ist der Entwicklungsstand farblich gekennzeichnet.
-Die Adapter werden in späteren Versionen der Anleitung nach und nach etwas näher beschrieben.
+
+Die Adapter werden in der Anleitung in einzelnen Kapiteln näher beschrieben.
+
 Als erstes sollte man den hm-rega-Adapter installieren, wenn man die Daten aus der CCU übernehmen will. Der dazu notwendige  hm-rpc-Adapter wird automatisch mit installiert.
+
 Dazu klickt man in der letzten Spalte auf das (+).
+
 Ein kleines Fenster mit dem Installations-Log erscheint und beendet sich selbst.
+
 Die bereits installierten Instanzen werden in den oberen Bereich der Liste verschoben.
+
 Zur Konfiguration der Adapter wechselt man auf den Reiter „Instanzen“:
+
+https://github.com/Homoran/ioBroker_Wiki/blob/master/ioBroker_instances_UI20150114.jpg
+
 Zur Konfiguration der Instanz wird das zweite Icon von links angeklickt und im aufspringenden Konfigurationsfenster konfiguriert.
 
 Nach der Konfiguration wird das Konfigurationsfenster mit „Speichern und zumachen“ geschlossen.
