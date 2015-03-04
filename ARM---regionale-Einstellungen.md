@@ -22,4 +22,4 @@ Als letztes noch die Zeitzone mit:
 
 _Europe – Berlin_
 
-`Nun wiederum das unvermeidliche `reboot.
+Nun wiederum das unvermeidliche `reboot`.
