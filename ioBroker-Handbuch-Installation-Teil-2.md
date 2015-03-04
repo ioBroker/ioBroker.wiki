@@ -79,13 +79,14 @@ Die bereits installierten Instanzen werden in den oberen Bereich der Liste versc
 
 Zur Konfiguration der Adapter wechselt man auf den Reiter „Instanzen“:
 
-https://github.com/Homoran/ioBroker_Wiki/blob/master/ioBroker_instances_UI20150114.jpg
+![Instances](https://github.com/Homoran/ioBroker_Wiki/blob/master/ioBroker_instances_UI20150114.jpg)
 
 Zur Konfiguration der Instanz wird das zweite Icon von links angeklickt und im aufspringenden Konfigurationsfenster konfiguriert.
 
 Nach der Konfiguration wird das Konfigurationsfenster mit „Speichern und zumachen“ geschlossen.
 
 Noch ist die Instanz in der Tabelle als false gekennzeichnet.
+
 Dort bitte doppelt klicken, oder das ändern Icon (den Bleistift) anklicken es erscheint eine Checkbox, diese anhaken und mit dem Haken rechts bestätigen!
 
 Jetzt ist der Adapter aktiv
