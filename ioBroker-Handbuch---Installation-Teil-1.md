@@ -103,3 +103,12 @@ Nach einer Sicherheitsabfrage läuft die Installation auf der Festplatte jetzt a
 Die Installation benutzt die erste Partition der Festplatte. Ist nur eine Partition auf der HD steht die gesamte Harddiskt als rootfs zur Verfügung.
 
 Als SD-Karte reicht in diesen Fällen eine minimale Größe, da diese nur noch für den Bootvorgang benötigt wird.
+
+### Weitere Installation
+Bei statischen IPs muss man die Netzwerkparameter noch am Einplatinencomputer einstellen. [Hier](https://github.com/ioBroker/ioBroker/wiki/ARM---fixe-IP)
+
+Ansonsten können wir mit einer Fernkonsole z.B. [putty](http://www.chip.de/downloads/PuTTY_12997392.html) vom PC aus arbeiten.
+
+Putty aufrufen, die IP-Adresse des Einplatinenrechners und Port 22 eingeben und starten. Jetzt haben wir ebenso eine Konsole, wie ansonsten auf dem Rechner selbst.
+
+Die Ländereinstellungen (Sprache/Tastaturlayout/Zeitzone) müssen ggf. noch [angepasst werden](https://github.com/ioBroker/ioBroker/wiki/ARM---regionale-Einstellungen).
