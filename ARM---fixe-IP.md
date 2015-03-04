@@ -18,14 +18,14 @@ Diese sieht in etwa so aus:
 * dns-nameservers 192.168.1.1 8.8.8.8
 
 
-* #        hwaddress ether 00:01:43:a0:5e:06 # if you want to set MAC manually
-* #        pre-up /sbin/ifconfig eth0 mtu 3838 # setting MTU for DHCP, static just: mtu 3838
-* #auto wlan0
-* #allow-hotplug wlan0
-* #iface wlan0 inet dhcp
-* #    wpa-ssid SSID 
-* #    wpa-psk xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
-* # to generate proper encrypted key: wpa_passphrase yourSSID yourpassword
+* \#        hwaddress ether 00:01:43:a0:5e:06 # if you want to set MAC manually
+* \#        pre-up /sbin/ifconfig eth0 mtu 3838 # setting MTU for DHCP, static just: mtu 3838
+* \#auto wlan0
+* \#allow-hotplug wlan0
+* \#iface wlan0 inet dhcp
+* \#    wpa-ssid SSID 
+* \#    wpa-psk xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+* \# to generate proper encrypted key: wpa_passphrase yourSSID yourpassword
 
 
 Im ersten Block steht in der 5. Zeile jedoch standardmäßig als letztes dhcp. Bei statischen IP müssen wir dies in static ändern, sowie die übrigen Netzwerkparameter für den Einplatinencomputer eingeben.
