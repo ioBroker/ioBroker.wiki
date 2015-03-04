@@ -33,9 +33,8 @@ _Auto-start was enabled. Write "update-rc.d -f iobroker.sh remove" to disable au
 
 _iobroker is started. Go to "http://ip-addr:8081" to open the admin UI._
 
-
-
-
+  
+  
 2.) Mit dem Install-Paket:
 (der aktuelle Stand ist im Forum zu finden, kann schon einiges älter sein, daher mit Vorsicht zu genießen)
 
