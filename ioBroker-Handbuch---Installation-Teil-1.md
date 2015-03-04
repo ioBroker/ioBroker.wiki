@@ -79,6 +79,7 @@ und loggen uns wieder als root ein.
 
 
 
+
 ### Installation auf Harddisk
 Da es bei einigen SD-Cardses bei vielen Schreibzugriffen (z.B. der Archivierung vieler Datenpunkte) zu Fehlern im Dateisystem kommen kann, bietet es sich bei Einplatinencomputern mit SATA-Anschluß (Cubietruck, BananaPi, Cubox) an, das gesamte System auf einer Harddisk zu installieren. 
 
