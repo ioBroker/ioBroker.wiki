@@ -46,10 +46,15 @@ Download](http://www.igorpecovnik.com/2013/12/24/cubietruck-debian-wheezy-sd-car
 Und für einen Raspberry Pi oder Raspberry Pi2 findet man das Betriebssystem-Image Raspbian [hier](http://www.raspberrypi.org/downloads/)
 ![Raspbian](https://github.com/Homoran/ioBroker_Wiki/blob/master/RaspBian.jpg)
 
-Die (Micro)-SD Karte wird jetzt am besten mit dem SD-Formatter mit der Option Size Adjustment „ON“ formatiert. 
+Die (Micro)-SD Karte wird jetzt am besten mit dem SD-Formatter mit der Option Size Adjustment „ON“ formatiert.
+ 
 [Download SD Formatter](https://www.sdcard.org/downloads/formatter_4/)
+
+
 Das Image wird nun entpackt und anschließend mit Hilfe des Programms Win32_Diskimager auf die SD-Karte geschrieben.
+
 [Win32 DiskImager download](http://www.heise.de/download/win32-disk-imager-1192033.html)
+
 
 Dazu wählt man die Datei nach anklicken des Ordnersymbols aus. Achtung, die Voreinstellung zeigt nur *.img-Dateien, diese Einstellung muss bei Images von Igor geändert werden auf *.*, da die entpackte Datei eine *.raw-Datei ist. Bei den Images von Igor befindet sich jetzt noch der imagewriter dabei, der findet jedoch nur die *.raw Dateien.
 
@@ -68,11 +73,11 @@ Das Passwort MUSS bei Igors images als erstes geändert werden.
 
 Da die Installation von ioBroker als root durchgeführt werden muss, muss bei raspbian noch der root-Zugang freigeschaltet werden. Dazu loggen wir uns zunächst als user pi mit dem Passwort raspberry ein. Dann rufen wir auf:
 
-`_**sudo passwd root**_`
+`sudo passwd root`
 
 Anschließend wird nach einem passwort und dessen Bestätigung gefragt. Danach verlassen wir die Konsole mit 
 
-`_**exit**_`
+`exit`
 
 und loggen uns wieder als root ein.
 
