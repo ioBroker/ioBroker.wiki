@@ -112,3 +112,10 @@ Ansonsten können wir mit einer Fernkonsole z.B. [putty](http://www.chip.de/down
 Putty aufrufen, die IP-Adresse des Einplatinenrechners und Port 22 eingeben und starten. Jetzt haben wir ebenso eine Konsole, wie ansonsten auf dem Rechner selbst.
 
 Die Ländereinstellungen (Sprache/Tastaturlayout/Zeitzone) müssen ggf. noch [angepasst werden](https://github.com/ioBroker/ioBroker/wiki/ARM---regionale-Einstellungen).
+
+### Update der Linux-Module
+Anschließend bringen wir das System auf den neuesten Stand mit den Befehlen:
+
+`apt-get update`
+
+`apt-get upgrade -y`
