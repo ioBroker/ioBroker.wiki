@@ -89,25 +89,34 @@ Noch ist die Instanz in der Tabelle als false gekennzeichnet.
 
 Dort bitte doppelt klicken, oder das ändern Icon (den Bleistift) anklicken es erscheint eine Checkbox, diese anhaken und mit dem Haken rechts bestätigen!
 
+![Instanz aktivieren](https://github.com/Homoran/ioBroker_Wiki/blob/master/iobroker_instance_admin_instances03.jpg)
+
 Jetzt ist der Adapter aktiv
 
+###Der Multihost Modus
 
-
-
-
-Der Multihost Modus
 ioBroker ist in der Lage die Aufgaben auf mehrere Server zu verteilen. Dadurch kann man die Rechenlast auf mehrere hosts verteilen, man kann aber auch systemspezifische Erweiterungen eines Einplatinencomputers nutzen (GPIO von einem RaspberryPi, obwohl der „Hauptrechner“ ein leistungsfähigerer BananaPi ist.
+
 Dazu installiert man zuerst auf allen verwendeten hosts ganz normal ioBroker. Auf den untergeordneten hosts führt man nach der Installation in dem entsprechenden Installationsverzeichnis den folgenden Befehl aus:
-./iobroker setup custom
+
+`./iobroker setup custom`
 
 in dem nun folgenden Dialog wird wie folgt eingegeben:
+
 Type of objects DB [file, couch, redis], default [file]: ENTER
+
 Host of objects DB(file), default[127.0.0.1]: < IP ADRESSE>  vom Hauptsystem
+
 Port of objects DB(file), default[9001]: ENTER
+
 Type of states DB [file, redis], default [file]: ENTER
+
 Host of states DB (file), default[cubie]: ENTER
+
 Port of states DB (file), default[9000]: ENTER
+
 Nun das untergeordnete System neu starten.
+
 Auf dem Hauptsystem erscheint danach unter Hosts auch der neu angelegte Host.
 
 Nun gibt es zwei Möglichkeiten die Aufgaben zu verteilen. 
