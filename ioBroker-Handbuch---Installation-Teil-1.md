@@ -119,3 +119,5 @@ Anschließend bringen wir das System auf den neuesten Stand mit den Befehlen:
 `apt-get update`
 
 `apt-get upgrade -y`
+
+[Weiter](https://github.com/ioBroker/ioBroker/wiki/ioBroker-Handbuch-Installation-Teil-2)
