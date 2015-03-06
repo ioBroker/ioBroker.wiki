@@ -162,7 +162,7 @@ Read the information from configured ioBroker repository. If ```\repository url\
 
 Usage:
 - ```iobroker update``` - List available version from configured (normally local) repository.
-- ```iobroker update https://raw.githubusercontent.com/ioBroker/ioBroker.js-controller/master/conf/sources-dist.json``` - List available version from online repository.
+- ```iobroker update https://raw.githubusercontent.com/ioBroker/ioBroker.js-controller/master/conf/sources-dist.json``` - List available version from on-line repository.
 
 *** to do: place here output of update ***
 <code><pre>
@@ -178,7 +178,7 @@ Upgrades all adapters (not js-controller) if they are available with newer versi
 Usage:
 
 - ```iobroker upgrade``` - upgrade all adapters.
-- ```iobroker upgrade https://raw.githubusercontent.com/ioBroker/ioBroker.js-controller/master/conf/sources-dist.json``` - upgrade all adapters from online repository
+- ```iobroker upgrade https://raw.githubusercontent.com/ioBroker/ioBroker.js-controller/master/conf/sources-dist.json``` - upgrade all adapters from on-line repository
 
 ## iobroker upgrade self
 Full syntax: ```iobroker upgrade self \[repository url\]```
@@ -188,10 +188,17 @@ This command upgrades ioBroker.js-controller to version, that will be found in r
 **Note:** If specified or configured repository has lower version it will be downgraded to this version.
 
 - ```iobroker upgrade self``` - upgrade js-controller to version in the configured repository.
-- ```iobroker upgrade self https://raw.githubusercontent.com/ioBroker/ioBroker.js-controller/master/conf/sources-dist.json``` - upgrade js-controller to version from online repository.
+- ```iobroker upgrade self https://raw.githubusercontent.com/ioBroker/ioBroker.js-controller/master/conf/sources-dist.json``` - upgrade js-controller to version from on-line repository.
 
 ## iobroker upgrade adapterName
 Full syntax: ```iobroker upgrade adapterName \[repository url\]```
+
+This command upgrades specified adapter to version, that will be found in repository. 
+
+**Note:** If specified or configured repository has lower version it will be downgraded to this version.
+
+- ```iobroker upgrade email``` - upgrade ioBroker.email adapter to version in the configured repository.
+- ```iobroker upgrade email https://raw.githubusercontent.com/ioBroker/ioBroker.js-controller/master/conf/sources-dist.json``` - upgrade ioBroker.email adapter to version from on-line repository.
 
 ## iobroker object get
 Full syntax: ```iobroker get objectId```
@@ -212,6 +219,5 @@ Full syntax: ```iobroker state setplain objectId newValue```
 ## iobroker backup
 ## iobroker restore
 Full syntax: ```iobroker restore \<backup name or path\>```
-
 
 
