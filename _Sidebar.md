@@ -9,6 +9,8 @@
           - [Debug Adapter](Installation,-setup-and-first-steps-with-an-ioBroker-Development-Environment#how-to-debug-an-iobroker-adapter)
           - [Create Adapter](Installation,-setup-and-first-steps-with-an-ioBroker-Development-Environment#how-to-create-the-first-own-adapter-like-hmm-homematic-manager-integration)
 
+    * [Console commands](Console-commands)
+
 ***
 
 * [Home - Deutsch](Home-\(Deutsch\))
