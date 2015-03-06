@@ -14,6 +14,7 @@ Following commands are possible:
 - [iobroker restart adapterName.instance](#iobroker-restart-adapternameinstance)
 - [iobroker add adapterName \[--enabled\] \[--host \<host\>\] \[--port \<port\>\]](#)
 - [iobroker install adapterName](#)
+- [iobroker upload adapterName](#)
 - [iobroker setup](#)
 - [iobroker del adapterName](#)
 - [iobroker del adapterName.instance](#)
@@ -109,6 +110,10 @@ If this command does not work, you can always use ```npm install iobroker.adapte
 Only installs the adapter in ioBroker and creates no instance. If adapter yet installed you will get following warning:
 
 ```adapter "admin" yet installed. Use "upgrade" to install newer version.```
+
+## iobroker upload adapterName 
+Upload web pages from "www" and "admin" folders in adapter into ioBroker file storage. Used normally by developers to see the changes done in the configuration pages or on "www" pages.
+You cannot change the files directly in "iobroker/iobroker-data/adapter/file". There is a flag for developers in config file (*iobroker-data/iobroker.json*) objects.noFileCache to disable cache of the file. With this flag set to true (of course new start required after configuration file changed) the changes in iobroker-data directory will be seen on the web without ```iobroker upload adapterName``` command. 
 
 ## iobroker setup
 This command must be called if ioBroker was installed not with npm or windows installer (e.g. just copied from github and unpacked). It creates the default configuration file and prepares the data directories.
@@ -207,7 +212,6 @@ Full syntax: ```iobroker state setplain objectId newValue```
 ## iobroker backup
 ## iobroker restore
 Full syntax: ```iobroker restore \<backup name or path\>```
-
 
 
 
