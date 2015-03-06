@@ -5,33 +5,31 @@ Note: all commands that start with ```iobroker``` can be called from any directo
 
 Following commands are possible:
 
-- npm install iorboker.adapterName
-- iobroker start
-- iobroker stop
-- iobroker restart
-- iobroker start adapterName.instance
-- iobroker stop adapterName.instance
-- iobroker restart adapterName.instance
-- iobroker add adapterName [--enabled] [--host \<host\>] [--port \<port\>]
-- iobroker install adapterName 
-- iobroker setup
-- iobroker setup custom
-- iobroker setup first
-- iobroker del adapterName 
-- iobroker del adapterName.instance
-- iobroker update \[repository url\]
-- iobroker upgrade \[repository url\]
-- iobroker upgrade self \[repository url\]
-- iobroker upgrade adapterName \[repository url\]
-- iobroker object get objectId
-- iobroker state get objectId
-- iobroker state getplain objectId
-- iobroker state set objectId newValue
-- iobroker state setplain objectId newValue
-- iobroker setup
-- iobroker clean
-- iobroker backup
-- iobroker restore \<backup name or path\>
+- [npm install iorboker.adapterName](#npm-install-iorbokeradaptername)
+- [iobroker start](#iobroker-start)
+- [iobroker stop](#iobroker-stop)
+- [iobroker restart](#iobroker-restart)
+- [iobroker start adapterName.instance](#iobroker-start-adapternameinstance)
+- [iobroker stop adapterName.instance](#iobroker-stop-adapternameinstance)
+- [iobroker restart adapterName.instance](#iobroker-restart-adapternameinstance)
+- [iobroker add adapterName \[--enabled\] \[--host \<host\>\] \[--port \<port\>\]](#)
+- [iobroker install adapterName](#)
+- [iobroker setup](#)
+- [iobroker del adapterName](#)
+- [iobroker del adapterName.instance](#)
+- [iobroker update \[repository url\]](#)
+- [iobroker upgrade \[repository url\]](#)
+- [iobroker upgrade self \[repository url\]](#)
+- [iobroker upgrade adapterName \[repository url\]](#)
+- [iobroker object get objectId](#)
+- [iobroker state get objectId](#)
+- [iobroker state getplain objectId](#)
+- [iobroker state set objectId newValue](#)
+- [iobroker state setplain objectId newValue](#)
+- [iobroker setup](#)
+- [iobroker clean](#)
+- [iobroker backup](#)
+- [iobroker restore \<backup name or path\>](#)
 
 ***
 
@@ -90,7 +88,9 @@ Usage:
 ##iobroker restart adapterName.instance
 Just restarts the specified adapter. If it was disabled it will be enabled.
 
-## iobroker add adapterName [--enabled] [--host \<host\>] [--port \<port\>]
+## iobroker add adapterName
+Full syntax is ```iobroker add adapterName [--enabled] [--host \<host\>] [--port \<port\>]```
+
 Installs if not installed and creates the instance of specified adapter. If instance of adapter yet exists the next instance number will be used.
 
 There are some additional parameters:
@@ -106,4 +106,108 @@ Usage:
 If this command does not work, you can always use ```npm install iobroker.adapterName``` command to force the update or install. No instance will be created, you should call ```iobroker add iobroker.adapterName``` command after that one more time.
 
 ## iobroker install adapterName 
+Only installs the adapter in ioBroker and creates no instance. If adapter yet installed you will get following warning:
+
+```adapter "admin" yet installed. Use "upgrade" to install newer version.```
+
+## iobroker setup
+This command must be called if ioBroker was installed not with npm or windows installer (e.g. just copied from github and unpacked). It creates the default configuration file and prepares the data directories.
+
+You can call this command with parameter "first" to be sure that nothing will be overwritten if the config yet exists.
+
+Usage:
+```iobroker setup first``` - create configuration files if not yet created.
+
+## iobroker setup custom
+To enable multi-host configuration (experimental) this command must be called. Following questions must be answered:
+<pre><code>
+Type of objects DB [file, couch, redis], default [file]: 
+Host of objects DB(file), default[127.0.0.1]: enter IP address of the main system
+Port of objects DB(file), default[9001]: 
+Type of states DB [file, redis], default [file]: 
+Host of states DB (file), default[ip]: 
+Port of states DB (file), default[9000]: 
+</code></pre>
+You can just press ENTER to take the default value shown in \[\].
+
+**Note:** at the moment only *file* DB type is supported. If you change the ports you must be an expert. 
+
+**Note:** Check the firewall settings on the main host for the defined ports (9000/9001).
+
+## iobroker del adapterName
+Completely removes all instances and states of this adapter from ioBroker and deletes it on the disk.
+
+You cannot restore settings of the adapter instances after deletion.
+
+Usage:
+```iobroker del dwd``` - deletes all instances and code of adapter dwd from ioBroker.
+
+## iobroker del adapterName.instance
+Removes only specified instance of this adapter from ioBroker and **not** deletes it form the disk.
+
+You cannot restore settings of the adapter instance after deletion.
+
+Usage:
+```iobroker del dwd.0``` - deletes instance 0 of adapter dwd from ioBroker.
+
+## iobroker update \[repository url\]
+Full syntax: ```iobroker update \[repository url\]```
+
+Read the information from configured ioBroker repository. If ```\repository url\``` is set the information will be read from this repository.
+
+Usage:
+- ```iobroker update``` - List available version from configured (normally local) repository.
+- ```iobroker update https://raw.githubusercontent.com/ioBroker/ioBroker.js-controller/master/conf/sources-dist.json``` - List available version from online repository.
+
+*** to do: place here output of update ***
+<code><pre>
+</code></pre>
+
+This command changes nothing, just updates internal information about available adapter version and shows it.
+
+## iobroker upgrade
+Full syntax: ```iobroker upgrade \[repository url\]```
+
+Upgrades all adapters (not js-controller) if they are available with newer version in specified repository. If no repository link specified, so configured repository will be used.
+
+Usage:
+
+- ```iobroker upgrade``` - upgrade all adapters.
+- ```iobroker upgrade https://raw.githubusercontent.com/ioBroker/ioBroker.js-controller/master/conf/sources-dist.json``` - upgrade all adapters from online repository
+
+## iobroker upgrade self
+Full syntax: ```iobroker upgrade self \[repository url\]```
+
+This command upgrades ioBroker.js-controller to version, that will be found in repository. 
+
+**Note:** If specified or configured repository has lower version it will be downgraded to this version.
+
+- ```iobroker upgrade self``` - upgrade js-controller to version in the configured repository.
+- ```iobroker upgrade self https://raw.githubusercontent.com/ioBroker/ioBroker.js-controller/master/conf/sources-dist.json``` - upgrade js-controller to version from online repository.
+
+## iobroker upgrade adapterName
+Full syntax: ```iobroker upgrade adapterName \[repository url\]```
+
+## iobroker object get
+Full syntax: ```iobroker get objectId```
+
+## iobroker state get
+Full syntax: ```iobroker update \[repository url\]```
+
+## iobroker state getplain
+Full syntax: ```iobroker state getplain objectId```
+
+## iobroker state set
+Full syntax: ```iobroker state set objectId newValue```
+
+## iobroker state setplain
+Full syntax: ```iobroker state setplain objectId newValue```
+
+## iobroker clean
+## iobroker backup
+## iobroker restore
+Full syntax: ```iobroker restore \<backup name or path\>```
+
+
+
 
