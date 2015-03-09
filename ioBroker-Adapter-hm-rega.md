@@ -1,5 +1,5 @@
 ### Konfiguration:
-https://github.com/Homoran/ioBroker_Wiki/blob/master/ioBroker_hm_rega20150114.jpg
+![ioBroker Adapter hm-rega konfig](https://github.com/Homoran/ioBroker_Wiki/blob/master/ioBroker_hm_rega20150114.jpg)
 **Zuerst muss mindestens ein hm-rpc Adapter konfiguriert werden und aktiv sein!**
 **Mit der Installation von hm-rega wird auch ein hm-rpc installiert**
 
