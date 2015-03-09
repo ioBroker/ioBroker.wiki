@@ -34,7 +34,7 @@
      - mqtt
      - node-red
      - onkyo
-     - ping
+     - [ping](ioBroker-Adapter-ping)
      - pushover
      - [rickshaw](ioBroker-Adapter-rickshaw)
      - sayIt
