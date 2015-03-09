@@ -7,7 +7,7 @@
                - [ARM](ioBroker-Handbuch---Installation-Teil-1#installation-auf-einem-arm-einplatinencomputer)
                - [Vorbereitung](ioBroker-Handbuch-Installation-Teil-2)
                - [ioBroker Installation](ioBroker-Handbuch-Installation-Teil-2#Die-iobroker-installation)
-               - [Konfiguration](ioBroker-Handbuch-Installation-Teil-2#konfiguration-der-webui-von-iobroker-(admin))
+               - [Konfiguration](ioBroker-Handbuch-Installation-Teil-2#konfiguration-der-webui-von-iobroker-admin)
                - [der Multihost Modus](ioBroker-Handbuch-Installation-Teil-2#der-multihost-modus)
                - [Update und Upgrade](ioBroker-Handbuch-Installation-Teil-2#update-und-upgrade-der-adapter-und-des-controllers)
 
