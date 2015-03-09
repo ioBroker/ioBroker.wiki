@@ -23,7 +23,7 @@
      - graphite
      - highcharts
      - [History](ioBroker-Adapter-history)
-     - hm-rega
+     - [hm-rega](ioBroker-Adapter-hm-rega)
      - hm-rpc
      - hue
      - ical
