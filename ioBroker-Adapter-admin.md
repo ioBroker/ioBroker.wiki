@@ -36,7 +36,8 @@ Hat man auch noch den Adapter history installiert, kann man ausgewählte Datenpu
 **Skripte** Dieser Reiter ist nur aktiv, wenn auch der javascript-Adapter installiert ist.
 @todo@
 
-**Node-red**
+**Node-red** Dieser Reiter ist nur sichtbar, wenn auch der nodered-Adapter installiert ist.
+@todo@
 
 **hosts:** der Rechner, auf dem ioBroker installiert ist. Hier kann die aktuelle Version des js-Controllers upgedated werden. Liegt eine neue Version vor, erscheint die Beschriftung des Reiters in grüner Farbe.
 
