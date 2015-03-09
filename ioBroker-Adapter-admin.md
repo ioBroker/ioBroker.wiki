@@ -7,6 +7,8 @@ Dieser Adapter wird direkt bei der Installation von ioBroker angelegt.
 ###Konfiguration:
 Das Konfigurationsfenster des Adapters admin bietet folgende Einstellungen:
 
+![ioBroker Adapter admin Konfig](https://github.com/Homoran/ioBroker_Wiki/blob/master/iobroker_instance_admin_konfig.jpg)
+
 **IP:** Hier wird die IP-Adresse unter der der Adapter erreichbar ist eingegeben. Verschiedene Ipv4 und Ipv6 Möglichkeiten stehen zur Auswahl. Default ist 0.0.0.0. Dies sollte auch so stehen bleiben.
 
 **Port:** Hier wird der Port, unter der der Administrator aufgerufen werden kann eingestellt. Falls auf dem Server mehrere Webserver laufen muss dieser Port angepasst werden, damit es nicht zu Problemen wegen doppelter Portvergabe kommt.
@@ -29,9 +31,11 @@ Die verfügbaren Adapter sind alphabetisch sortiert. Bereits installierte Instan
 Wenn die Bezeichnung der Instanzen unterstrichen sind, kommt man direkt beim Anklicken der Bezeichnung auf die entsprechende Seite.
 
 **Objekte:** die verwalteten Objekte (z.B. die Geräte/Variablen/Programme der CCU)
+![ioBroker Adapter admin objects](https://github.com/Homoran/ioBroker_Wiki/blob/master/iobroker_instance_admin_objects.jpg)
 
 **Zustände:** Die aktuellen Zustände der Objekte
 Hat man auch noch den Adapter history installiert, kann man ausgewählte Datenpunkte loggen. Die geloggten Datenpunkte werden rechts ausgewählt und erscheinen dann mit einem grünen Logo.
+![ioBroker Adapter admin states](https://github.com/Homoran/ioBroker_Wiki/blob/master/iobroker_instance_admin_states.jpg)
 
 **Skripte** Dieser Reiter ist nur aktiv, wenn auch der javascript-Adapter installiert ist.
 @todo@
@@ -40,6 +44,9 @@ Hat man auch noch den Adapter history installiert, kann man ausgewählte Datenpu
 @todo@
 
 **hosts:** der Rechner, auf dem ioBroker installiert ist. Hier kann die aktuelle Version des js-Controllers upgedated werden. Liegt eine neue Version vor, erscheint die Beschriftung des Reiters in grüner Farbe.
+![ioBroker Adapter admin hosts](https://github.com/Homoran/ioBroker_Wiki/blob/master/ioBroker_admin_Hosts_update.jpg)
+um nach einer neuen Version zu suchen, klickt man auf das update-Icon am unteren linken Bildrand.
+
 
 **Aufzählungen:** Hier werden die Favoriten, Gewerke und Räume aus der CCU aufgelistet.
 
