@@ -17,3 +17,13 @@
      - artnet
      - b control em
      - [DWD](ioBroker-Adapter-dwd)
+     - email
+     - example
+     - geofency
+     - graphite
+     - highcharts
+     - history
+     - hm-rega
+     - hm-rpc
+     - hue
+     - ical
