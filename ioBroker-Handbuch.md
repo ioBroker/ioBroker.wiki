@@ -1,15 +1,10 @@
 ## [Einleitung](Einleitung)
  - [Betriebssysteme und Hardware](Einleitung#betriebssystem-und-hardware)
-
       - [Adapterübersicht](Einleitung#adapter)
-
           - [Installation](Installation)
                - [Grundlagen](ioBroker-Handbuch---Installation-Teil1)
-
                - [Windows](ioBroker-Handbuch---Installation-Teil1#installation-unter-windows)
-
                - [ARM](ioBroker-Handbuch---Installation-Teil1#installation-auf-einem-arm-einplatinencomputer)
-
 
  - ###Adapter
 
