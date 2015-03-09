@@ -10,5 +10,5 @@
 
      - [admin](ioBroker-Adapter-admin)
      - artnet
-     - b
+     - b control em
      - [DWD](ioBroker-Adapter-dwd)
