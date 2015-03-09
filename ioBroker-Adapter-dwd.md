@@ -10,9 +10,7 @@ Die Zugangsdaten (Benutzer, Passwort), die man nach der Anmeldung beim DWD erhal
 Um eine regionale Vorhersage zu bekommen gibt man noch Bundesland aus dem pulldown-Menü sowie das Autokennzeichen des Kreises oder der Stadt ein.
 Die Daten im Konfigurationsfenster speichern und das Fenster schließen.
 
-In der Liste die Zeile mit dem DWD-Adapter doppelklicken, dort wo bisher false stand einen Haken in die Checkbox setzen und mit Enter bestätigen. Dann noch die Zeitplanung einstellen. 
-
-Diese wird im Format eines Cronjobs angegeben, so bedeutet z.B.: 0,15,30,45 ****, dass zu jeder Stunde hh:00; hh:15; hh:30; und hh:45 die Daten abgerufen werden.
+In der Liste die Zeile mit dem DWD-Adapter doppelklicken, dort wo bisher false stand einen Haken in die Checkbox setzen und mit Enter bestätigen. Dann noch die Zeitplanung einstellen. Diese wird im Format eines Cronjobs angegeben, so bedeutet z.B.: `0,15,30,45 ****`, dass zu jeder Stunde hh:00; hh:15; hh:30; und hh:45 die Daten abgerufen werden.
 
 ### Bedienung: 
 eine manuelle Bedienung des Adapters findet nicht statt. Anhand des Zeitschemas werden die Daten über ftp vom Server des DWD heruntergeladen und in die Datenpunkte geschrieben.
