@@ -26,4 +26,24 @@
      - [hm-rega](ioBroker-Adapter-hm-rega)
      - [hm-rpc](ioBroker-Adapter-hm-rpc)
      - hue
-     - ical
+     - [ical](ioBroker-Adapter-ical)
+     - javascript
+     - knx
+     - legacy
+     - mobile
+     - mqtt
+     - node-red
+     - onkyo
+     - ping
+     - pushover
+     - rickshaw
+     - sayIt
+     - socketio
+     - sonos
+     - telnet
+     - virtual
+     - vis
+     - web
+     - websocket
+     - yr
+     - zwave
