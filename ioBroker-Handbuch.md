@@ -7,6 +7,7 @@
                - [ARM](ioBroker-Handbuch---Installation-Teil-1#installation-auf-einem-arm-einplatinencomputer)
                - [Vorbereitung](ioBroker-Handbuch-Installation-Teil-2)
                - [ioBroker Installation](ioBroker-Handbuch-Installation-Teil-2#Die-iobroker-installation)
+               - [Konfiguration](ioBroker-Handbuch-Installation-Teil-2#die-konfiguration-von-iobroker-admin-(webui))
 
  - ####Adapter
 
