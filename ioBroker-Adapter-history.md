@@ -29,4 +29,4 @@ Ein Klick auf das Uhrensymbol öffnet die geloggten Daten:
 Im Reiter Table werden die Daten tabellarisch angezeigt. Eine Sortierung kann durch Anklicken der Spaltenköpfe geändert werden.
 
 Im Reiter Chart kann bei installiertem Rickshaw-Adapter eine Verlaufsgrafik angezeigt werden.
-https://github.com/Homoran/ioBroker_Wiki/blob/master/ioBroker_Adapter_rickshaw03.jpg
+![Graph](https://github.com/Homoran/ioBroker_Wiki/blob/master/ioBroker_Adapter_rickshaw03.jpg)
