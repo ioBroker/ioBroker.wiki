@@ -1,4 +1,4 @@
 Willkommen zu ioBroker wiki!
 
-## [ioBroker Handbuch](iobroker-handbuch)
+### [ioBroker Handbuch](iobroker-handbuch)
 
