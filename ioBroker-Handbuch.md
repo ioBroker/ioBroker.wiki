@@ -8,6 +8,7 @@
                - [Vorbereitung](ioBroker-Handbuch-Installation-Teil-2)
                - [ioBroker Installation](ioBroker-Handbuch-Installation-Teil-2#Die-iobroker-installation)
                - [Konfiguration](ioBroker-Handbuch-Installation-Teil-2#Konfiguration-der-WebUI-von-ioBroker-(admin))
+               - [der Multihost Modus](ioBroker-Handbuch-Installation-Teil-2#der-multihost-modus)
 
  - ####Adapter
 
