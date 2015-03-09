@@ -2,7 +2,7 @@
  - ####[Betriebssysteme und Hardware](Einleitung#betriebssystem-und-hardware)
       - [Adapterübersicht](Einleitung#adapter)
           - **Installation**
-               - [Grundlagen](ioBroker-Handbuch---Installation-Teil1)
+               - [Grundlagen](ioBroker-Handbuch-Installation-Teil1)
                - [Windows](ioBroker-Handbuch---Installation-Teil1#installation-unter-windows)
                - [ARM](ioBroker-Handbuch---Installation-Teil1#installation-auf-einem-arm-einplatinencomputer)
                - [Vorbereitung](ioBroker-Handbuch-Installation-Teil-2)
