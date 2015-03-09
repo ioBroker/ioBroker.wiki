@@ -26,7 +26,6 @@ Following commands are possible:
 - [iobroker state get objectId](#iobroker-state-get)
 - [iobroker state getplain objectId](#iobroker-state-getplain)
 - [iobroker state set objectId newValue](#iobroker-state-set)
-- [iobroker state setplain objectId newValue](#iobroker-state-setplain)
 - [iobroker setup](#iobroker-state-setplain)
 - [iobroker clean](#iobroker-clean)
 - [iobroker backup](#iobroker-backup)
