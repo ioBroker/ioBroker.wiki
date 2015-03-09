@@ -42,7 +42,7 @@
      - sonos
      - telnet
      - virtual
-     - vis
+     - [vis](ioBroker-Adapter-vis)
      - web
      - websocket
      - yr
