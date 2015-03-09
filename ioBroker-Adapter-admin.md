@@ -1,5 +1,5 @@
 ##admin
-Der Adapter admin dient der Bedienung der gesamten ioBroker-Installation. Er stellt ein Webinterface zur Verfügung. Dieses wird unter der <IP-Adresse des Servers>:8081 aufgerufen.
+Der Adapter admin dient der Bedienung der gesamten ioBroker-Installation. Er stellt ein Webinterface zur Verfügung. Dieses wird unter der \<IP-Adresse des Servers\>:8081 aufgerufen.
 
 Dieser Adapter wird direkt bei der Installation von ioBroker angelegt.
 
