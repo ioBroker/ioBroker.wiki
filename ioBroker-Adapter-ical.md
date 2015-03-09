@@ -45,6 +45,8 @@ Sollte ein Termin am heutigen Tage (ganztägige Termine) oder zur aktuellen Uhrz
 ### Bedienung:
 Über das Icon „Bleistift“ wir die Instanz aktiviert, indem unter „Aktiviert“ ein Haken gesetzt wird. 
 
-Unter „Zeitplanung“ wird ein Zeitschema eingetragen, wie oft der Adapter den Kalender abrufen und auf neue Einträge überprüfen soll. So bedeutet die Voreinstelling von 0,30 ****, dass zu jeder vollen und halben Stunde die Daten neu eingelesen werden.
+Unter „Zeitplanung“ wird ein Zeitschema eingetragen, wie oft der Adapter den Kalender abrufen und auf neue Einträge überprüfen soll. 
+
+So bedeutet die Voreinstellung von 0,30 ****, dass zu jeder vollen und halben Stunde die Daten neu eingelesen werden.
 
 Anschließend mit dem Icon „Haken“ sichern und schließen.
