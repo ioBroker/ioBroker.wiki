@@ -164,9 +164,49 @@ Usage:
 - ```iobroker update``` - List available version from configured (normally local) repository.
 - ```iobroker update https://raw.githubusercontent.com/ioBroker/ioBroker.js-controller/master/conf/sources-dist.json``` - List available version from on-line repository.
 
-*** to do: place here output of update ***
-<code><pre>
-</code></pre>
+```
+>./iobroker.js update
+Cannot get version of "virtual".
+Cannot get version of "geofency".
+update done
+Adapter    "zwave"         : 0.1.0
+Adapter    "yr"            : 0.1.2    , installed 0.1.2
+Adapter    "web"           : 0.2.6    , installed 0.2.6
+Adapter    "vis"           : 0.2.9    , installed 0.2.9
+Adapter    "virtual"
+Adapter    "sonos"         : 0.1.5    , installed 0.1.4 [Updateable]
+Adapter    "rickshaw"      : 0.2.1    , installed 0.2.1
+Adapter    "pushover"      : 0.1.0
+Adapter    "onkyo"         : 0.0.4
+Adapter    "telnet"        : 0.0.0
+Adapter    "socketio"      : 0.2.3    , installed 0.2.3
+Adapter    "simple-api"    : 0.0.3    , installed 0.0.3
+Adapter    "sayit"         : 0.3.0    , installed 0.3.0
+Adapter    "ping"          : 0.1.3    , installed 0.1.3
+Adapter    "node-red"      : 0.1.5    , installed 0.1.5
+Adapter    "mqtt"          : 0.1.6    , installed 0.1.5 [Updateable]
+Adapter    "mobile"        : 0.0.2
+Adapter    "legacy"        : 0.1.12
+Adapter    "knx"           : 0.0.1
+Controller "js-controller" : 0.5.14   , installed 0.5.14
+Adapter    "javascript"    : 0.2.3    , installed 0.2.3
+Adapter    "ical"          : 0.0.2    , installed 0.0.1 [Updateable]
+Adapter    "hmm"           : 0.0.15   , installed 0.0.16
+Adapter    "hue"           : 0.2.0    , installed 0.2.0
+Adapter    "hm-rpc"        : 0.3.5    , installed 0.3.4 [Updateable]
+Adapter    "hm-rega"       : 0.1.17   , installed 0.1.17
+Adapter    "history"       : 0.1.3    , installed 0.1.3
+Adapter    "highcharts"    : 0.0.0
+Adapter    "graphite"      : 0.1.0
+Adapter    "geofency"
+Adapter    "example"       : 0.1.1    , installed 0.1.1
+Adapter    "email"         : 0.1.0
+Adapter    "dwd"           : 0.1.7    , installed 0.1.7
+Adapter    "cul"           : 0.0.2    , installed 0.0.3
+Adapter    "b-control-em"  : 0.1.1
+Adapter    "artnet"        : 0.0.3
+Adapter    "admin"         : 0.3.21   , installed 0.3.20 [Updateable]
+```
 
 This command changes nothing, just updates internal information about available adapter version and shows it.
 
@@ -203,17 +243,48 @@ This command upgrades specified adapter to version, that will be found in reposi
 ## iobroker object get
 Full syntax: ```iobroker get objectId```
 
+Reads from command line the description of the object:
+C:\pWork>iobroker object get system.adapter.admin.0.uptime
+
+```
+>./iobroker object get system.adapter.admin.0.uptime
+{
+  "_id":"system.adapter.admin.0.uptime",
+  "type":"state",
+  "common":{"name":"admin.0.uptime","type":"number","role":"indicator.state","unit":"seconds"},
+  "native":{}
+}
+```
+**Note:** Normally output is not formatted.
+
 ## iobroker state get
-Full syntax: ```iobroker update \[repository url\]```
-
+Full syntax: ```iobroker state get stateId```
+Read JSON value of the state:
+```
+>./iobroker state get system.adapter.admin.0.uptime
+{"val":496,"ack":true,"ts":1425925626,"from":"system.adapter.admin.0","lc":1425925626}
+```
 ## iobroker state getplain
-Full syntax: ```iobroker state getplain objectId```
+Full syntax: ```iobroker state getplain stateId```
 
+Read plain value of the state as a list attributes:
+```
+>./iobroker state getplain system.adapter.admin.0.uptime
+571
+true
+system.adapter.admin.0
+1425925701
+1425925701
+```
 ## iobroker state set
-Full syntax: ```iobroker state set objectId newValue```
+Full syntax: ```iobroker state set stateId newValue ack```
 
-## iobroker state setplain
-Full syntax: ```iobroker state setplain objectId newValue```
+Set value of the state. "ack is by default = false.
+
+```>iobroker state setplain sayit.0.tts.text "Текст сказать"```
+```>iobroker state setplain adapter.0.states.temperature 28.5 true```
+
+There is no error message if ID is wrong.
 
 ## iobroker clean
 ## iobroker backup
