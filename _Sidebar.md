@@ -14,7 +14,7 @@
 ***
 
 * [Home - Deutsch](Home-\(Deutsch\))
-     * [ioBroker Handbuch](ioBroker-Handbuch)
+     * [ioBroker Handbuch](ioBroker Handbuch)
           - [Einleitung](Einleitung)
                - [OS und HW](Einleitung#betriebssystem-und-hardware)
                - [Adapter](Einleitung#adapter)
