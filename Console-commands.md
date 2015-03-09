@@ -280,9 +280,9 @@ Full syntax: ```iobroker state set stateId newValue ack```
 
 Set value of the state. "ack is by default = false.
 
-```>iobroker state setplain sayit.0.tts.text "Текст сказать"```
+```>iobroker state set sayit.0.tts.text "Текст сказать"```
 
-```>iobroker state setplain adapter.0.states.temperature 28.5 true```
+```>iobroker state set adapter.0.states.temperature 28.5 true```
 
 There is no error message if ID is wrong.
 
