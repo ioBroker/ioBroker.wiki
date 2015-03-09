@@ -22,7 +22,7 @@
      - geofency
      - graphite
      - highcharts
-     - history
+     - [History](ioBroker-Adapter-history)
      - hm-rega
      - hm-rpc
      - hue
