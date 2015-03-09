@@ -12,9 +12,11 @@ Das Konfigurationsmenü öffnet sich:
 **Aktiviert:** Logging des Datenpunktes aktivieren
 Nur Änderungen aufzeichnen: Es werden nur Werte gespeichert, wenn sich der Wert des Datenpunktes ändert. Das spart Speicherplatz.
 
+**Entprellzeit:** Der Vorgabewert liegt bei 10000msec.
+
 **minimale Anzahl Datenpunkte in Redis:** Anzahl der Datenpunkte, die in der schnellen Datenbank Redis gehalten werden sollen, der Rest wird in CouchDB gespeichert
 
-**CouchDB Vorhaltezeit:** Hier kann man einstellen, ob und wann ältere Daten in der CouchDB automatisch wieder gelöscht werden sollen.
+**DB Vorhaltezeit:** Hier kann man einstellen, ob und wann ältere Daten in der DB automatisch wieder gelöscht werden sollen.
 
 Anschließend die Konfiguration speichern und das Fenster schließen.
 Die entsprechende Uhr ist jetzt grün markiert.
