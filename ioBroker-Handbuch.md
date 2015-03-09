@@ -6,8 +6,8 @@
                - [Grundlagen](ioBroker-Handbuch---Installation-Teil1)
                - [Windows](ioBroker-Handbuch---Installation-Teil1#installation-unter-windows)
                - [ARM](ioBroker-Handbuch---Installation-Teil1#installation-auf-einem-arm-einplatinencomputer)
-               - [Vorbereitung](ioBroker-Handbuch---Installation-Teil-2)
-               - [ioBroker Installation](ioBroker-Handbuch---Installation-Teil-2#iobroker-installation)
+               - [Vorbereitung](ioBroker-Handbuch-Installation-Teil-2)
+               - [ioBroker Installation](ioBroker-Handbuch-Installation-Teil-2#iobroker-installation)
 
  - ####Adapter
 
