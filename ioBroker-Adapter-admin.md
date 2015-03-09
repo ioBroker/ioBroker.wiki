@@ -40,11 +40,11 @@ Hat man auch noch den Adapter history installiert, kann man ausgewählte Datenpu
 
 **hosts:** der Rechner, auf dem ioBroker installiert ist. Hier kann die aktuelle Version des js-Controllers upgedated werden. Liegt eine neue Version vor, erscheint die Beschriftung des Reiters in grüner Farbe.
 
-**Aufzählungen:** @todo@
+**Aufzählungen:** Hier werden die Favoriten, Gewerke und Räume aus der CCU aufgelistet.
 
 **Benutzer:** Hier können Benutzer angelegt werden. Dazu links unten auf das (+) klicken. Standardmäßig ist der Administrator angelegt.
 
-**Gruppen:** Hier können durch den Klick auf das (+) am unteren linken Bildrand Gruppen angelegt werden. 
+**Gruppen:** Hier können durch den Klick auf das (+) am unteren linken Bildrand Usergruppen angelegt werden. 
 
 Über das Pulldownmenü werden die angelegten User den Gruppen (auch mehreren) zugeordnet.
 
