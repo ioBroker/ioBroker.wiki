@@ -7,6 +7,7 @@ Eine Konfiguration ist nicht nötig
 
 ### Bedienung:
 Der Adapter wird über \<IPdesServers\>:8082/rickshaw/ oder über den Hyperlink im Reiter Instanzen des admin-Adapter aufgerufen.
+![ioBroker Adapter rickshaw](https://github.com/Homoran/ioBroker_Wiki/blob/master/ioBroker_Adapter_rickshaw00.jpg)
 
 Die Eingabefelder gliedern sich in 5 Blöcke:
 
@@ -63,6 +64,7 @@ Smoothing: Angabe, ob die Kurve über mehrere Punkte geglättet werde soll. Je h
 
 **After comma:**  gibt die Genauigkeit der Datenpunkte mit der Anzahl der Dezimalstellen an.
 
-Anhand der gemachten Einstellungen wird eine Grafik erstellt. Gleichzeitig wird ein Link mit allen Parametern erstellt, den man durch Anklicken des Buttons open im Browser öffnet.
+Anhand der gemachten Einstellungen wird eine Grafik erstellt. Gleichzeitig wird ein Link mit allen Parametern erstellt, den man durch Anklicken des Buttons `open` im Browser öffnet.
+![ioBroker Adapter rickshaw02](https://github.com/Homoran/ioBroker_Wiki/blob/master/ioBroker_Adapter_rickshaw05.jpg)
 
 Wenn man diese Seite bookmarked kann man jederzeit diese Darstellung mit aktuellen Daten aufrufen.
