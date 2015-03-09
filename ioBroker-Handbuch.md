@@ -24,6 +24,6 @@
      - highcharts
      - [History](ioBroker-Adapter-history)
      - [hm-rega](ioBroker-Adapter-hm-rega)
-     - hm-rpc
+     - [hm-rpc](ioBroker-Adapter-hm-rpc)
      - hue
      - ical
