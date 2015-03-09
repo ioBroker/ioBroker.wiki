@@ -37,7 +37,7 @@
      - [ping](ioBroker-Adapter-ping)
      - pushover
      - [rickshaw](ioBroker-Adapter-rickshaw)
-     - sayIt
+     - [sayIt](ioBroker-Adapter-sayit)
      - socketio
      - sonos
      - telnet
