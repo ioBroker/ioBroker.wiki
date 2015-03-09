@@ -36,7 +36,7 @@
      - onkyo
      - ping
      - pushover
-     - rickshaw
+     - [rickshaw](ioBroker-Adapter-rickshaw)
      - sayIt
      - socketio
      - sonos
