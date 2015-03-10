@@ -287,8 +287,44 @@ Set value of the state. "ack is by default = false.
 There is no error message if ID is wrong.
 
 ## iobroker clean
+Cleans all settings of ioBroker. **You cannot restore settings if you call this command.**
+
+```
+>iobroker clean yes
+Deleted 205 objects.
+Restarting ioBroker...
+```
+
 ## iobroker backup
+Backup settings of ioBroker in zip file. Backup files will be created in _backups_ directory and have names:
+```2015_02_10-17_49_45_backupIoBroker.tar.gz``` with current date and time.
+
+**Note:** not yet finished
+
 ## iobroker restore
 Full syntax: ```iobroker restore \<backup name or path\>```
 
 
+## iobroker file read
+todo
+
+## iobroker file write
+todo
+
+## iobroker list hosts
+todo
+
+## iobroker list adapters
+todo
+
+## iobroker list instances
+todo
+
+## iobroker list enums
+todo
+
+## iobroker list users
+todo
+
+## iobroker list groups
+todo
