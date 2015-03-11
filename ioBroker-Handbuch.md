@@ -25,6 +25,7 @@
      - [History](ioBroker-Adapter-history)
      - [hm-rega](ioBroker-Adapter-hm-rega)
      - [hm-rpc](ioBroker-Adapter-hm-rpc)
+     - hmm
      - hue
      - [ical](ioBroker-Adapter-ical)
      - javascript
@@ -33,6 +34,7 @@
      - mobile
      - mqtt
      - node-red
+     - occ
      - onkyo
      - [ping](ioBroker-Adapter-ping)
      - pushover
