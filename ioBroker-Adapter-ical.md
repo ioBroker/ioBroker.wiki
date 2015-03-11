@@ -2,7 +2,7 @@ Der ical Adapter liest Kalender im .ics Format von einer URL ein und stellt dies
 
 Die Termine werden zeilenweise dargestellt und können mit Attributen versehen werden.
 
-Kalender können z.B. google Kalender oder Apple Kalender sein. Auch freigegeben Kalender mit einer URL auf einem NAS lassen sich einlesen.
+Kalender können z.B. google Kalender oder Apple Kalender sein. Auch freigegebene Kalender mit einer URL auf einem NAS lassen sich einlesen.
 
 ### Konfiguration:
 ![ioBroker Adapter ical konfig](https://github.com/Homoran/ioBroker_Wiki/blob/master/ioBroker_Adapter_iCal_kpl.jpg)
