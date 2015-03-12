@@ -1,4 +1,7 @@
 # Guide for adapter developers (javascript/NodeJS)
+
+## Data structure - Objects and states
+
 Adapter in ioBroker is independent process, that read and writes objects and states in central data storage.
 Data storage can be represented as database(redis/couchDB) or just text file, but the connection way is always the same - via API. That means, the developer should not care about what the database it is and how the data will be stored and delivered there.
 
@@ -37,29 +40,120 @@ The state ID must always start with channel name and channel name with device na
 
 It is used by build the coordination of device, channels and states in hierarchy.
 
-If adapter is not so complex, the devices and even channels can be omitted. 
+**Note:** If adapter is not so complex, the devices and even channels can be omitted. 
 
+**Adapter** is just the package of files and placed in _node_modules_ directory. 
+For every adapter can be found the description of this adapter in object "_system.adapter.adapterName_". It is just the fields "common" and "native" from the io-package.json file. This entry is created automatically when _iobroker install adapterName_ or _iobroker add adapterName_ called. If the adapter was installed with _npm install iobroker.adapterName_ no entry will be created till first instance creation. But it is not so important. The required for "updates" information will be read from _io-package.json_ directly.
+Full list of common settings for adapter can be found [here](https://github.com/ioBroker/ioBroker/blob/master/doc/SCHEMA.md#adapter)
 
-## Directory structure:
-admin
-index.html
-xxx.png - optional
-www - optional
-lib - optional
-package.json - mandatory
-io-package.json - mandatory
-main.js - mandatory (can be xxx.js)
+**Instance** is an instance of adapter. Depends on type of adapter it can be created more than one instances, but for some adapters there is no use to create more, e.g. vis or rickshaw and the inctances of them can be created only once. This behavior is controlled by flags in _io-package.json_. 
+
+For every created instance can be found the configuration object in the data storage. It contains the settings for this instance of adapter. Normally it consist of "common" and "native" settings. Common settings are:
+- enabled: true/false
+- host name where this instance must run
+- mode: none, daemon, subscribe, schedule, once
+
+Description can be found [here](https://github.com/ioBroker/ioBroker/blob/master/doc/SCHEMA.md#instance)
+
+"Native" settings consist of **specific** configuration for this adapter, e.g.: IP address of device, device settings and so on.
+
+**Note:** Instances can run on different host (in multi-hosts systems) and the adapters can have different version on different hosts.
+
+## Directory structure of adapter
+Adapter package must have some mandatory directories and files:
+
+- admin (mandatory directory)
+    - index.html
+    - xxx.png - optional, better if it has name adapterName.png (any image formats are supported: jpeg, jpg, svg, bmp, ...)
+- www - (optional directory)
+- lib - (mandatory directory, because of utils.js)
+  - utils.js
+- package.json - mandatory
+- io-package.json - mandatory
+- main.js - mandatory (can be adapterName.js)
+
+**Note**: lib/utils.js is common for all adapters file and used to detect the position of js-controller and accordingly path to iobroker.js-controller/lib/adapter.js. Most actual utils.js can be downloaded [here](https://github.com/ioBroker/ioBroker.build/blob/master/adapters/utils.js). _Do not change this file._
 
 ## Naming
-ioBroker.xxx (on git), 
-iobroker.xxx for npm in package.json, 
-main.js/xxx.js as start file, 
-name of adapter must be unique and lowercase. 
+Adapter must must follow some naming convention to be accepted and started by ioBroker controller.
+
+1. On github (or somewhere else) it must have name _io**B**roker.adapterName_. 
+2. If the adapter will be available on npm it must have name _io**b**roker.adapterName_, because npm doe snot allow capital letters in package names. It can be defined in in _package.json_
+3. GUI html file for configuration of adapter must have name admin/index.html. It can be more files in the "admin" directory, but index.html must exist.
+3. The start file of adapter must have name _main.js_ or _adapterName.js_.  
+4. Name of adapter must be unique, lowercase, with no special characters and without spaces. "-", "_" are allowed in the name of adapter.
 
 ## Structure of io-package.json
-common - https://github.com/ioBroker/ioBroker/bl ... md#adapter - common settings for all instances(adapters) 
-native - instance specific settings 
+io-package.json is used by js-controller to show information about adapter and to know how to treat it.
+Complete description of all fields in common part can be found [here](https://github.com/ioBroker/ioBroker/blob/master/doc/SCHEMA.md#adapter)
+
+### Common fields
+Most important fields in **common** are:
+
+- name: mandatory. Name of adapter without "ioBroker.", like adapterName and not "ioBroker.adapterName"
+- version: mandatory. Must be same as in package.json.
+- title: mandatory. Short name of adapter, like "Adapter name"
+- desc: mandatory. Description of adapter. It can be a string like, "This adapter do this and that" or can be an object like: 
+
+```
+{
+   "en": "This adapter do this and that",
+   "de": "Dieser Aadpter mach das und jenes",
+   "ru": "Этот драйвер делает то и это"
+}
+```
+If no entry exist for current language the description in English will be shown.
+
+- platform: mandatory. Actual only "Javascript/Node.js" is supported.
+- mode: mandatory. Mode how the adapter must be started.
+- enabled: optional. It can be defined to true so the instance will be activated after addition.
+
+### Object fields
 objects - static objects for all instances of adapter (xxx.object)
+By installation of adapter (not the instance creation) some predefined objects (normally that describe something) can be created automatically. These objects must not depend on some specific instance and are common for all instances of this adapter. For example [hm-rpc](https://github.com/ioBroker/ioBroker.hm-rpc/blob/master/io-package.json) adapter has the structure description of all HomeMatic devices. 
+
+Additionally the new views can be defined. In SQL they are called ["stored procedure"](http://en.wikipedia.org/wiki/Stored_procedure) and in couchDB - [views](http://guide.couchdb.org/editions/1/en/views.html). 
+
+**Note**: do not mix with "vis" views.
+
+For view definitions the javascript language is used. Here is the sample:
+```
+{
+	"_id": "_design/hm-rpc",
+	"language": "javascript",
+	"views": {
+		"listDevices": {
+			"map": "function(doc) {\n  if (doc._id.match(/^hm-rpc\\.[0-9]+\\.\\*?[A-Za-z0-9_-]+(\\.[0-9]+)?$/)) {\n   emit(doc._id, {ADDRESS:(doc.native?doc.native.ADDRESS:''),VERSION:(doc.native?doc.native.VERSION:'')});\n  }\n}"
+		},
+		"paramsetDescription": {
+			"map": "function(doc) {\n  if (doc._id.match(/^hm-rpc\\.meta/) && doc.meta.type === 'paramsetDescription') {\n   emit(doc._id, doc);\n  }\n}"
+		}
+	}
+}
+```
+
+Here are two views defined for hm-rpc adapter: "listDevices" and "paramsetDescription". They returns the set of filtered by view condition objects from data store. It can effective (if CouchDB used) request the specified list of objects.
+
+To use view:
+
+```
+adapter.objects.getObjectView('hm-rpc', 'listDevices', 
+     {startkey: 'hm-rpc.' + adapter.instance + '.', endkey: 'hm-rpc.' + adapter.instance + '.\u9999'}, 
+     function (err, doc) {
+	if (doc) {	
+		for (var i = 0; i < doc.rows.length; i++) {
+			 var id  = doc.rows[i].id;
+			 var obj = doc.rows[i].value;
+			 console.log('Found ' + id + ': ' + JSON.stringify(obj));
+		}
+	} else {
+		console.log('No objects found: ' + err);
+	}
+});
+```
+
+
+### Instance object fields
 instanceObjects - static objects for one instance (xxx.0.object)
 
 ## Short strucutre of [package.json](https://docs.npmjs.com/files/package.json) with link to full list
