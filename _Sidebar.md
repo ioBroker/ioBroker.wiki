@@ -10,6 +10,7 @@
           - [Create Adapter](Installation,-setup-and-first-steps-with-an-ioBroker-Development-Environment#how-to-create-the-first-own-adapter-like-hmm-homematic-manager-integration)
 
     * [Console commands](Console-commands)
+    * [Adapter Development Documentation](Adapter-Development-Documentation)
 
 ***
 
