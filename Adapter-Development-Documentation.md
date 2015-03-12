@@ -26,7 +26,12 @@ You can explore the objects in admin adapter on the "Objects"-tab.
 
 The states can be found on "States"-tab.
 
-The states can be grouped in channels and the channels in devices. Here is a sample of Homematic groups and channels:
+The name of object consists of different parts. Every part is divided by "." from each other. 
+There is a system objects (name starts with _ or "system.") and adapter objects (name starts with _adapterName_).
+
+**Note:** here and forth **adapterName** is the name of adapter that developer wants to create.
+
+The states can be grouped in channels and the channels in devices. Here is a example of Homematic groups and channels:
 
 - hm-rpc.0.IEQ1234567 - device
   - hm-rpc.0.IEQ1234567.0 - channel
@@ -46,18 +51,44 @@ It is used by build the coordination of device, channels and states in hierarchy
 For every adapter can be found the description of this adapter in object "_system.adapter.adapterName_". It is just the fields "common" and "native" from the io-package.json file. This entry is created automatically when _iobroker install adapterName_ or _iobroker add adapterName_ called. If the adapter was installed with _npm install iobroker.adapterName_ no entry will be created till first instance creation. But it is not so important. The required for "updates" information will be read from _io-package.json_ directly.
 Full list of common settings for adapter can be found [here](https://github.com/ioBroker/ioBroker/blob/master/doc/SCHEMA.md#adapter)
 
-**Instance** is an instance of adapter. Depends on type of adapter it can be created more than one instances, but for some adapters there is no use to create more, e.g. vis or rickshaw and the inctances of them can be created only once. This behavior is controlled by flags in _io-package.json_. 
+**Instance** is an instance of adapter. Depends on type of adapter it can be created more than one instances, but for some adapters there is no use to create more, e.g. vis or rickshaw and the instances of them can be created only once. This behavior is controlled by flags in _io-package.json_. 
 
-For every created instance can be found the configuration object in the data storage. It contains the settings for this instance of adapter. Normally it consist of "common" and "native" settings. Common settings are:
-- enabled: true/false
-- host name where this instance must run
-- mode: none, daemon, subscribe, schedule, once
+For every created instance can be found the configuration object in the data storage under "_system.adapter.adapterName.X_" ID, where X is the adapter instance number. It contains the settings for this instance of the adapter. Normally it consist of "common" and "native" settings. Common settings are:
+
+- enabled: true/false;
+- host: host name where this instance must run;
+- mode: none, daemon, subscribe, schedule, once;
 
 Description can be found [here](https://github.com/ioBroker/ioBroker/blob/master/doc/SCHEMA.md#instance)
 
 "Native" settings consist of **specific** configuration for this adapter, e.g.: IP address of device, device settings and so on.
 
-**Note:** Instances can run on different host (in multi-hosts systems) and the adapters can have different version on different hosts.
+**Note:** Instances can run on different hosts (in multi-hosts systems) and the adapters can have different version on different hosts.
+
+All adapter instance object IDs starts with _adapterName.X_, where X is number of adapter instance.
+
+Objects have different [types](https://github.com/ioBroker/ioBroker/blob/master/doc/SCHEMA.md#object-types) for different purposes.
+
+For every adapter (not the instance) following objects will be created automatically:
+
+- system.adapter.adapterName: Description of adapter (like name, version number, ...)
+- adapterName: Object that consists of HTML/JS/CSS files from "www" directory of adapter. This object wil lbe created only if "www" directory is found in adapter package.
+- adapterName.admin: Object that consists of HTML/JS/CSS files from "admin" directory of adapter package.
+
+
+For every adapter instance X following objects will be created automatically:
+
+- system.adapter.adapterName.X: configuration of adapter instance
+- system.adapter.adapterName.X.alive: indication if instance alive (send messages every 30 seconds)
+- system.adapter.adapterName.X.connected: indication if instance is connected to data storage, because it can be connected, but because of deadlock can not send alive messages.
+- system.adapter.adapterName.X.memHeapTotal: memory usage
+- system.adapter.adapterName.X.memHeapUsed: memory usage
+- system.adapter.adapterName.X.memRss: memory usage
+- system.adapter.adapterName.X.uptime: How many seconds adapter runs.
+
+Explanation of memory states can be found [here](http://stackoverflow.com/questions/12023359/what-do-the-return-values-of-node-js-process-memoryusage-stand-for).
+
+If adapter has mode 'none', then alive, uptime, ... objects will not be created.
 
 ## Directory structure of adapter
 Adapter package must have some mandatory directories and files:
@@ -74,7 +105,7 @@ Adapter package must have some mandatory directories and files:
 
 **Note**: lib/utils.js is common for all adapters file and used to detect the position of js-controller and accordingly path to iobroker.js-controller/lib/adapter.js. Most actual utils.js can be downloaded [here](https://github.com/ioBroker/ioBroker.build/blob/master/adapters/utils.js). _Do not change this file._
 
-## Naming
+## File naming
 Adapter must must follow some naming convention to be accepted and started by ioBroker controller.
 
 1. On github (or somewhere else) it must have name _io**B**roker.adapterName_. 
@@ -86,6 +117,8 @@ Adapter must must follow some naming convention to be accepted and started by io
 ## Structure of io-package.json
 io-package.json is used by js-controller to show information about adapter and to know how to treat it.
 Complete description of all fields in common part can be found [here](https://github.com/ioBroker/ioBroker/blob/master/doc/SCHEMA.md#adapter)
+
+io-package.json will be read by "admin" to find out the online version of adapter.
 
 ### Common fields
 Most important fields in **common** are:
@@ -107,6 +140,22 @@ If no entry exist for current language the description in English will be shown.
 - platform: mandatory. Actual only "Javascript/Node.js" is supported.
 - mode: mandatory. Mode how the adapter must be started.
 - enabled: optional. It can be defined to true so the instance will be activated after addition.
+- license": license name under what the adapter is licensed;
+- loglevel": initial log level that will be set after creation of instance. Can be "debug", "info", "warn" or "error"
+- readme": link to readme page in internet. Used by admin adapter to show the link if "?" button clicked.
+- icon": icon name (not the path) of adapter icon. This icon must be in admin directory of adapter.
+- extIcon: icon path in internet to show the icon for adapter if the adapter is not yet installed.
+- keywords: key words as array to enable search in admin adapter.
+- localLink: link to adapter "www" files (or adapter server). "http://192.168.0.100"
+- type: following types are possible: hardware, social, storage, visual, api, scripting, weather, other, connection.
+
+**Note:** localLink can have special keys, that will be replaced by real values. 
+
+- %ip%: will be replaced with IP address defined in first "web" instance.
+- %field%, where field is attribute from "native" part of configuration of adapter instance. 
+
+E.g. "http://%ip%:%port%" will be shown as "http://192.168.0.1:8080", where "192.168.0.1" is IP address from "web" adapter and 8080 is value from "system.adapter.adapterName.X => native.port".
+
 
 ### Object fields
 objects - static objects for all instances of adapter (xxx.object)
@@ -140,35 +189,73 @@ To use view:
 adapter.objects.getObjectView('hm-rpc', 'listDevices', 
      {startkey: 'hm-rpc.' + adapter.instance + '.', endkey: 'hm-rpc.' + adapter.instance + '.\u9999'}, 
      function (err, doc) {
-	if (doc) {	
+	if (doc && doc.rows) {	
 		for (var i = 0; i < doc.rows.length; i++) {
 			 var id  = doc.rows[i].id;
 			 var obj = doc.rows[i].value;
 			 console.log('Found ' + id + ': ' + JSON.stringify(obj));
 		}
+                if (!doc.rows.length) console.log('No objects found.');
 	} else {
 		console.log('No objects found: ' + err);
 	}
 });
 ```
 
+Usage of _startkey_ and _endkey_ can be found on the [same page](http://guide.couchdb.org/editions/1/en/views.html) too.
+
+**Note:** usage of views is optional and demands from developer basic knowledge level about CouchDB.
 
 ### Instance object fields
-instanceObjects - static objects for one instance (xxx.0.object)
+Some specific objects or objects with type states can be defined in _instanceObjects_ of io-package.json.
 
-## Short strucutre of [package.json](https://docs.npmjs.com/files/package.json) with link to full list
-<pre><code>
+For every created instance all entries from _instanceObjects_ field will be created.
+
+For instance adapter _hm-rpc_ creates state "updated" for every instance to give a signal to other adapter, that some new devices are appeared in the data store and that they must be processed by hm-rega.
+```
+"instanceObjects": [
+	{
+		"_id": "updated",
+		"type": "state",
+		"common": {
+			"name": "Some new devices added",
+			"type": "bool",
+			"read":  true,
+			"write": true
+		}
+	}
+]
+```
+There is no need to give the full path of object and it cannot be done, because adapter instance is unknown. You can use special word "%INSTANCE%" in _common.name_ to show the it in the name of object. For instance:
+
+```
+"name": "Some new devices added in hm-rpc.%INSTANCE%",
+```
+
+Will be expanded to 
+
+```
+"name": "Some new devices added in hm-rpc.0,
+```
+
+by creation of first instance.
+
+## package.json
+package.json is the npm packet standart description file and the full description can be found under [https://docs.npmjs.com/files/package.json](https://docs.npmjs.com/files/package.json).
+
+Short structure of package.json:
+```
 {
-  "name": "iobroker.xxx",
+  "name": "iobroker.adapterName",
   "version": "0.0.1",
   "description": "Adapter XXX",
   "author": "myName<myemail@mail.com>"
-  "homepage": "https://github.com/yourgit/ioBroker.xxx",
-  "readme": "https://github.com/yourgit/ioBroker.xxx/blob/master/README.md",
-  "keywords": ["ioBroker", "xxx"],
+  "homepage": "https://github.com/yourgit/ioBroker.adapterName",
+  "readme": "https://github.com/yourgit/ioBroker.adapterName/blob/master/README.md",
+  "keywords": ["ioBroker", "adapterName"],
   "repository": {
     "type": "git",
-    "url": "https://github.com/yourgit/ioBroker.xxx"
+    "url": "https://github.com/yourgit/ioBroker.adapterName"
   },
   "dependencies": {
       "myPacket1": "~0.3.1",
@@ -186,14 +273,15 @@ instanceObjects - static objects for one instance (xxx.0.object)
     "grunt-exec": "~0.4.5"
   },
   "bugs": {
-    "url": "https://github.com/yourgit/ioBroker.xxx/issues"
+    "url": "https://github.com/yourgit/ioBroker.adapterName/issues"
   },
   "main": "main.js",
   "license": "MIT"
 }
-</code></pre>
+```
+- All fields are mandatory. devDependencies should be inside too to enable the grunt tasks.
 
-- All fields are mandatory. devDependencies should be inside too.
+### Deploying
 - How to publish on npm (Create account, npm init, npm publish)
 - Wait with the publish, till the version is really stable.
 - You cannot publish twice the same version. Increase version number to publish the changes.
