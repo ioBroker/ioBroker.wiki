@@ -1,3 +1,45 @@
+# Guide for adapter developers (javascript/NodeJS)
+Adapter in ioBroker is independent process, that read and writes objects and states in central data storage.
+Data storage can be represented as database(redis/couchDB) or just text file, but the connection way is always the same - via API. That means, the developer should not care about what the database it is and how the data will be stored and delivered there.
+
+There are two types of data in the storage:
+
+- Objects
+- States
+
+Objects are static description of some data point. States are the dynamic values of data points. So normally for every state there is a object with description. (But not vice versa).
+
+Objects additionally describes 
+- configuration of hosts, 
+- description of adapters, 
+- configuration of adapter instances, 
+- content of configuration HTML files, 
+- content of WEB files, 
+- enumerations, 
+- users
+- hierarchies of states (channels and devices)
+
+You can explore the objects in admin adapter on the "Objects"-tab. 
+
+The states can be found on "States"-tab.
+
+The states can be grouped in channels and the channels in devices. Here is a sample of Homematic groups and channels:
+
+- hm-rpc.0.IEQ1234567 - device
+  - hm-rpc.0.IEQ1234567.0 - channel
+    - hm-rpc.0.IEQ1234567.0.INFO - state
+    - hm-rpc.0.IEQ1234567.0.RSSI - state
+  - hm-rpc.0.IEQ1234567.0 - channel
+    - hm-rpc.0.IEQ1234567.0.STATE - state
+    - hm-rpc.0.IEQ1234567.0.BATTERY - state
+
+The state ID must always start with channel name and channel name with device name. E.g. in the state name **hm-rpc.0.IEQ1234567.0.INFO** - **hm-rpc.0.IEQ1234567.0** is channel name and **hm-rpc.0.IEQ1234567** is device name.
+
+It is used by build the coordination of device, channels and states in hierarchy.
+
+If adapter is not so complex, the devices and even channels can be omitted. 
+
+
 ## Directory structure:
 admin
 index.html
