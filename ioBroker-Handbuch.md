@@ -30,7 +30,7 @@
      - [History](ioBroker-Adapter-history)
      - [hm-rega](ioBroker-Adapter-hm-rega)
      - [hm-rpc](ioBroker-Adapter-hm-rpc)
-     - hmm
+     - [hmm](ioBroker-Adapter-hmm)
      - hue
      - [ical](ioBroker-Adapter-ical)
      - javascript
