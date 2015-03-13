@@ -10,6 +10,7 @@
                - [Konfiguration](ioBroker-Handbuch-Installation-Teil-2#konfiguration-der-webui-von-iobroker-admin)
                - [der Multihost Modus](ioBroker-Handbuch-Installation-Teil-2#der-multihost-modus)
                - [Update und Upgrade](ioBroker-Handbuch-Installation-Teil-2#update-und-upgrade-der-adapter-und-des-controllers)
+               - [Deinstallation von ioBroker]((ioBroker-Handbuch-Installation-Teil-2#Deinstallation-von-ioBroker)
 
  - ####Adapter
 
