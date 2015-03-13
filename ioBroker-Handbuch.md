@@ -12,6 +12,10 @@
           - [Update und Upgrade](ioBroker-Handbuch-Installation-Teil-2#update-und-upgrade-der-adapter-und-des-controllers)
           - [**Deinstallation von ioBroker**](ioBroker-Handbuch-Installation-Teil-2#deinstallation-von-iobroker)
 
+
+***
+
+
  - ####Adapter
 
      - [admin](ioBroker-Adapter-admin)
