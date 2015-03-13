@@ -1,5 +1,5 @@
 ## [Einleitung](Einleitung)
- - ####[Betriebssysteme und Hardware](Einleitung#betriebssystem-und-hardware)
+ - [**Betriebssysteme und Hardware**](Einleitung#betriebssystem-und-hardware)
       - [Adapterübersicht](Einleitung#adapter)
           - [**Installation**](Installation)
                - [Grundlagen](ioBroker-Handbuch---Installation-Teil-1)
