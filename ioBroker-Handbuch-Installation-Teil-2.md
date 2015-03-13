@@ -155,3 +155,14 @@ Sollte es bei diesem Vorgehen zu Problemen kommen kann man ggf. mit:
 `./iobroker restart`
 
 die alte Version überschreiben, wobei _adaptername_ durch den Namen des gewünschten Adapters zu ersetzen ist.
+
+
+### Deinstallation von ioBroker
+
+ioBroker kann restlos entfernt werden mit:
+
+`update-rc.d iobroker.sh remove
+rm /etc/init.d/iobroker.sh
+rm /opt/iobroker/* -R`
+
+In diesem Fall bleibt der Ordner /opt/iobroker bestehen. Falls dieser auch noch entefrnt werden soll kann das mit `rmdir /opt/iobroker/` geschehen.
