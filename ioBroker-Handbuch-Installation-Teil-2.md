@@ -161,10 +161,10 @@ die alte Version überschreiben, wobei _adaptername_ durch den Namen des gewüns
 
 ioBroker kann restlos entfernt werden mit:
 
-`update-rc.d iobroker.sh remove
+`update-rc.d iobroker.sh remove`
 
-rm /etc/init.d/iobroker.sh
+`rm /etc/init.d/iobroker.sh`
 
-rm /opt/iobroker/* -R`
+`rm /opt/iobroker/* -R`
 
 In diesem Fall bleibt der Ordner /opt/iobroker bestehen. Falls dieser auch noch entefrnt werden soll kann das mit `rmdir /opt/iobroker/` geschehen.
