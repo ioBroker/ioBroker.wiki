@@ -18,5 +18,4 @@ Dann noch die Zeitplanung einstellen. Diese wird im Format eines Cronjobs angege
 ### Bedienung: 
 eine manuelle Bedienung des Adapters findet nicht statt. Anhand des Zeitschemas werden die Daten über ftp vom Server des DWD heruntergeladen und in die Datenpunkte geschrieben.
 
-Anmeldung zur Grundversorgung des DWD, freier Direktzugriff
-Zur Anmeldung beim DWD zur Datenbank geht es [hier](http://www.dwd.de/bvbw/appmanager/bvbw/dwdwwwDesktop?_nfpb=true&_pageLabel=dwdwww_wetter_warnungen&T174800148261285830600274gsbDocumentPath=Navigation/Oeffentlichkeit/Homepage/Wetter__Ihre__Website/ftp-Zugriff__node.html?__nnn=true&_state=maximized&_windowLabel=T174800148261285830600274)
+Zur Anmeldung zur Grundversorgung des DWD, freier Direktzugriff beim DWD zur Datenbank geht es [hier](http://www.dwd.de/bvbw/appmanager/bvbw/dwdwwwDesktop?_nfpb=true&_pageLabel=dwdwww_wetter_warnungen&T174800148261285830600274gsbDocumentPath=Navigation/Oeffentlichkeit/Homepage/Wetter__Ihre__Website/ftp-Zugriff__node.html?__nnn=true&_state=maximized&_windowLabel=T174800148261285830600274)
