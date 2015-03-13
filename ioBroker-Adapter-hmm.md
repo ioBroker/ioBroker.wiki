@@ -1,0 +1,33 @@
+Der hmm Adapter installiert den [homematic-Manager](https://github.com/hobbyquaker/homematic-manager) und erlaubt die Konfiguration desselben.
+
+### Konfiguration:
+![ioBroker Adapter hmm konfig](https://github.com/Homoran/ioBroker_Wiki/blob/master/ioBroker_Adapter_hmm_konfig.jpg)
+
+**RPC Listen IP:** hier wird die IP angegeben, unter der der ioBroker Server von aussen erreichbar ist.
+
+**WebServer Port:** Hier wird der Port eingetragen unter dem das WebUI des Adapters auf dem ioBroker-Server zu erreichen ist. Dieser Port wird auch beim Betätigen des Links des Adapers auf dem Reiter Instances geöffnet.
+
+Bei der Konfiguration muss ein freier Port genommen werden
+
+**RPC Listen Port:** Der Port des ioBroker Servers, über den die RPC-Daten mittels XML-API abgerufen werden
+
+**RPC Listen Port Binary:** Der Port des ioBroker Servers, über den die RPC-Daten mittels BIN-RPC abgerufen werden
+
+**Daten Speicherpfad:** der Pfad auf dem ioBroker-Server, auf dem die rpc-Daten abgespeichert werden
+
+**Sprache:** Sprache der WebUI des Adapters
+
+**Tabelle Geräteliste:** 
+es können beliebig viele rpc-Quellen angegeben werden. Für jede muss es einen hm-rpc-Adapter geben. Die entsprechenden Daten sind in dieser Tabelle angegeben:
+
+**name:** name des rpc-Adapters
+
+**type:** ??
+
+**ip:** IP des Gerätes, von dem der hm-rpc Adapter die Daten ausliest
+
+**Port:** Port des Gerätes, von dem der hm-rpc Adapter die Daten ausliest
+
+**isCCU:** Falls es sich bei dem Gerät, aus dem die RPC-Daten ausgelesen werden um eine CCU handelt kann der Parameter isCCU auf true gesetzt werden, dann werden die Namen von Geräten und Kanälen aus der CCU-Logikschicht "ReGaHSS" ausgelesen und das binäre RPC Protokoll anstatt XML-RPC genutzt.
+
+**init:** muss auf true gesetzt werden, wenn der Reiter "Ereignisse" genutzt werden soll. Dann muss die IP-Adresse auf der der HomeMatic-Manager selbst erreichbar ist unter rpcListenIp eingetragen werden.
