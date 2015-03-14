@@ -17,6 +17,7 @@
      * [Create your first ioBroker Image]
      * [Upload it to the Docker Registry]
      * [Make changes persistent]
+     * [Save/Load your Docker Image]
      
 
 
