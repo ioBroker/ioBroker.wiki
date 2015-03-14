@@ -7,3 +7,11 @@ As described <a href="http://www.heise.de/developer/artikel/Anwendungen-mit-Dock
 </ul>
 <h3>Moving a Docker Image</h3>
 I moved (with the help of a USB Stick) the resulting RTC Container (1 GB) from one PC to another Linux PC and use it without problem.
+C1 with Docker 1.0.1
+<ul>
+	<li>docker save steve/rtc &gt;  '/media/steve/CORSAIR/stevetc.tar'</li>
+</ul>
+PC2 with Docker 1.4.1
+<ul>
+	<li>docker load &lt; '/media/steve/CORSAIR/stevetc.tar'</li>
+</ul>
