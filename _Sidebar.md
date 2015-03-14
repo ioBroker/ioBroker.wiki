@@ -13,10 +13,10 @@
     * [Adapter Development](Adapter-Development-Documentation)
 
     * [Docker and ioBroker] (Docker and ioBroker)
-     * Setup Docker on ARM Devices and x86
-     * Create your first ioBroker Image
-     * Upload it to the Docker Registry
-     * Make changes persistent
+     * [Setup Docker on ARM Devices and x86]
+     * [Create your first ioBroker Image]
+     * [Upload it to the Docker Registry]
+     * [Make changes persistent]
      
 
 
