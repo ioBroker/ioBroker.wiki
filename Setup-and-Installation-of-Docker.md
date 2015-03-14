@@ -6,7 +6,7 @@ As described <a href="http://www.heise.de/developer/artikel/Anwendungen-mit-Dock
 	<li>When you try to start the new Image with "docker run -it -p 9443:9443 steve/rtc" you get a message "Error: image steve/rtc:latest not found", because there is no lable "latest". Solution...put the label "502" at the end like "docker run -it -p 9443:9443 steve/rtc:502"</li>
 </ul>
 <h3>Moving a Docker Image</h3>
-I moved (with the help of a USB Stick) the resulting RTC Container (1 GB) from one PC to another Linux PC and use it without problem.
+I moved (with the help of a USB Stick) the resulting Docker Container (1 GB) from one PC to another Linux PC and use it without problem.
 C1 with Docker 1.0.1
 <ul>
 	<li>docker save steve/rtc &gt;  '/media/steve/CORSAIR/stevetc.tar'</li>
