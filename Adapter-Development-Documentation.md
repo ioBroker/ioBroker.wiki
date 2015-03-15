@@ -402,21 +402,21 @@ adapter.on('ready', function () {
 - log.warn(msg)
 - log.error(msg)
 
-name
-namespace
-config
-systemConfig (if options.systemConfig= true)
-adapterDir
-ioPack - io-package.json
-pack   - package.json
+- name
+- namespace
+- config
+- systemConfig (if options.systemConfig= true)
+- adapterDir
+- ioPack - io-package.json
+- pack   - package.json
 
 
 EVENTS:
-ready
-objectChange(id, obj) (Warning obj can be null if deleted)
-message(obj)
-stateChange(id, state) (Warning state can be null if deleted)
-unload
+- ready
+- objectChange(id, obj) (Warning obj can be null if deleted)
+- message(obj)
+- stateChange(id, state) (Warning state can be null if deleted)
+- unload
 
 
 
@@ -433,108 +433,22 @@ Create Configuration for Debug with node.js
 Flags for application: --force, instance, log level (you can start the adapter as "node xxx.js 1 debug --force", 1 is instance index (by default 0, debug is log level and --force means ignore "enabled: false" settings) 
 
 ## admin.html
-function showMessage(message, title, icon) 
-function getObject(id, callback) 
-function getState(id, callback) 
-    socket.emit('getState', id, function (err, res) {
-        if (!err && res) {
-            if (callback) callback(err, res);
-        } else {
-            if (callback) callback(null);
-        }
-    });
-}
 
-function getEnums(_enum, callback) 
-function getIPs(host, callback) 
-    if (typeof host == 'function') {
-        callback = host;
-        host = null;
-    }
-
-    socket.emit('getHostByIp', host || common.host, function (ip, _host) {
-        if (_host) {
-            host = _host;
-            var IPs4 = [{name: '[IPv4] 0.0.0.0', address: '0.0.0.0', family: 'ipv4'}];
-            var IPs6 = [{name: '[IPv6] ::',      address: '::',      family: 'ipv6'}];
-            if (host.native.hardware && host.native.hardware.networkInterfaces) {
-                for (var eth in host.native.hardware.networkInterfaces) {
-                    for (var num = 0; num < host.native.hardware.networkInterfaces[eth].length; num++) {
-                        if (host.native.hardware.networkInterfaces[eth][num].family != "IPv6") {
-                            IPs4.push({name: '[' + host.native.hardware.networkInterfaces[eth][num].family + '] ' + host.native.hardware.networkInterfaces[eth][num].address + ' - ' + eth, address: host.native.hardware.networkInterfaces[eth][num].address, family: 'ipv4'});
-                        } else {
-                            IPs6.push({name: '[' + host.native.hardware.networkInterfaces[eth][num].family + '] ' + host.native.hardware.networkInterfaces[eth][num].address + ' - ' + eth, address: host.native.hardware.networkInterfaces[eth][num].address, family: 'ipv6'});
-                        }
-                    }
-                }
-            }
-            for (var i = 0; i < IPs6.length; i++) {
-                IPs4.push(IPs6[i]);
-            }
-            callback(IPs4);
-        }
-    });
-}
-
-function fillSelectIPs(id, actualAddr, noIPv4, noIPv6) 
-function sendTo(_adapter_instance, command, message, callback) 
-function sendToHost(host, command, message, callback) 
-// fills select with names of the certificates and preselect it
-function fillSelectCertificates(id, type, actualValued) 
-function getAdapterInstances(_adapter, callback) 
-function getIsAdapterAlive(_adapter, callback) 
-// Adds one entry to the created with editTable table
-//  tabId - the id of the table used by editTable
-//  value - is one object to add in form {ip: '3.3.3.3', room: 'enum.room.bla3', desc: 'Bla3'}
-// $grid  - [optional] - object returned by editTable to speed up the addition
-// _isInitial - [optional] - if it is initial fill of the table. To not trigger the onChange
-function addToTable(tabId, value, $grid, _isInitial) 
-    $grid = $grid || $('#' + tabId);
-    var obj  = {_id: $grid[0]._maxIdx++};
-    var cols = $grid[0]._cols;
-
-    for (var i = 0; i < cols.length; i++) {
-        if (cols[i] == 'room') {
-            obj[cols[i]] = ($grid[0]._rooms[value[cols[i]]]) ? $grid[0]._rooms[value[cols[i]]].common.name : value[cols[i]];
-        } else {
-            obj[cols[i]] = value[cols[i]];
-        }
-    }
-    obj._commands =
-        '<button data-' + tabId + '-id="' + obj._id + '" class="' + tabId + '-edit-submit">'                        + _('edit')   + '</button>' +
-        '<button data-' + tabId + '-id="' + obj._id + '" class="' + tabId + '-delete-submit">'                      + _('delete') + '</button>' +
-        '<button data-' + tabId + '-id="' + obj._id + '" class="' + tabId + '-ok-submit" style="display:none">'     + _('ok')     + '</button>' +
-        '<button data-' + tabId + '-id="' + obj._id + '" class="' + tabId + '-cancel-submit" style="display:none">' + _('cancel') + '</button>';
-
-    $grid.jqGrid('addRowData', tabId + '_' + obj._id, obj);
-
-    _editInitButtons($grid, tabId, obj._id);
-
-    if (!_isInitial && $grid[0]._onChange) $grid[0]._onChange('add', value);
-}
-
-
-
-// converts "enum.room.Sleeping_room" to "Sleeping room"
-// As input gets the list from getEnum
-function enumName2Id(enums, name) 
-// Creates edit table for any configuration array
-//   tabId  - is id of table where the jqGrid must be created. E.g: <table id="devices"></table><div id="pager-devices"></div>
-//   cols   - array with names of the properties of entry. E.g: ['ip', 'room', 'desc']
-//           if column has name room, for that will be automatically the room enums loaded and shown
-//   values - array with values in form [{ip: '1.1.1.1', room: 'enum.room.bla1', desc: 'Bla1'},  {ip: '2.2.2.2', room: 'enum.room.bla2', desc: 'Bla2'}
-//   top    - top position of the table to set the height of the table automatically. Table must be always as last on the page.
-//   onChange - callback called if something is changed in the table
-//
-// returns the jquery object of $('#tabId')
-// To extract data from table
-function editTable(tabId, cols, values, top, onChange) 
-// Extract edited array from table
-//   tabId  - is id of table where the jqGrid must be created. E.g: <table id="devices"></table><div id="pager-devices"></div>
-//   cols   - array with names of the properties of entry. E.g: ['ip', 'room', 'desc']
-//
-// Returns array with values
-function getTableResult(tabId, cols) 
+- function showMessage(message, title, icon) 
+- function getObject(id, callback) 
+- function getState(id, callback) 
+- function getEnums(_enum, callback) 
+- function getIPs(host, callback) 
+- function fillSelectIPs(id, actualAddr, noIPv4, noIPv6) 
+- function sendTo(_adapter_instance, command, message, callback) 
+- function sendToHost(host, command, message, callback) 
+- function fillSelectCertificates(id, type, actualValued) 
+- function getAdapterInstances(_adapter, callback) 
+- function getIsAdapterAlive(_adapter, callback) 
+- function addToTable(tabId, value, $grid, _isInitial) 
+- function enumName2Id(enums, name) 
+- function editTable(tabId, cols, values, top, onChange) 
+- function getTableResult(tabId, cols) 
 
 
 ## Best practice
