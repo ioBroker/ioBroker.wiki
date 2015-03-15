@@ -324,134 +324,83 @@ adapter.on('ready', function () {
 - Logging: console.log, adapter.log.[info, warn, error, debug] 
 
 ## Functions
-setObject = function setObject(id, obj, callback)
-extendObject = function extendObject(id, obj, callback)
-setForeignObject = function setForeignObject(id, obj, callback)
-extendForeignObject = function extendForeignObject(id, obj, callback)
-getEnum = function getEnum(_enum, callback)
-getEnums = function getEnums(_enumList, callback)
-getForeignObjects = function getForeignObjects(pattern, type, enums, callback)
-findForeignObject = function findForeignState(id, type, callback)
-getForeignObject = function getForeignObject(id, callback)
-delObject = function delObject(id, callback) 
-delForeignObject = function delForeignObject(id, callback)
-subscribeObjects = function subscribeObjects(pattern) 
-subscribeForeignObjects = function subscribeObjects(pattern) 
-setObjectNotExists = function setObjectNotExists(id, object, callback)
-setForeignObjectNotExists = function setForeignObjectNotExists(id, obj, callback) 
-_DCS2ID = function (device, channel, state) 
-createDevice = function createDevice(deviceName, common, _native, callback) 
-createChannel = function createChannel(parentDevice, channelName, roleOrCommon, _native, callback) 
-createState = function createState(parentDevice, parentChannel, stateName, roleOrCommon, _native, callback) 
-deleteDevice = function deleteDevice(deviceName, callback) 
-addChannelToEnum = function addChannelToEnum(enumName, addTo, parentDevice, channelName, callback) 
-deleteChannelFromEnum = function deleteChannelFromEnum(enumName, parentDevice, channelName, callback) 
-deleteChannel = function deleteChannel(parentDevice, channelName, callback) 
-deleteState = function deleteState(parentDevice, parentChannel, stateName, callback) 
-hat.deleteStateFromEnum('', parentDevice, parentChannel, stateName);
-f (parentDevice) {
-	if (that._namespaceRegExp.test(parentDevice)) {
-		parentDevice = parentDevice.substring(that.namespace.length + 1);
-	}
 
-	parentDevice  = parentDevice.replace(/[.\s]+/g, '_');
-
-
-f (parentChannel) {
-	if (that._namespaceRegExp.test(parentChannel)) {
-		parentChannel = parentChannel.substring(that.namespace.length + 1);
-	}
-	if (parentDevice && parentChannel.substring(0, parentDevice.length) == parentDevice) {
-		parentChannel = parentChannel.substring(parentDevice.length + 1);
-	}
-
-	parentChannel = parentChannel.replace(/[.\s]+/g, '_');
-
-
-f (that._namespaceRegExp.test(stateName)) {
-	stateName = stateName.substring(that.namespace.length + 1);
-
-f (parentDevice && stateName.substring(0, parentDevice.length) == parentDevice) {
-	stateName = stateName.substring(parentDevice.length + 1);
-
-f (parentChannel && stateName.substring(0, parentChannel.length) == parentChannel) {
-	stateName = stateName.substring(parentChannel.length + 1);
-
-tateName = stateName || '';
-tateName = stateName.replace(/[.\s]+/g, '_');
-
-ar _name = that._DCS2ID(parentDevice, parentChannel, stateName);
-hat.delState(_name, function () {
-	that.delObject(_name, callback);
-);
-
-getDevices = function getDevices(callback) 
-getChannelsOf = function getChannelsOf(parentDevice, callback) 
-getStatesOf = function getStatesOf(parentDevice, parentChannel, callback) 
-addStateToEnum = function addStateToEnum(enumName, addTo, parentDevice, parentChannel, stateName, callback) 
-deleteStateFromEnum = function deleteStateFromEnum(enumName, parentDevice, parentChannel, stateName, callback) 
-rmDir = function rmDir(path, callback) 
-mkDir = function mkDir(path, mode, callback) 
-readDir = function readDir(adapter, path, callback) 
-unlink = function unlink(adapter, name, callback) 
-rename = function rename(adapter, oldName, newName, callback) 
-mkdir = function mkdir(adapter, dirname, callback) 
-readFile = function readFile(adapter, filename, options, callback) 
-writeFile = function writeFile(adapter, filename, data, mimeType, callback) 
-formatDate = function formatDate(dateObj, isSeconds, _format) 
-
-sendTo = function sendTo(objName, command, message, callback) 
-sendToHost = function sendToHost(objName, command, message, callback) 
-setState = function setState(id, state, callback) 
-setForeignState = function setForeignState(id, state, callback) 
-getState = function getState(id, callback) 
-getStateHistory = function getStateHistory(id, start, end, callback) 
-getForeignStateHistory = function getStateHistory(id, start, end, callback) 
-idToDCS = function idToDCS(id)
-getForeignState = function getForeignState(id, callback) 
-delForeignState = function delForeignState(id, callback) 
-delState = function delState(id, callback) 
-getStates = function getStates(pattern, callback) 
-getForeignStates = function getForeignStates(pattern, callback) 
-subscribeForeignStates = function subscribeForeignStates(pattern) 
-unsubscribeForeignStates = function unsubscribeForeignStates(pattern) 
-subscribeStates = function subscribeStates(pattern) 
-pushFifo = function pushFifo(id, state, callback) 
-trimFifo = function trimFifo(id, start, end, callback) 
-getFifoRange = function getFifoRange(id, start, end, callback) 
-getFifo = function getFifo(id, callback) 
-lenFifo = function lenFifo(id, callback) 
-subscribeFifo = function subscribeFifo(pattern) 
-getSession = function getSession(id, callback) 
-hat.states.getSession(id, callback);
-
-setSession = function setSession(id, ttl, data, callback) 
-hat.states.setSession(id, ttl, data, callback);
-
-destroySession = function destroySession(id, callback) 
-hat.states.destroySession(id, callback);
-
-getMessage = function getMessage(callback) 
-hat.states.getMessage('system.adapter.' + that.namespace, callback);
-
-lenMessage = function lenMessage(callback) 
-setBinaryState = function setBinaryState(id, binary, callback) 
-getBinaryState = function getBinaryState(id, callback) 
-
-getPort = function adapterGetPort(port, callback) 
-checkPassword = function checkPassword(user, pw, callback) 
-setPassword = function setPassword(user, pw, callback)
-checkGroup = function checkGroup(user, group, callback) 
-
-stop   (common.mode: subscribe, schedule, once)
-
-log.debug(msg)
-log.info(msg)
-log.warn(msg)
-log.error(msg)
-
-stop   (common.mode: subscribe, schedule, once)
-
+- setObject = function setObject(id, obj, callback)
+- extendObject = function extendObject(id, obj, callback)
+- setForeignObject = function setForeignObject(id, obj, callback)
+- extendForeignObject = function extendForeignObject(id, obj, callback)
+- getEnum = function getEnum(_enum, callback)
+- getEnums = function getEnums(_enumList, callback)
+- getForeignObjects = function getForeignObjects(pattern, type, enums, callback)
+- findForeignObject = function findForeignState(id, type, callback)
+- getForeignObject = function getForeignObject(id, callback)
+- delObject = function delObject(id, callback) 
+- delForeignObject = function delForeignObject(id, callback)
+- subscribeObjects = function subscribeObjects(pattern) 
+- subscribeForeignObjects = function subscribeObjects(pattern) 
+- setObjectNotExists = function setObjectNotExists(id, object, callback)
+- setForeignObjectNotExists = function setForeignObjectNotExists(id, obj, callback) 
+- createDevice = function createDevice(deviceName, common, _native, callback) 
+- createChannel = function createChannel(parentDevice, channelName, roleOrCommon, _native, callback) 
+- createState = function createState(parentDevice, parentChannel, stateName, roleOrCommon, _native, callback) 
+- deleteDevice = function deleteDevice(deviceName, callback) 
+- addChannelToEnum = function addChannelToEnum(enumName, addTo, parentDevice, channelName, callback) 
+- deleteChannelFromEnum = function deleteChannelFromEnum(enumName, parentDevice, channelName, callback) 
+- deleteChannel = function deleteChannel(parentDevice, channelName, callback) 
+- deleteState = function deleteState(parentDevice, parentChannel, stateName, callback) 
+- deleteStateFromEnum('', parentDevice, parentChannel, stateName);
+- getDevices = function getDevices(callback) 
+- getChannelsOf = function getChannelsOf(parentDevice, callback) 
+- getStatesOf = function getStatesOf(parentDevice, parentChannel, callback) 
+- addStateToEnum = function addStateToEnum(enumName, addTo, parentDevice, parentChannel, stateName, callback) 
+- deleteStateFromEnum = function deleteStateFromEnum(enumName, parentDevice, parentChannel, stateName, callback) 
+- rmDir = function rmDir(path, callback) 
+- mkDir = function mkDir(path, mode, callback) 
+- readDir = function readDir(adapter, path, callback) 
+- unlink = function unlink(adapter, name, callback) 
+- rename = function rename(adapter, oldName, newName, callback) 
+- mkdir = function mkdir(adapter, dirname, callback) 
+- readFile = function readFile(adapter, filename, options, callback) 
+- writeFile = function writeFile(adapter, filename, data, mimeType, callback) 
+- formatDate = function formatDate(dateObj, isSeconds, _format) 
+- sendTo = function sendTo(objName, command, message, callback) 
+- sendToHost = function sendToHost(objName, command, message, callback) 
+- setState = function setState(id, state, callback) 
+- setForeignState = function setForeignState(id, state, callback) 
+- getState = function getState(id, callback) 
+- getStateHistory = function getStateHistory(id, start, end, callback) 
+- getForeignStateHistory = function getStateHistory(id, start, end, callback) 
+- idToDCS = function idToDCS(id)
+- getForeignState = function getForeignState(id, callback) 
+- delForeignState = function delForeignState(id, callback) 
+- delState = function delState(id, callback) 
+- getStates = function getStates(pattern, callback) 
+- getForeignStates = function getForeignStates(pattern, callback) 
+- subscribeForeignStates = function subscribeForeignStates(pattern) 
+- unsubscribeForeignStates = function unsubscribeForeignStates(pattern) 
+- subscribeStates = function subscribeStates(pattern) 
+- pushFifo = function pushFifo(id, state, callback) 
+- trimFifo = function trimFifo(id, start, end, callback) 
+- getFifoRange = function getFifoRange(id, start, end, callback) 
+- getFifo = function getFifo(id, callback) 
+- lenFifo = function lenFifo(id, callback) 
+- subscribeFifo = function subscribeFifo(pattern) 
+- getSession = function getSession(id, callback) 
+- setSession = function setSession(id, ttl, data, callback) 
+- destroySession = function destroySession(id, callback) 
+- getMessage = function getMessage(callback) 
+- lenMessage = function lenMessage(callback) 
+- setBinaryState = function setBinaryState(id, binary, callback) 
+- getBinaryState = function getBinaryState(id, callback) 
+- getPort = function adapterGetPort(port, callback) 
+- checkPassword = function checkPassword(user, pw, callback) 
+- setPassword = function setPassword(user, pw, callback)
+- checkGroup = function checkGroup(user, group, callback) 
+- stop   (common.mode: subscribe, schedule, once)
+- log.debug(msg)
+- log.info(msg)
+- log.warn(msg)
+- log.error(msg)
 
 name
 namespace
