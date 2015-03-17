@@ -12,7 +12,7 @@
     * [Console commands](Console-commands)
     * [Adapter Development](Adapter-Development-Documentation)
 
-    * [Docker and ioBroker] (Docker and ioBroker)
+    * [Docker and ioBroker] (Setup-and-Installation-of-Docker)
      * [Setup Docker on ARM Devices and x86]
      * [Create your first ioBroker Image]
      * [Upload it to the Docker Registry]
