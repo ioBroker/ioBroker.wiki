@@ -54,8 +54,19 @@ Sieht man bei dem Reiter „hosts“, dass die Schrift in grün angezeigt wird, 
 
 **Bei Installation mit npm ist alles auf dem neuesten Stand.**
 
+Sollte dies nicht der Fall sein, muss der Cache von npm geleert werden mit:
+
+`npm cache clean`
+
+Anschließend nochmals 
+
+`npm install IRGENDWAS`
+
+aufrufen.
+
 Es wird die verfügbare Version in grün und dahinter die installierte Version angezeigt.
 Nach einem Klick auf den Button „Update“ wird der Controller auf den neuesten Stand gebracht.
+
 
 ![Update nach Installation](https://github.com/Homoran/ioBroker_Wiki/blob/master/ioBroker_controller_update.jpg)
 
