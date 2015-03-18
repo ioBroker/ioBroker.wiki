@@ -4,6 +4,8 @@ Der yr-Adapter lädt Wettervorhersagen vom Server des norwegischen Anbieters yr 
 
 ###Konfiguration:
 
+![ioBroker Adapter Yr konfig](/Homoran/ioBroker_Wiki/blob/master/ioBroker_adapter_yr_konfig01.jpg)
+
 **Ort:** Hier werden die ersten Buchstaben des gewünschten Ortes eingegeben, bis der gewünschte Ort in der Auswahlliste auftaucht. Diesen dann anklicken.
 
 Es ist auch die deutsche Schreibweise möglich. Sollte der gewünschte Ort dann nicht auftauchen, bitte mit englischer Schreibweise versuchen.
