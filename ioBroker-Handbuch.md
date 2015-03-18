@@ -52,5 +52,5 @@
      - [vis](ioBroker-Adapter-vis)
      - web
      - websocket
-     - yr
+     - [yr](https://github.com/ioBroker/ioBroker/wiki/ioBroker-Adapter-yr)
      - zwave
