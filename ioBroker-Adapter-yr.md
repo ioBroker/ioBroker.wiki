@@ -1,3 +1,5 @@
+##yr
+
 Der yr-Adapter lädt Wettervorhersagen vom Server des norwegischen Anbieters yr herunter und schreibt sie in Datenpunkte. Diese enthalten die wichtigsten Daten für den aktuellen und die folgenden 2 Tage.
 
 ###Konfiguration:
