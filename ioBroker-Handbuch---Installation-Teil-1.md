@@ -33,8 +33,7 @@ Alle Schritte, die von der Installationsroutine der automatischen Installation d
 Zuerst muss node.js auf dem System installiert werden (Download: [http://nodejs.org/download/](http://nodejs.org/download/))
 
 Dann erstellt man sich einen Zielordner für die ioBroker-Installation,
-startet eine node.js-Eingabeaufforderung mit Administratorrechten,
-wechselt in den Zielordner und ruft dort auf:
+startet eine Eingabeaufforderung mit Administratorrechten, wechselt dort in den Zielordner und ruft dann auf:
 
 `npm install iobroker `
 
