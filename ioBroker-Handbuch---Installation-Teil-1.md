@@ -10,13 +10,41 @@ Daher ist das übliche Vorgehen:
 - Wechsel dorthin und Aufruf von ```npm install iobroker```
 
 
+***
+
+
 ## Installation unter Windows:
-Zuerst muss node.js installiert werden (Download: [http://nodejs.org/download/](http://nodejs.org/download/))
+ioBroker wird unter Windows als Windows-Dienst ausgeführt. Damit ist sichergestellt das er als Service läuft und z.B. bei einem Neustart des Systems automatisch wieder gestartet wird.
 
-**Vereinfacht geht das mit der Installationsroutine von Bluefox: 
-(Download: [ioBrokerInstaller.0.5.0.exe](http://download.iobroker.org/ioBrokerInstaller.0.5.0.exe))**
+ioBroker verwendet Node.js als Plattform und setzt diese voraus.(Download: [http://nodejs.org/download/](http://nodejs.org/download/))
 
-Zielordner erstellen und darin als Administrator mit der Eingabeaufforderung ```npm install iobroker``` aufrufen.
+###Automatische Installation
+
+Am einfachsten kann ioBroker über die **Installationsroutine von Bluefox:** (Download: [ioBrokerInstaller.0.5.0.exe](http://download.iobroker.org/ioBrokerInstaller.0.5.0.exe)) installiert werden.
+
+Die Installationsroutine benötigt eine aktive Internetverbindung. Sie installiert zuerst node.js, anschliessend wird ioBroker installiert und als Dienst eingerichtet und gestartet.
+
+Nach der Installation steht die ioBroker-Administrationsseite unter `http://localhost:8081` zur Verfügung.
+
+###Manuelle Installation
+
+Alle Schritte, die von der Installationsroutine der automatischen Installation durchgeführt werden können auch manuell ausgeführt werden:
+
+Zuerst muss node.js auf dem System installiert werden (Download: [http://nodejs.org/download/](http://nodejs.org/download/))
+
+Dann erstellt man sich einen Zielordner für die ioBroker-Installation,
+startet eine node.js-Eingabeaufforderung mit Administratorrechten,
+wechselt in den Zielordner und ruft dort auf:
+
+`npm install iobroker `
+
+`npm install iobroker.js-controller`
+
+Nun kann man unter Dienste ioBroker starten und die ioBroker-Administrationsseite steht unter `http://localhost:8081` zur Verfügung
+
+
+***
+
 
 ## Installation auf einem ARM-Einplatinencomputer
 Die wahrscheinlich verbreitetste Möglichkeit wird die Installation auf einem Einplatinencomputer mit ARM - Prozessor (wie z.B. Raspberry Pi und seine Nachfolger, jedoch auch diverse NAS-Systeme sein. Deswegen wird in der Anleitung darauf auch etwas ausführlicher eingegangen werden.
