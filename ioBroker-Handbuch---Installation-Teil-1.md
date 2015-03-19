@@ -16,7 +16,7 @@ Daher ist das übliche Vorgehen:
 ## Installation unter Windows:
 ioBroker wird unter Windows als Windows-Dienst ausgeführt. Damit ist sichergestellt das er als Service läuft und z.B. bei einem Neustart des Systems automatisch wieder gestartet wird.
 
-ioBroker verwendet Node.js als Plattform und setzt diese voraus.(Download: [http://nodejs.org/download/](http://nodejs.org/download/))
+ioBroker verwendet Node.js als Plattform und setzt diese voraus. (Download: [http://nodejs.org/download/](http://nodejs.org/download/))
 
 ###Automatische Installation
 
