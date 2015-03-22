@@ -30,4 +30,5 @@ Anschließend mit dem Haken speichern oder mit dem x abbrechen.
 ![ioBroker_adapter_javascript_settings03.jpg](https://github.com/Homoran/ioBroker_Wiki/blob/master/ioBroker_adapter_javascript_settings03.jpg)
 
 **Name:** Hat man vorher einen Namen vergeben, wird dieser hier angezeigt.
+
 **Enginetyp:** hier kann ausgewählt werden, ob mit der javascript oder der coffeescript engine gearbeitet werden soll.
