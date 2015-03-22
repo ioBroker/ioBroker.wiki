@@ -22,7 +22,7 @@
      - artnet
      - b control em
      - [DWD](ioBroker-Adapter-dwd)
-     - email
+     - [email](ioBroker-Adapter-email)
      - example
      - geofency
      - graphite
