@@ -33,7 +33,7 @@
      - [hmm](ioBroker-Adapter-hmm)
      - hue
      - [ical](ioBroker-Adapter-ical)
-     - javascript
+     - [javascript](ioBroker-Adapter-javascript)
      - knx
      - legacy
      - mobile
