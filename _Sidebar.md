@@ -26,7 +26,7 @@
                - [Windows](ioBroker-Handbuch---Installation-Teil-1#installation-unter-windows)
                - [ARM](ioBroker-Handbuch---Installation-Teil-1#installation-auf-einem-arm-einplatinencomputer)
      
-     * [RPi Monitor installieren](Raspberry-Pi:-RPi-Monitor-installieren)
+     * [RPi Monitor installieren](https://github.com/ioBroker/ioBroker/wiki/Raspberry-Pi:-RPi-Monitor-installieren)
 
 ***
 * [Home - русский](Home-\(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9\))
