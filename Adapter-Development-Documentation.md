@@ -282,17 +282,76 @@ Short structure of package.json:
 - All fields are mandatory. devDependencies should be inside too to enable the grunt tasks.
 
 ### Deploying
-- How to publish on npm (Create account, npm init, npm publish)
-- Wait with the publish, till the version is really stable.
-- You cannot publish twice the same version. Increase version number to publish the changes.
+It is suggested to have the code on github. After the code is stable and lets to install adapter you can share you adapter to other user by asking them to install adapter as follow:
+
+```
+npm install https://github.com/yourName/iobroker.adapterName/tarball/master/
+```
+If everything is OK and you have got positive feedback from users you can publish adapter on npm. It would be good if before publishing you will create realease on github.
+
+Publishing can be done with following command:
+
+```
+npm publish
+```
+
+Call it in the adapter directory. Be sure, that you deleted all other files except required (e.g. .idea) or add them to ".gitignore" file. 
+
+Of course you must first create the account on [npm](https://www.npmjs.com/signup)
+
+**Note:** you cannot publish twice the code with the same version. Increase version in package.json and io-package.json before publishing.
+
 
 ## How to create own adapter
 Take example => rename all example into xxx in all files
 
 ## Structure of main.js
-- var utils = require(__dirname + '/lib/utils'); // Get common adapter utils - mandatory
-- var adapter = utils.adapter('example'); - mandatory
-- var myPacket1= require('myPacket1'); // add own module 
+```
+var utils = require(__dirname + '/lib/utils'); // Get common adapter utils - mandatory
+```
+This line loads module lib/utils.js. It has common for all adapters function to find the root of iobroker.js-controller. Because adapter can be installed in three different paths:
+
+- .../iobroker/node_modules/iobroker.adapterName - this is standard path and suggested to use
+- .../iobroker.js-controller/node_modules/iobroker.adapterName - used by debugging
+- .../iobroker.js-controller/adapter/adapterName - old style (deprecated)
+
+utils.js do nothing except looks for _iobroker.js-controller/lib/adapter.js_ file and loads it.
+
+
+```
+var adapter = utils.adapter('adapterName'); // - mandatory
+```
+This line creates the object "Adapter" with name "adapterName". It loads all configuration for adapterName.X instance where X is the instance number of adapter.
+
+js-controller starts adapter as fork of own process with two parameters: instance and log level; like:
+
+
+```
+child_process.fork('pathToAdapter/main.js', '0 info');
+```
+
+It is all will be automatically processed in adapter.js and developer of the adapter must not care about it.
+
+Adapter supports 2 other start flags: 
+- --install - Starts adapter even if no configuration exists. Used by adapter to execute some install procedure by installation of adapter. 
+- --force - Starts adapter even if it is disabled in configuration
+
+```
+var myPacket1= require('myPacket1'); // add own module
+```
+Then you can load all other modules that required in adapter, like 'fs', 'require' and so on.
+
+
+### Attributes of adapter object
+- name - Name of adapter, e.g "adapterName"
+- namespace - Namespace of adapter objects, e.g "adapterName.0"
+- config - 
+- systemConfig (if options.systemConfig= true)
+- adapterDir
+- ioPack - io-package.json
+- pack   - package.json
+
+
 - Most important events:
 <pre><code>
 adapter.on('objectChange', function (id, obj) {
