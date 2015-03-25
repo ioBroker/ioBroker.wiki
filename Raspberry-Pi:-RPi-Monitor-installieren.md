@@ -1,7 +1,7 @@
 # Raspberry Pi: RPi-Monitor installieren
 Voraussetzung: Raspbian oder vergleichbare Distribution installiert.
 
-[Grafik](/ioBroker/ioBroker/wiki/img/ioBrokerCPU.PNG)
+![Grafik](https://github.com/ioBroker/ioBroker/blob/master/wiki/img/ioBrokerCPU.png)
 
 ## Step 1
 
@@ -41,3 +41,5 @@ rm rpimonitor_2.6-1_all.deb
 RPI-Monitor ist nun im Browser unter http://IP:8888/ (IP ersetzt durch IP-Adresse des Raspberry Pis) aufrufbar. Der Service wurde bereits automatisch im Autostart eingetragen, sodass das Webinterface auch nach einem Neustart des Raspberry Pis wieder verfügbar ist.
 
 Und das wars schon. Nun hat man übersichtlich den Status des Raspberry Pis im Blick und es werden automatisch Langzeitstatistiken erzeugt.
+
+Man kann z.B. in vis dann diese Seite über **iframe** einbauen.
