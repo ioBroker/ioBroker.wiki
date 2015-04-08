@@ -8,13 +8,14 @@ der javascript-Adapter dient dazu komfortabel Skripte zu erstellen, editieren un
 
 Die eigentliche Konfiguration besteht nur aus der Eingabe der Koordinaten, die für diverse Berechnungen benutzt werden sollen.
 
-![ioBroker_adapter_javascript_settings01.jpg](https://github.com/Homoran/ioBroker_Wiki/blob/master/ioBroker_adapter_javascript_settings01.jpg)
-
 Um diese zu erhalten kann man u.a. google maps ziemlich weit aufzoomen und an der gewünschten Stelle anklicken. 
 
 Die Koordinaten werden dann angezeigt.
 
 Anschließend muss der Adapter noch über das Bleistift-Icon aktiviert werden.
+
+![ioBroker_adapter_javascript_settings01.jpg](https://github.com/Homoran/ioBroker_Wiki/blob/master/ioBroker_adapter_javascript_settings01.jpg)
+
 
 ###Bedienung:
 Bei der Installation wird ein weiterer Reiter „Scripte“ in der WebUI angelegt. Hier werden die Scripte angelegt, indem auf das (+) in der unteren linken Ecke (roter Kreis) des Fensters geklickt wird :
