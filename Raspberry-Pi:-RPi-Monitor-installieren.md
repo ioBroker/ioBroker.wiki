@@ -21,10 +21,10 @@ sudo apt-get install dpkg-dev librrds-perl libhttp-daemon-perl libjson-perl libi
 
 ## Step 3
 
-Jetzt ist es an der Zeit, RPI-Monitor herunterzuladen. Im Git Repository des Projekts findet man die aktuellen Debian Packages. Zum Zeitpunkt als dieses Tutorial geschrieben wurde, war Version 2.6-1 aktuell.
+Jetzt ist es an der Zeit, RPI-Monitor herunterzuladen. Im Git Repository des Projekts findet man die aktuellen Debian Packages. Zum Zeitpunkt als dieses Tutorial geschrieben wurde, war Version 2.9.1-1 aktuell.
 
 ```
-wget --no-check-certificate https://github.com/XavierBerger/RPi-Monitor-deb/raw/master/packages/rpimonitor_2.6-1_all.deb
+wget --no-check-certificate https://github.com/XavierBerger/RPi-Monitor-deb/raw/master/packages/rpimonitor_2.9.1-1_all.deb
 ```
 
 ## Step 4
