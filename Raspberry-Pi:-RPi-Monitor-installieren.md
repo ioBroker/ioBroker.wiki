@@ -32,8 +32,8 @@ wget --no-check-certificate https://github.com/XavierBerger/RPi-Monitor-deb/raw/
 Wir installieren RPI-Monitor und löschen anschließend die nicht mehr benötigte deb-Datei.
 
 ```
-sudo dpkg -i rpimonitor_2.6-1_all.deb
-rm rpimonitor_2.6-1_all.deb
+sudo dpkg -i rpimonitor_2.9.1-1_all.deb
+rm rpimonitor_2.9.1-1_all.deb
 ```
 
 ## Step 5
