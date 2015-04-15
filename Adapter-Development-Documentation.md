@@ -339,42 +339,89 @@ Adapter supports 2 other start flags:
 ```
 var myPacket1= require('myPacket1'); // add own module
 ```
-Then you can load all other modules that required in adapter, like 'fs', 'require' and so on.
+Then you can load all other modules that required in adapter, like 'fs', 'require' and so on. Just do not forget to declare them in package.json.
 
+### Options of adapter
+You can create adapter object with just by name, like ```utils.adapter('adapterName')``` or with additional parameters, like:
+
+```
+var adapter = utils.adapter({
+    name: 'adapterName',  // mandatory - name of adapter
+    dirname: '',          // optional - path to adapter (experts only)
+    systemConfig: false,  // optional - if system global config must be included in object 
+                          // (content of iobroker-data/iobroker.json) 
+    config: null,         // optional - alternate global configuration for adapter (experts only)
+    instance: null,       // optional - instance of the adapter
+    useFormatDate: false, // optional - if adapter wants format date according to global settings.
+                          // if true (some libs must be preloaded) adapter can use "formatDate" function.
+    logTransporter: false,// optional - if adapter collects logs from all adapters (experts only)
+
+    objectChange: null,   // optional - handler for subscribed objects changes
+    message: null,        // optional - handler for messages for this adapter
+    stateChange: null,    // optional - handler for subscribed states changes
+    ready: null,          // optional - will be called when adapter is initialized
+    unload: null          // optional - will be called by adapter termination
+});
+```
+All handlers can be simulated by events (see below), like:
+
+```
+adapter.on('ready', function () {
+    main();
+});
+```
 
 ### Attributes of adapter object
-- name - Name of adapter, e.g "adapterName"
-- namespace - Namespace of adapter objects, e.g "adapterName.0"
-- config - 
-- systemConfig (if options.systemConfig= true)
-- adapterDir
-- ioPack - io-package.json
-- pack   - package.json
+As you created "Adapter" object with
+
+```
+var adapter = utils.adapter('adapterName');
+```
+following attributes will be created in this object instance:
+- *name* - Name of adapter, e.g "adapterName"
+- *host* - Host name, where the adapter instance runs
+- *instance* - instance number of this adapter instance
+- *namespace* - Namespace of adapter objects, e.g "adapterName.0"
+- *config* - native part of adapter settings
+- *common* - common part of adapter settings
+- *systemConfig* - content of _iobroker-data/iobroker.json_ (only if options.systemConfig = true)
+- *adapterDir* - path to the adapter folder
+- *ioPack* - content of io-package.json
+- *pack*   - content of package.json
+- *log* - logger object
+- *version* - adapter version
+- *states* - (experts only)
+- *objects* - (experts only)
+- *connected* - if adapter connected to host
 
 
-- Most important events:
-<pre><code>
+#### Most important events
+```
 adapter.on('objectChange', function (id, obj) {
     adapter.log.info('objectChange ' + id + ' ' + JSON.stringify(obj));
 });
-</code></pre>
-<pre><code>
+```
+
+```
 adapter.on('stateChange', function (id, state) {
     adapter.log.info('stateChange ' + id + ' ' + JSON.stringify(state));
 
-    // you can use the ack flag to detect if state is desired or acknowledged
+    // you can use the ack flag to detect if state is command(false) or status(true)
     if (!state.ack) {
         adapter.log.info('ack is not set!');
     }
 });
-</code></pre>
+```
 
-- Entry point. Make all initialisations in main, because befor "ready" there is no configuration.
-<code><pre>
+- *Entry point*. Make all initialisations in main, because before "ready" there is no configuration.
+
+```
 adapter.on('ready', function () {
     main();
 });
-</code></pre>
+```
+
+- log
 - Configuration can be read in adapter.config (it is equal to "naitve" of adapter)
 - How to read state
 - How to write state
@@ -460,15 +507,6 @@ adapter.on('ready', function () {
 - log.info(msg)
 - log.warn(msg)
 - log.error(msg)
-
-- name
-- namespace
-- config
-- systemConfig (if options.systemConfig= true)
-- adapterDir
-- ioPack - io-package.json
-- pack   - package.json
-
 
 EVENTS:
 - ready
