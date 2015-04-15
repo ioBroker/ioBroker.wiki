@@ -4,5 +4,5 @@ Man kann zusätzliche Information auf [ioBroker Forum](http://forum.iobroker.org
 
 ### [ioBroker Handbuch](iobroker-handbuch)
 
-### [RPi-Monitor-installieren](Raspberry-Pi:-RPi-Monitor-installieren)
+### [RPi-Monitor-installieren](https://github.com/ioBroker/ioBroker/wiki/Raspberry-Pi:-RPi-Monitor-installieren)
 
