@@ -30,6 +30,9 @@ Following commands are possible:
 - [iobroker clean](#iobroker-clean)
 - [iobroker backup](#iobroker-backup)
 - [iobroker restore \<backup name or path\>](#iobroker-restore)
+- [iobroker list \<type\> \[pattern\]](#iobroker-list)
+- [iobroker chmod \<mode\> \[pattern\]](#iobroker-chmod)
+- [iobroker chown \<user\> [\group\] \[pattern\]](#iobroker-chown)
 
 ***
 
@@ -254,7 +257,7 @@ C:\pWork>iobroker object get system.adapter.admin.0.uptime
   "native":{}
 }
 ```
-**Note:** Normally output is not formatted.
+**Note:** Normally output is not formatted, but you can use flag "--pretty" to format them.
 
 ## iobroker state get
 Full syntax: ```iobroker state get stateId```
@@ -263,6 +266,9 @@ Read JSON value of the state:
 >./iobroker state get system.adapter.admin.0.uptime
 {"val":496,"ack":true,"ts":1425925626,"from":"system.adapter.admin.0","lc":1425925626}
 ```
+
+You can use "--pretty" flag to format the output.
+
 ## iobroker state getplain
 Full syntax: ```iobroker state getplain stateId```
 
@@ -304,6 +310,35 @@ Backup settings of ioBroker in zip file. Backup files will be created in _backup
 ## iobroker restore
 Full syntax: ```iobroker restore \<backup name or path\>```
 
+## iobroker list
+With this command it is possible to show different types of object and states in ioBroker. Examples:
+- ```iobroker list objects hm-rega.0``` - show all objects of instance hm-rega.0
+- ```iobroker list states hm-rega.0```  - show all states of instance hm-rega.0
+- ```iobroker list files vis.0```       - show all files of instance vis.0
+- ```iobroker list instances```         - show all instances
+- ```iobroker list adapters```          - show all adapters
+- ```iobroker list users```             - show all users
+- ```iobroker list groups```            - show all groups
+- ```iobroker list enums```             - show all enums
+- ```iobroker list hosts```             - show all hosts
+
+It is possible to use short names of types:
+- o - objects
+- s - states
+- u - users
+- e - enums
+- g - groups
+- i - instances
+- f - files
+- h - hosts
+
+E.g. ```iobroker l u``` - list all users.
+
+## iobroker chmod
+Change file mode.
+
+## iobroker chown
+Change file owner.
 
 ## iobroker file read
 todo
@@ -312,19 +347,4 @@ todo
 todo
 
 ## iobroker list hosts
-todo
-
-## iobroker list adapters
-todo
-
-## iobroker list instances
-todo
-
-## iobroker list enums
-todo
-
-## iobroker list users
-todo
-
-## iobroker list groups
 todo
