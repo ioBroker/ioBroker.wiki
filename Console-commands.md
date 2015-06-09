@@ -32,7 +32,7 @@ Following commands are possible:
 - [iobroker restore \<backup name or path\>](#iobroker-restore)
 - [iobroker list \<type\> \[pattern\]](#iobroker-list)
 - [iobroker chmod \<mode\> \[pattern\]](#iobroker-chmod)
-- [iobroker chown \<user\> [\group\] \[pattern\]](#iobroker-chown)
+- [iobroker chown \<user\> \[group\] \[pattern\] ](#iobroker-chown)
 
 ***
 
