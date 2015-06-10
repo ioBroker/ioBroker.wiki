@@ -77,7 +77,7 @@ You can control in "admin" that adapter instance is now enabled.
 
 Usage:
 
-- ```iobroker start email``` - enables and starts adapter ioBroker.email
+- ```iobroker start email.0``` - enables and starts adapter instance ioBroker.email.0
 
 ##iobroker stop adapterName.instance
 You can stop the specified adapter from console. It will disabled and stopped. It will not be restarted automatically later.
@@ -86,7 +86,7 @@ You can control in "admin" that adapter instance is now disabled.
 
 Usage:
 
-- ```iobroker stop email``` - enables and starts adapter ioBroker.email
+- ```iobroker stop email.0``` - enables and starts adapter instance ioBroker.email.0
 
 ##iobroker restart adapterName.instance
 Just restarts the specified adapter. If it was disabled it will be enabled.
@@ -344,7 +344,4 @@ Change file owner.
 todo
 
 ## iobroker file write
-todo
-
-## iobroker list hosts
 todo
