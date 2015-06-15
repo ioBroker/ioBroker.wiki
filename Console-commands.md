@@ -33,9 +33,10 @@ Following commands are possible:
 - [iobroker list \<type\> \[pattern\]](#iobroker-list)
 - [iobroker chmod \<mode\> \[pattern\]](#iobroker-chmod)
 - [iobroker chown \<user\> \[group\] \[pattern\] ](#iobroker-chown)
-- [iobroker adduser \<user\> \[--ingroup group\] \[--password pass\](#iobroker-adduser)
+- [iobroker adduser \<user\> \[--ingroup group\] \[--password pass\]](#iobroker-adduser)
 - [iobroker deluser \<user\>](#iobroker-deluser)
-- [iobroker passwd \<user\> \[--password pass\](#iobroker-passwd)
+- [iobroker passwd \<user\> \[--password pass\]](#iobroker-passwd)
+
 ***
 
 ## npm install iorboker.adapterName
