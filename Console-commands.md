@@ -352,7 +352,7 @@ To delete existing user, call:
 
 ```iobroker deluser username```
 
-It will be automatically delete from all groups too. "admin" cannot be deleted.
+User will be automatically deleted from all groups too. "admin" user cannot be deleted.
 
 ## iobroker passwd 
 To change password of existing user call:
