@@ -33,7 +33,9 @@ Following commands are possible:
 - [iobroker list \<type\> \[pattern\]](#iobroker-list)
 - [iobroker chmod \<mode\> \[pattern\]](#iobroker-chmod)
 - [iobroker chown \<user\> \[group\] \[pattern\] ](#iobroker-chown)
-
+- [iobroker adduser \<user\> \[--ingroup group\] \[--password pass\](#iobroker-adduser)
+- [iobroker deluser \<user\>](#iobroker-deluser)
+- [iobroker passwd \<user\> \[--password pass\](#iobroker-passwd)
 ***
 
 ## npm install iorboker.adapterName
@@ -333,6 +335,33 @@ It is possible to use short names of types:
 - h - hosts
 
 E.g. ```iobroker l u``` - list all users.
+
+## iobroker adduser 
+This command allows to create a new user (by default in "administrator" group). The group can be defined in the command with parameter "--ingroup". If the password is not specified, it must be entered from console.
+E.g. create user "martin" in group "user":
+
+```iobroker adduser martin --group user```
+
+Create user with password:
+
+```iobroker adduser martin --group user --password 12345```
+
+## iobroker deluser 
+To delete existing user, call:
+
+```iobroker deluser username```
+
+It will be automatically delete from all groups too. "admin" cannot be deleted.
+
+## iobroker passwd 
+To change password of existing user call:
+
+```iobroker passwd username```
+
+You will be prompted to enter password and repeat the password.
+If no console interaction is desired, call: 
+
+```iobroker passwd username --password newPassword```
 
 ## iobroker chmod
 Change file mode.
