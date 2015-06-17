@@ -266,13 +266,17 @@ C:\pWork>iobroker object get system.adapter.admin.0.uptime
 **Note:** Normally output is not formatted, but you can use flag "--pretty" to format them.
 
 ## iobroker object chmod
-Format: ```iobroker object chmod \<object-mode\> \[state-mode\] \<id\>```
+Format: ```iobroker object chmod <object-mode> [state-mode] <id>```
+
+ID can be a pattern with '*'. '*' can be only at the end of pattern.
 
 ## iobroker object chown
-Format: ```iobroker object chown \<user\> \<group\> \<id\>```
+Format: ```iobroker object chown <user> <group> <id>```
+
+ID can be a pattern with '*'. '*' can be only at the end of pattern.
 
 ## iobroker object list
-Format: ```iobroker object list \<id\>```
+Format: ```iobroker object list <id>```
 
 List permissions of objects, like:
 
@@ -289,6 +293,8 @@ rw-r--r-- rw-r--r--          admin  administrator system.adapter.admin.0.connect
 rw-r--r-- rw-r--r--          admin  administrator system.adapter.admin.0.alive
 rw-r--r--                    admin  administrator system.adapter.admin.0
 ```
+
+ID can be a pattern with '*'. '*' can be only at the end of pattern.
 
 ## iobroker state get
 Full syntax: ```iobroker state get stateId```
