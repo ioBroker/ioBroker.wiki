@@ -265,16 +265,30 @@ C:\pWork>iobroker object get system.adapter.admin.0.uptime
 ```
 **Note:** Normally output is not formatted, but you can use flag "--pretty" to format them.
 
-## iobroker object get
+## iobroker object chmod
 Format: ```iobroker object chmod \<object-mode\> \[state-mode\] \<id\>```
 
-## iobroker object get
+## iobroker object chown
 Format: ```iobroker object chown \<user\> \<group\> \<id\>```
 
-## iobroker object get
+## iobroker object list
 Format: ```iobroker object list \<id\>```
 
-List permissions of objects, like
+List permissions of objects, like:
+
+```
+>iobroker object list system.adapter.admin.*
+
+ObjectAC | StateAC |     User     |     Group    | ID
+---------+---------+--------------+--------------+--------------
+rw-r--r-- rw-r--r--          admin  administrator system.adapter.admin.0.uptime
+rw-r--r-- rw-r--r--          admin  administrator system.adapter.admin.0.memRss
+rw-r--r-- rw-r--r--          admin  administrator system.adapter.admin.0.memHeapTotal
+rw-r--r-- rw-r--r--          admin  administrator system.adapter.admin.0.memHeapUsed
+rw-r--r-- rw-r--r--          admin  administrator system.adapter.admin.0.connected
+rw-r--r-- rw-r--r--          admin  administrator system.adapter.admin.0.alive
+rw-r--r--                    admin  administrator system.adapter.admin.0
+```
 
 ## iobroker state get
 Full syntax: ```iobroker state get stateId```
