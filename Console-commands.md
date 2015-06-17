@@ -23,6 +23,9 @@ Following commands are possible:
 - [iobroker upgrade self \[repository url\]](#iobroker-upgrade-self)
 - [iobroker upgrade adapterName \[repository url\]](#iobroker-upgrade-adaptername)
 - [iobroker object get objectId](#iobroker-object-get)
+- [iobroker object chmod \<object-mode\> \[state-mode\] \<id\>](#iobroker-object-chmod)
+- [iobroker object chown \<user\> \<group\> \<id\>](#iobroker-object-chown)
+- [iobroker object list \<id\>](#iobroker-object-list)
 - [iobroker state get objectId](#iobroker-state-get)
 - [iobroker state getplain objectId](#iobroker-state-getplain)
 - [iobroker state set objectId newValue](#iobroker-state-set)
@@ -261,6 +264,17 @@ C:\pWork>iobroker object get system.adapter.admin.0.uptime
 }
 ```
 **Note:** Normally output is not formatted, but you can use flag "--pretty" to format them.
+
+## iobroker object get
+Format: ```iobroker object chmod \<object-mode\> \[state-mode\] \<id\>```
+
+## iobroker object get
+Format: ```iobroker object chown \<user\> \<group\> \<id\>```
+
+## iobroker object get
+Format: ```iobroker object list \<id\>```
+
+List permissions of objects, like
 
 ## iobroker state get
 Full syntax: ```iobroker state get stateId```
