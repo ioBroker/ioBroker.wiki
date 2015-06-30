@@ -301,6 +301,7 @@ Of course you must first create the account on [npm](https://www.npmjs.com/signu
 
 **Note:** you cannot publish twice the code with the same version. Increase version in package.json and io-package.json before publishing.
 
+After the adapter is tested and other users find it useful, it can be taken into common repository, so it can be installed via "admin" adapter. 
 
 ## How to create own adapter
 Take example => rename all example into xxx in all files
