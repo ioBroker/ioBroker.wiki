@@ -455,6 +455,9 @@ It is very important to have the ability to log the events for debug and control
     adapter.log.warn("warning");        // log message with info warn
     adapter.log.error("error");         // log message with info error
 ```
+There is no need to indicate the origin or time of the message. These attributes will be added automatically, e.g.:
+
+```admin-0	2015-07-10 17:35:52	info	successful connection to socket.io from xx.yy.17.17```
 
 Of course console.log, console.debug or console.error could be used too, but these messages will be visible only if adapter started manually in console or programming IDE.
 
@@ -552,9 +555,36 @@ Pay attention, that result will be returned asynchronous.
 
 To read states of other adapters you should use ```adapter.getForeignState``` function. No wildcards are supported.
 
-#### How to write state
+#### Commands and Statuses
+We should distinguish between commands and statuses, when we are talking about states.
+"Commands" has **ack** flag as false and will be sent by user (over vis, javascript-adapter, admin) to control the devices or adapter. Normally adapters (e.g. homematic) are subscribed on all changes and if some state change with ack=false, they try to execute this command (e.g. light on). 
 
-- Difference between ack = true or false
+"Status" has "ack" flag as true and indicate that is from device or service. E.g. if weather adapter got new weather forecast, it will be published with ack=true or if homematic thermometer measure new temperature it will be published with ack=true too. Even if user physically will switch the light on, the new state will be published with ack=true.
+
+Ack=false normally will be overwritten after execution by response from device.
+
+E.g. if user in "vis" has pressed the button and sent command "hm-rpc.0.kitchen.light"=ON. Socketio Adapter will send to hm-rpc.0 instance the new state of "kitchen.light" = {val: 1, ack: false}.
+
+Homematic adapter is subscribed for all states of hm-rpc.0 and if new state received with ack=false, it sends the new value to physical switch. 
+
+Physical switch execute the command and sends to hm-rpc adapter new own state ON. hm-rpc.0 adapter publishes new status of state "hm-rpc.0.kitchen.light"={val: 1, ack: true} (with time stamps).
+
+This change will not be executed by hm-rpc adapter, because ack is true. And this is an acknowledgment from physical device.
+
+#### How to write state
+States can be written as commands or as statuses. For that ```adapter.setState``` and ```adapter.setForeignState``` must be used:
+
+```
+adapter.setForeignState('otherAdapter.X.someState', 1); // Control other adapter (there is no need to control own state, we can do it directly)
+adapter.setState('myState', 1, true); // indicate new status of own state 
+
+adapter.setState('myState', 1, true, function (err) {
+     // analyse if the state could be set (because of permissions)
+     if (err) adapter.log.error(err);
+});
+```
+
+
 - Structure of state (val, akc, ts, lc[, expire, from])
 - Adapter.modes
 
