@@ -88,7 +88,7 @@ For every adapter instance X following objects will be created automatically:
 
 Explanation of memory states can be found [here](http://stackoverflow.com/questions/12023359/what-do-the-return-values-of-node-js-process-memoryusage-stand-for).
 
-If adapter has mode 'none', then alive, uptime, ... objects will not be created.
+If adapter has mode 'none' or 'once', then alive, uptime, ... objects will not be created.
 
 ## Directory structure of adapter
 Adapter package must have some mandatory directories and files:
@@ -421,14 +421,120 @@ adapter.on('ready', function () {
     main();
 });
 ```
+#### Logging
+It is very important to have the ability to log the events for debug and controlling purposes. Following functions can be used to log the events:
 
-- log
-- Configuration can be read in adapter.config (it is equal to "naitve" of adapter)
-- How to read state
-- How to write state
+```
+    adapter.log.debug("debug message"); // log message with debug level
+    adapter.log.info("info message");   // log message with info level (enabled by default for all adapters)
+    adapter.log.warn("warning");        // log message with info warn
+    adapter.log.error("error");         // log message with info error
+```
+
+Of course console.log, console.debug or console.error could be used too, but these messages will be visible only if adapter started manually in console or programming IDE.
+
+#### Instance configuration
+There is an attribute of adapter object to read the configuration of the instance: "adapter.config".
+This object consist of "**native**" part of object "system.adapter.adapterName.X". 
+E.g. if **io-package.json** looks like: 
+
+```
+{
+    "common": {
+        "name": "adapterName"
+    },
+    "native": {
+        "location": "Stuttgart",
+        "language": ""
+    }
+}
+```
+
+So the adapter.config is equal to:
+```
+{
+    "location": "Stuttgart",
+    "language": ""
+}
+```
+and has the data entered by user in configuration dialog.
+You can access the **common **part of instance configuration with attribute "common" of object "adapter".
+E.g. for the shown io-package.json "adapter.common" will be:
+
+```
+{
+   "name": "adapterName"
+}
+```
+
+To access the **ioBroker configuration** (stored in file iobroker-data/iobroker.json) set the adapter option systemConfig to true. 
+
+```
+var adapter = utils.adapter({
+    name:          'adapterName',  // adapter name
+    systemConfig:  true            // load ioBroker configuration into systemConfig
+});
+```
+
+To get the global date format the option "**useFormatDate**" must be set to true:
+
+```
+var adapter = utils.adapter({
+    name:          'adapterName',  // adapter name
+    useFormatDate:  true           // load from system.config the global date format
+});
+```
+Date format will be available under ```adapter.dateFormat```.
+
+All other configurations can be read manually with ```getForeignObject``` function.
+
+#### How to read state
+There are two modes to read states in ioBroker adapter: 
+- event subscription (suggested)
+- polling
+
+To **subscribe** on own events the following command must be called:
+```
+adapter.subscribeStates('*'); // subscribe on all variables of this adapter instance with pattern "adapterName.X.*"
+adapter.subscribeStates('memory*'); // subscribe on all variables of this adapter instance with pattern "adapterName.X.memory*"
+```
+
+To subscribe on other events:
+```
+adapter.subscribeForeignStates('yr.*.forecast.html'); // subscribe on variable "forecast.html" of all adapter instances "yr".
+```
+Wildcard "*" can be used in both functions. 
+
+After that you will get the event ["stateChange"](#Most-important-events) and can do something with this value.
+After subscription you will not get the actual state, because events will come only on change. To get the initial state you should perform "poll" one time at start (normally in "ready" event).
+
+**Polling**
+To read own states at start or to read the values with interval use function ```adapter.getState```, like here:
+```
+adapter.getState('myState', function (err, state) {
+    
+    adapter.log.info(
+          'State ' + adapter.namespace + '.myState -' + 
+          '  Value: '        + state.val + 
+          ', ack: '          + state.ack + 
+          ', time stamp: '   + state.ts  + 
+          ', last changed: ' + state.lc
+    ); 
+
+}); 
+```
+Pay attention, that result will be returned asynchronous. 
+
+To read states of other adapters you should use ```adapter.getForeignState``` function. No wildcards are supported.
+
+#### How to write state
+
 - Difference between ack = true or false
 - Structure of state (val, akc, ts, lc[, expire, from])
-- Logging: console.log, adapter.log.[info, warn, error, debug] 
+- Adapter.modes
+
+- How to read object
+- How to write object
 
 ## Functions
 
