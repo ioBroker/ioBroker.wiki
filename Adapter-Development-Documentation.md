@@ -530,7 +530,7 @@ adapter.subscribeForeignStates('yr.*.forecast.html'); // subscribe on variable "
 ```
 Wildcard "*" can be used in both functions. 
 
-After that you will get the event ["stateChange"](#Most-important-events) and can do something with this value.
+After that you will get the event ["stateChange"](#most-important-events) and can do something with this value.
 After subscription you will not get the actual state, because events will come only on change. To get the initial state you should perform "poll" one time at start (normally in "ready" event).
 
 **Polling**
