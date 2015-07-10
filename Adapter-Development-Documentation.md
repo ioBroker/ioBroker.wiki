@@ -18,6 +18,7 @@
     - [Logging](#logging)
     - [Instance configuration](#instance-configuration)
     - [How to read state](#how-to-read-state)
+    - [Commands and Statuses](#commands-and-statuses)
     - [How to write state](#how-to-write-state)
 - [Functions](#functions)
 - [How to create instance](#how-to-create-instance)
