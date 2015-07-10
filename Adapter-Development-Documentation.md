@@ -1,5 +1,30 @@
 # Guide for adapter developers (javascript/NodeJS)
 
+## Content
+- [Data structure - Objects and states](#data-structure---objects-and-states)
+- [Directory structure of adapter](#directory-structure-of-adapter)
+- [File naming](#file-naming)
+- [Structure of io-package.json](#structure-of-io-packagejson)
+    - [Common fields](#common-fields)
+    - [Object fields](#object-fields)
+    - [Instance object fields](#instance-object-fields)
+- [package.json](#packagejson)
+- [Deploying](#deploying)
+- [How to create own adapter](#how-to-create-own-adapter)
+    - [Structure of main.js](#structure-of-mainjs)
+    - [Options of adapter](#options-of-adapter)
+    - [Attributes of adapter object](#attributes-of-adapter-object)
+    - [Most important events](#most-important-events)
+    - [Logging](#logging)
+    - [Instance configuration](#instance-configuration)
+    - [How to read state](#how-to-read-state)
+    - [How to write state](#how-to-write-state)
+- [Functions](#functions)
+- [How to create instance](#how-to-create-instance)
+- [How to debug](#how-to-debug)
+- [admin.html](#adminhtml)
+- [Best practice](#best-practice)
+
 ## Data structure - Objects and states
 
 Adapter in ioBroker is independent process, that read and writes objects and states in central data storage.
