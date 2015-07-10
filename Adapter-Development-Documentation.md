@@ -578,6 +578,7 @@ States can be written as commands or as statuses. For that ```adapter.setState``
 ```
 adapter.setForeignState('otherAdapter.X.someState', 1); // Control other adapter (there is no need to control own state, we can do it directly)
 adapter.setState('myState', 1, true); // indicate new status of own state 
+adapter.setState('myState', {val: 1, ack: true}); // the same as above
 
 adapter.setState('myState', 1, true, function (err) {
      // analyse if the state could be set (because of permissions)
