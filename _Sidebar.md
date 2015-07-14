@@ -12,7 +12,9 @@
     * [Console commands](Console-commands)
     * [Adapter Development](Adapter-Development-Documentation)
 
-    * [Docker and ioBroker] (Setup-and-Installation-of-Docker)
+    * [Docker and ioBroker](Setup-and-Installation-of-Docker)
+
+    * [How to debug vis and to write own widget set](How-to-debug-vis-and-to-write-own-widget-set)
      
 ***
 
