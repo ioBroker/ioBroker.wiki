@@ -14,7 +14,7 @@
 
     * [Docker and ioBroker](Setup-and-Installation-of-Docker)
 
-    * [How to debug vis and to write own widget set](How-to-debug-vis-and-to-write-own-widget-set)
+    * [How to debug vis](How-to-debug-vis-and-to-write-own-widget-set)
      
 ***
 
