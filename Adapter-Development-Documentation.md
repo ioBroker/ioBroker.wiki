@@ -586,6 +586,14 @@ adapter.setState('myState', 1, true, function (err) {
 });
 ```
 
+**Note**: Following commands are identical
+
+```
+adapter.setState('myState', 1, false);
+adapter.setState('myState', 1);
+```
+
+
 
 - Structure of state (val, akc, ts, lc[, expire, from])
 - Adapter.modes
