@@ -558,19 +558,19 @@ To read states of other adapters you should use ```adapter.getForeignState``` fu
 
 #### Commands and Statuses
 We should distinguish between commands and statuses, when we are talking about states.
-"Commands" has **ack** flag as false and will be sent by user (over vis, javascript-adapter, admin) to control the devices or adapter. Normally adapters (e.g. homematic) are subscribed on all changes and if some state change with ack=false, they try to execute this command (e.g. light on). 
+"Command" has **ack** flag as _false_ and will be sent by user (over vis, javascript-adapter, admin) to control the devices or specific adapter. Normally adapters (e.g. homematic) are subscribed on all own changes and if some state changes with _ack=false_, they will try to execute this command (e.g. light on). 
 
-"Status" has "ack" flag as true and indicate that is from device or service. E.g. if weather adapter got new weather forecast, it will be published with ack=true or if homematic thermometer measure new temperature it will be published with ack=true too. Even if user physically will switch the light on, the new state will be published with ack=true.
+"Status" has "ack" flag as _true_ and indicate that it is from device or service. E.g. if the weather adapter got new weather forecast, it will be published with _ack=true_ or if **homematic** thermometer measures new temperature, it will be published with _ack=true_ too. Even if the user physically will switch the light on, the new state will be published with ack=true.
 
-Ack=false normally will be overwritten after execution by response from device.
+_Ack=false_ will be normally overwritten by execution after the response from device.
 
-E.g. if user in "vis" has pressed the button and sent command "hm-rpc.0.kitchen.light"=ON. Socketio Adapter will send to hm-rpc.0 instance the new state of "kitchen.light" = {val: 1, ack: false}.
+E.g. if the user in "vis" has pressed the button and sent command _"hm-rpc.0.kitchen.light"=ON_. The **Socketio** adapter will send to the _hm-rpc.0_ instance the new state with _"kitchen.light" = {val: 1, ack: false}_.
 
-Homematic adapter is subscribed for all states of hm-rpc.0 and if new state received with ack=false, it sends the new value to physical switch. 
+Homematic adapter is subscribed for all states of _hm-rpc.0_ and if the new state will be received with _ack=false_, it sends the new value to the physical switch. 
 
-Physical switch execute the command and sends to hm-rpc adapter new own state ON. hm-rpc.0 adapter publishes new status of state "hm-rpc.0.kitchen.light"={val: 1, ack: true} (with time stamps).
+Physical switch executes the command and sends to _hm-rpc_ adapter the new own state **ON**. The _hm-rpc.0_ adapter publishes the new status of state _"hm-rpc.0.kitchen.light"={val: 1, ack: true}_ (with time stamps).
 
-This change will not be executed by hm-rpc adapter, because ack is true. And this is an acknowledgment from physical device.
+This change will not be executed by _hm-rpc_ adapter, because **ack** is _true_. And this is an acknowledgment from physical device.
 
 #### How to write state
 States can be written as commands or as statuses. For that ```adapter.setState``` and ```adapter.setForeignState``` must be used:
