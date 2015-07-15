@@ -20,6 +20,8 @@
     - [How to read state](#how-to-read-state)
     - [Commands and Statuses](#commands-and-statuses)
     - [How to write state](#how-to-write-state)
+    - [Structure of state](#structure-of-state)
+
 - [Functions](#functions)
 - [How to create instance](#how-to-create-instance)
 - [How to debug](#how-to-debug)
@@ -593,9 +595,15 @@ adapter.setState('myState', 1, false);
 adapter.setState('myState', 1);
 ```
 
+#### Structure of state
+State is a javascript object with following attributes:
+- **val**: Value of state (desired value or actual value)
+- **ack**: direction flag. **false** for desired value and **true** for actual value.
+- **ts**: time stamp as the number of milliseconds between midnight of January 1, 1970 and the specified date. Result of method getTime() of Javascript object Date.
+- **lc**: last change time stamp. Same format as **ts**, but the time stamp of value change. It can be so that the value will be updated, but the value will stay the same. In this case **lc** will not be changed.
+- **from**: name of the adapter instance, that set the value, e.g. "system.adapter.web.0" (In case of vis)
+- **expire**: there is a possibility to set the expire timeout in seconds. After this period of time the variable will be set to "null". It will be used e.g. by "active" states of the adapter instances. If adapter instance will not trigger "active" state in 30 seconds it will be marked as **down**. To set state with expiration use following code ```setState('variable', {val: true, expire: 30})```
 
-
-- Structure of state (val, akc, ts, lc[, expire, from])
 - Adapter.modes
 
 - How to read object
