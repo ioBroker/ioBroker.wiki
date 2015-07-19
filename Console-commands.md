@@ -85,6 +85,9 @@ Usage:
 
 - ```iobroker start email.0``` - enables and starts adapter instance ioBroker.email.0
 
+Note: you can call ```iobroker start all``` to start all disabled instances, e.g. after restore.
+
+
 ##iobroker stop adapterName.instance
 You can stop the specified adapter from console. It will disabled and stopped. It will not be restarted automatically later.
 
@@ -122,6 +125,8 @@ Only installs the adapter in ioBroker and creates no instance. If adapter yet in
 ## iobroker upload adapterName 
 Upload web pages from "www" and "admin" folders in adapter into ioBroker file storage. Used normally by developers to see the changes done in the configuration pages or on "www" pages.
 You cannot change the files directly in "iobroker/iobroker-data/adapter/file". There is a flag for developers in config file (*iobroker-data/iobroker.json*) objects.noFileCache to disable cache of the file. With this flag set to true (of course new start required after configuration file changed) the changes in iobroker-data directory will be seen on the web without ```iobroker upload adapterName``` command. 
+
+Note: you can call ```iobroker upload all``` to upload all adapters, e.g. after restore.
 
 ## iobroker setup
 This command must be called if ioBroker was installed not with npm or windows installer (e.g. just copied from github and unpacked). It creates the default configuration file and prepares the data directories.
