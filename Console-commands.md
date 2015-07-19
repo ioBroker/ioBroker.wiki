@@ -350,7 +350,22 @@ Backup settings of ioBroker in zip file. Backup files will be created in _backup
 **Note:** not yet finished
 
 ## iobroker restore
-Full syntax: ```iobroker restore \<backup name or path\>```
+Full syntax: ```iobroker restore <backup name or path>```
+If some backups were created with command ```iobroker backup```, so they can be restored. If you call restore without parameters, you will get the list of available backups. 
+
+ ```iobroker restore
+Please specify on of the backup name:
+   2015_07_18-12_20_28_backupIoBroker.tar.gz or 2015_07_18-12_20_28 or 0
+   2015_07_17-21_54_01_backupIoBroker.tar.gz or 2015_07_17-21_54_01 or 1
+ ```
+You can call ```iobroker restore 0``` to use latest backup file or some other index. 
+Following commands are the same for given example:
+- iobroker restore 0
+- iobroker 2015_07_18-12_20_28
+- iobroker 2015_07_17-21_54_01_backupIoBroker.tar.gz
+- iobroker /opt/iobroker/backups/2015_07_17-21_54_01_backupIoBroker.tar.gz
+
+All adapters will be restored as disabled, except "admin". To enable all adapters at once you can call "iobroker start all". If some adapters are not uploaded you can call "iobroker upload all" to upload all adapter's files at once.
 
 ## iobroker list
 With this command it is possible to show different types of object and states in ioBroker. Examples:
