@@ -409,7 +409,9 @@ With the "list instances" you can use additional filters:
 - ip        - list all instacnes, that can be binded to some IP
 - ssl       - list all instances, where SSL can be enabled
 
-Using: ```iobroker list instacnes --enabled``` to list all enabled instances or ```iobroker l i --port``` to list used ports.
+Using: ```iobroker list instacnes --enabled``` to list all enabled instances 
+
+or ```iobroker l i --port``` to list used ports.
 
 ## iobroker adduser 
 This command allows to create a new user (by default in "administrator" group). The group can be defined in the command with parameter "--ingroup". If the password is not specified, it must be entered from console.
