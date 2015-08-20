@@ -18,7 +18,7 @@ Following commands are possible:
 - [iobroker setup](#iobroker-setup)
 - [iobroker del adapterName](#iobroker-del-adaptername)
 - [iobroker del adapterName.instance](#iobroker-del-adapternameinstance)
-- [iobroker update \[repository url\]](#iobroker-update-repository-url)
+- [iobroker update \[repository url\] \[--updatable\]](#iobroker-update-repository-url)
 - [iobroker upgrade \[repository url\]](#iobroker-upgrade)
 - [iobroker upgrade self \[repository url\]](#iobroker-upgrade-self)
 - [iobroker upgrade adapterName \[repository url\]](#iobroker-upgrade-adaptername)
@@ -224,6 +224,8 @@ Adapter    "admin"         : 0.3.21   , installed 0.3.20 [Updateable]
 ```
 
 This command changes nothing, just updates internal information about available adapter version and shows it.
+
+To show only updatable adapters use filter "--updatable".
 
 ## iobroker upgrade
 Full syntax: ```iobroker upgrade \[repository url\]```
