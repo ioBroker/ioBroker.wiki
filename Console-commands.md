@@ -33,6 +33,7 @@ Following commands are possible:
 - [iobroker setup](#iobroker-state-setplain)
 - [iobroker clean](#iobroker-clean)
 - [iobroker backup](#iobroker-backup)
+- [iobroker host](#iobroker-host)
 - [iobroker restore \<backup name or path\>](#iobroker-restore)
 - [iobroker list \<type\> \[pattern\]](#iobroker-list)
 - [iobroker chmod \<mode\> \[pattern\]](#iobroker-chmod)
@@ -377,6 +378,17 @@ Following commands are the same for given example:
 - iobroker /opt/iobroker/backups/2015_07_17-21_54_01_backupIoBroker.tar.gz
 
 All adapters will be restored as disabled, except "admin". To enable all adapters at once you can call "iobroker start all". If some adapters are not uploaded you can call "iobroker upload all" to upload all adapter's files at once.
+
+## iobroker host
+Change host name in the objects. 
+
+Sometimes by moving the iobroker data from one system to other it is required to change the host name. With this command it can be executed. 
+
+You must stop ioBroker before this.
+
+To change some specific host name in the DB to the current host name write ```iobroker host oldHostName```.
+
+To change any host name (must be only single host system, not for multihosts) write ```iobroker host this```.
 
 ## iobroker list
 With this command it is possible to show different types of object and states in ioBroker. Examples:
