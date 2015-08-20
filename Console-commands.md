@@ -26,7 +26,7 @@ Following commands are possible:
 - [iobroker object chmod \<object-mode\> \[state-mode\] \<id\>](#iobroker-object-chmod)
 - [iobroker object chown \<user\> \<group\> \<id\>](#iobroker-object-chown)
 - [iobroker object list \<id\>](#iobroker-object-list)
-- [iobroker set \<instance\> \[settings\]](#iobroker set)
+- [iobroker set \<instance\> \[settings\]](#iobroker-set)
 - [iobroker state get objectId](#iobroker-state-get)
 - [iobroker state getplain objectId](#iobroker-state-getplain)
 - [iobroker state set objectId newValue](#iobroker-state-set)
