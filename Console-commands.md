@@ -26,6 +26,7 @@ Following commands are possible:
 - [iobroker object chmod \<object-mode\> \[state-mode\] \<id\>](#iobroker-object-chmod)
 - [iobroker object chown \<user\> \<group\> \<id\>](#iobroker-object-chown)
 - [iobroker object list \<id\>](#iobroker-object-list)
+- [iobroker set \<instance\> \[settings\]](#iobroker set)
 - [iobroker state get objectId](#iobroker-state-get)
 - [iobroker state getplain objectId](#iobroker-state-getplain)
 - [iobroker state set objectId newValue](#iobroker-state-set)
@@ -301,6 +302,15 @@ rw-r--r--                    admin  administrator system.adapter.admin.0
 
 ID can be a pattern with '*'. '*' can be only at the end of pattern.
 
+## iobroker set
+Full syntax: ```iobroker set <instance> [--port value] [--enabled true|false] [-ip address] [-auth true|false] [--ssl true|false]```
+Used to modify instance settings from console. Following settings can be modified:
+- port - change port, where the instance is bound
+- enabled - enable/disable the instance (Can be done with ```iobroker start|stop <instance>``` too)
+- ip - change binded ip address
+- auth - enable or disable authentication
+- ssl - switch SSL protocol on or off
+
 ## iobroker state get
 Full syntax: ```iobroker state get stateId```
 Read JSON value of the state:
@@ -391,6 +401,15 @@ It is possible to use short names of types:
 - h - hosts
 
 E.g. ```iobroker l u``` - list all users.
+
+With the "list instances" you can use additional filters:
+- enabled   - list all enabled instances
+- disabled  - list all disabled instances
+- port      - list all instances with port
+- ip        - list all instacnes, that can be binded to some IP
+- ssl       - list all instances, where SSL can be enabled
+
+Using: ```iobroker list instacnes --enabled``` to list all enabled instances or ```iobroker l i --port``` to list used ports.
 
 ## iobroker adduser 
 This command allows to create a new user (by default in "administrator" group). The group can be defined in the command with parameter "--ingroup". If the password is not specified, it must be entered from console.
