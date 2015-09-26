@@ -30,8 +30,8 @@ To start with debugging of ioBroker.vis following must be done:
 - restart the ioBroker with "iobroker restart"
 
 - replace index.html and edit.html
-  replace files in _/opt/iobroker/iobroker-data/files/vis/index.html_ and _edit.html_ with files from _/opt/iobroker/node_modules/iobroker.vis/www/index.html_ and _edit.html_. 
-  Change the file /opt/iobroker/iobroker-data/files/vis/cache.manifest. No matter what, just one symbol to trigger the browser to load files anew.
+  replace files in _/opt/iobroker/iobroker-data/files/vis/index.html_ and _edit.html_ with files from _/opt/iobroker/node_modules/iobroker.vis/www/index.html.original_ and _edit.html.original_. 
+  Change the file /opt/iobroker/iobroker-data/files/vis/cache.manifest. No matter what, just one symbol to trigger the browser to load files anew. The files must be smaller than 200k. If you have got wrong files, so they are definitly largen than 400k.
 
 - Now if you will change the files (e.g. /opt/iobroker/iobroker-data/files/vis/widgets/metro.html) you will see the changes after the reload of vis.
 
