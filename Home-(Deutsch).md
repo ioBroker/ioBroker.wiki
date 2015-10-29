@@ -6,3 +6,7 @@ Man kann zusätzliche Information auf [ioBroker Forum](http://forum.iobroker.org
 
 ### [RPi-Monitor-installieren](https://github.com/ioBroker/ioBroker/wiki/Raspberry-Pi:-RPi-Monitor-installieren)
 
+### Nutzliche Foreneinträge
+- [Hinzufügen eines neuen Homematic Gerätes - Schritt für Schritt](http://forum.iobroker.net/viewtopic.php?f=8&t=1570)
+- [Raspi + HMLAN ohne CCU](http://forum.iobroker.net/viewtopic.php?f=20&t=1584#p13513)
+
