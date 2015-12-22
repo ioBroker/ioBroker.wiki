@@ -332,7 +332,7 @@ Of course you must first create the account on [npm](https://www.npmjs.com/signu
 After the adapter is tested and other users find it useful, it can be taken into common repository, so it can be installed via "admin" adapter. 
 
 ## How to create own adapter
-Take example => rename all example into xxx in all files
+Please check [https://github.com/ioBroker/ioBroker.template](https://github.com/ioBroker/ioBroker.template) for a template of your own adapter.
 
 ## Structure of main.js
 ```
