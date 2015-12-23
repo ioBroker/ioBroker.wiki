@@ -21,6 +21,9 @@
     - [Commands and Statuses](#commands-and-statuses)
     - [How to write state](#how-to-write-state)
     - [Structure of state](#structure-of-state)
+    - [Running modes of adapter](#running-modes-of-adapter)
+    - [How to read object](#how-to-read-object)
+    - [How to write object](#how-to-write-object)
 
 - [Functions](#functions)
 - [How to create instance](#how-to-create-instance)
@@ -598,16 +601,79 @@ adapter.setState('myState', 1);
 #### Structure of state
 State is a javascript object with following attributes:
 - **val**: Value of state (desired value or actual value)
-- **ack**: direction flag. **false** for desired value and **true** for actual value.
-- **ts**: time stamp as the number of milliseconds between midnight of January 1, 1970 and the specified date. Result of method getTime() of Javascript object Date.
+- **ack**: direction flag. **false** for desired value and **true** for actual value. Default: false (command)
+- **ts**: time stamp as the number of milliseconds between midnight of January 1, 1970 and the specified date. Result of method getTime() of Javascript object Date. Default: actual time.
 - **lc**: last change time stamp. Same format as **ts**, but the time stamp of value change. It can be so that the value will be updated, but the value will stay the same. In this case **lc** will not be changed.
 - **from**: name of the adapter instance, that set the value, e.g. "system.adapter.web.0" (In case of vis)
-- **expire**: there is a possibility to set the expire timeout in seconds. After this period of time the variable will be set to "null". It will be used e.g. by "active" states of the adapter instances. If adapter instance will not trigger "active" state in 30 seconds it will be marked as **down**. To set state with expiration use following code ```setState('variable', {val: true, expire: 30})```
+- **expire**: (optional) there is a possibility to set the expire timeout in seconds. After this period of time the variable will be set to "null". It will be used e.g. by "active" states of the adapter instances. If adapter instance will not trigger "active" state in 30 seconds it will be marked as **down**. To set state with expiration use following code ```setState('variable', {val: true, expire: 30})```
+- **q**: (optional) Quality. See [here](https://github.com/ioBroker/ioBroker/blob/master/doc/SCHEMA.md#states) the description
 
-- Adapter.modes
+#### Running modes of adapter
+ Adapter can run in different [modes](https://github.com/ioBroker/ioBroker/blob/master/doc/SCHEMA.md#adapterinstance-commonmode). The mode for adapter can me defined over ```common.mode``` attribute.
 
-- How to read object
-- How to write object
+- **none** - this adapter will not be started.
+- **daemon** - always running process (will be restarted if process exits)
+- **subscribe** - is started when state system.adapter.<adapter-name>.<instance-number>.alive changes to true. Is killed when .alive changes to false and sets .alive to false if process exits (will not be restarted when process exits)
+- **schedule** - is started by schedule found in system.adapter.<adapter-name>.<instance-number>.common.schedule - reacts on changes of .schedule by rescheduling with new state
+- **once** - this adapter will be started every time the system.adapter.<adapter-name>.<instance-number> object changed. **It will not be restarted after termination.**
+
+Normally adapters should use mode **daemon**.  
+
+If adapter just checks something every X minutes it should use mode "schedule" and define cron schedule in common.schedule (e.g. "1 * * * *" - every hour)
+
+#### How to read object
+Objects can be read with getObject or getForeignObject command:
+
+```
+adapter.getForeignObject('otherAdapter.X.someState', function (err, obj) {
+    if (err) {
+        adapter.log.error(err);
+    } else {
+        adapter.log.info(JSON.stringify(obj));
+    }
+});
+
+adapter.getObject('myObject', function (err, obj) {
+
+});  
+```
+
+Functions are always asynchronous.
+
+Objects of adapter must be organized in devices, channels and states.
+
+See: getForeignObjects, findForeignObject, getForeignObject, getDevices, getChannels, getStatesOf
+
+#### How to write object
+To write the objects generally two functions can be used: setObject, setForeignObject. 
+But there are many help functions to modify objects: 
+
+- extendObject, extendForeignObject, 
+- delObject, delForeignObject, 
+- setObjectNotExists, setForeignObjectNotExists
+- createDevice, deleteDevice
+- createChannel, deleteChannel,
+- createState, deleteState
+- addStateToEnum, deleteStateFromEnum
+
+extendObject is just reads object, merges with given one and write object back. 
+
+Difference between xxxObject and xxxForeignObject is that xxxObject automatically extends the object id with "adapter.instance." text. 
+
+Functions are always asynchronous.
+
+```
+adapter.getForeignObject('otherAdapter.X.someState', function (err, obj) {
+    if (err) {
+        adapter.log.error(err);
+    } else {
+        adapter.log.info(JSON.stringify(obj));
+        obj.native = {}; // modify object
+        adapter.setForeignObject(obj._id, obj, function (err) {
+            if (err) adapter.log.error(err);
+        });
+    }
+});
 
 ## Functions
 
@@ -694,8 +760,6 @@ EVENTS:
 - message(obj)
 - stateChange(id, state) (Warning state can be null if deleted)
 - unload
-
-
 
 ## How to create instance
 Before published to npm: copy into ioBroker/node_modules, go to "admin" and add instance
