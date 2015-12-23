@@ -674,6 +674,7 @@ adapter.getForeignObject('otherAdapter.X.someState', function (err, obj) {
         });
     }
 });
+```
 
 ## Functions
 
