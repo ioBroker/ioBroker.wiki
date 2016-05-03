@@ -681,7 +681,9 @@ adapter.getForeignObject('otherAdapter.X.someState', function (err, obj) {
 ```
 
 #### info.connection
-If the adapter establish and monitors some connection (e.g. to controlled device) it should create and maintenance variable **info.connection**. If it happens, the status of connection will be shown in the instance's list and if desired the quality of states will be set up in depends on connection status.
+If the adapter establishes and monitors some connection (e.g. to controlled device), it should create and maintenance **info.connection** variable. 
+
+If it happens, the status of connection will be shown in the instance's list in "admin" and if desired, the quality of states will be set up depends on the connection status.
 
 ## Functions
 
