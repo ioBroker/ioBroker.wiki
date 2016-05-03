@@ -24,7 +24,7 @@
     - [Running modes of adapter](#running-modes-of-adapter)
     - [How to read object](#how-to-read-object)
     - [How to write object](#how-to-write-object)
-    - [info.connection](#info.connection)
+    - [info.connection](#infoconnection)
 
 
 - [Functions](#functions)
