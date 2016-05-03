@@ -24,6 +24,8 @@
     - [Running modes of adapter](#running-modes-of-adapter)
     - [How to read object](#how-to-read-object)
     - [How to write object](#how-to-write-object)
+    - [info.connection](#info-connection)
+
 
 - [Functions](#functions)
 - [How to create instance](#how-to-create-instance)
@@ -677,6 +679,9 @@ adapter.getForeignObject('otherAdapter.X.someState', function (err, obj) {
     }
 });
 ```
+
+#### info.connection
+If the adapter establish and monitors some connection (e.g. to controlled device) it should create and maintenance variable **info.connection**. If it happens, the status of connection will be shown in the instance's list and if desired the quality of states will be set up in depends on connection status.
 
 ## Functions
 
