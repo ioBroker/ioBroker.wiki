@@ -368,9 +368,10 @@ child_process.fork('pathToAdapter/main.js', '0 info');
 
 It is all will be automatically processed in adapter.js and developer of the adapter must not care about it.
 
-Adapter supports 2 other start flags: 
+Adapter supports 3 other start flags: 
 - --install - Starts adapter even if no configuration exists. Used by adapter to execute some install procedure by installation of adapter. 
 - --force - Starts adapter even if it is disabled in configuration
+- --logs - Show logs in the console, if they shown only in log table.
 
 ```
 var myPacket1= require('myPacket1'); // add own module
