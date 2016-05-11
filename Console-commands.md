@@ -398,6 +398,8 @@ To change some specific host name in the DB to the current host name write ```io
 
 To change any host name (must be only single host system, not for multihosts) write ```iobroker host this```.
 
+You can change host name to some specific (not the computer name). For that you must write: ```iobroker host set newHostName``` to rename from actual computer name or previously specified host name.
+
 ## iobroker list
 With this command it is possible to show different types of object and states in ioBroker. Examples:
 - ```iobroker list objects hm-rega.0``` - show all objects of instance hm-rega.0
