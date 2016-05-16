@@ -469,7 +469,23 @@ Change file mode.
 Change file owner.
 
 ## iobroker file read
-todo
+Read file from DB and store it on the local file system.
+Usage:
+```iobroker file read <fileToRead> [storeFile]```
+storeFile is optional, but can be path to directory or to the new file.
+
+Example:
+```iobroker file read /vis.0/main/img/picture.png /opt/myfile.png```
+
+„file“ and „read“ can be shortened to „f r“.
 
 ## iobroker file write
-todo
+Write file from local file system to the DB.
+Usage:
+```iobroker file write <fileToRead> <storeFile>```
+storeFile can be a path to direcotry in DB or can be a full name
+
+Example:
+iobroker file write /opt/myfile.png /vis.0/main/img/picture.png
+
+„file“ and „write“ can be shortened to „f w“.
