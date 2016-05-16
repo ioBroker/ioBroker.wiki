@@ -42,7 +42,8 @@ Following commands are possible:
 - [iobroker adduser \<user\> \[--ingroup group\] \[--password pass\]](#iobroker-adduser)
 - [iobroker deluser \<user\>](#iobroker-deluser)
 - [iobroker passwd \<user\> \[--password pass\]](#iobroker-passwd)
-
+- [iobroker file read \<toRead\> \[toWrite\]](#iobroker-file-read)
+- [iobroker file write\<toRead\> \<toWrite\>](#iobroker-file-write)
 ***
 
 **Note:** there is a parameter ```--timeout 5000```, that can be used with every command. It specifies the timeout in ms for connection to DB.
