@@ -512,6 +512,6 @@ Version of admin adapter:
 1.5.4
 >iobroker admin -v
 1.5.4
->iobroker admin -version
+>iobroker admin --version
 1.5.4
 ```
