@@ -44,6 +44,7 @@ Following commands are possible:
 - [iobroker passwd \<user\> \[--password pass\]](#iobroker-passwd)
 - [iobroker file read \<toRead\> \[toWrite\]](#iobroker-file-read)
 - [iobroker file write\<toRead\> \<toWrite\>](#iobroker-file-write)
+- [iobroker version \[adapterName\]](#iobroker-version)
 
 **Note:** there is a parameter ```--timeout 5000```, that can be used with every command. It specifies the timeout in ms for connection to DB.
 
@@ -489,3 +490,28 @@ Example:
 iobroker file write /opt/myfile.png /vis.0/main/img/picture.png
 
 „file“ and „write“ can be shortened to „f w“.
+
+## iobroker version
+Show version of adapter or of js-controller.
+
+Version of js-controller:
+
+```
+>iobroker version
+0.11.2
+>iobroker -v
+0.11.2
+>iobroker --version
+0.11.2
+```
+
+Version of admin adapter:
+
+```
+>iobroker version admin
+1.5.4
+>iobroker admin -v
+1.5.4
+>iobroker admin -version
+1.5.4
+```
