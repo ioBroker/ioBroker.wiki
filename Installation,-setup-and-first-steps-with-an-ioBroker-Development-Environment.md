@@ -31,11 +31,11 @@ Go to the download directory and move the file to /opt directory with "mv WebSto
 ### Download of the newest ioBroker Sources and import into a WebStorm Project
 
 1. Open a terminal and go to the /opt directory.
-1. Create a new directory with "mkdir iobroker" and then call "cd iobroker"
-1. Install iobroker with "npm install iobroker.js-controller"
+1. Create a new directory with "mkdir iobroker" and then execute "cd iobroker"
+1. Install iobroker with "npm install iobroker"
 1. Test it with "cd  node_modules/iobroker.js-controller/" and type "chmod +x iobroker" and later "node controller.js"
 1. Open your Browser with "http://localhost:8081" you should see the ioBroker welcome screen.
-1. ![](https://github.com/sthufnagl/iobrokerWiki/blob/master/images/WelcomeScreen.png)
+![](https://github.com/sthufnagl/iobrokerWiki/blob/master/images/WelcomeScreen.png)
 1. Go to the terminal window and type "ctrl + c" to interupt iobroker
 
 
