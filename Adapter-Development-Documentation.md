@@ -35,23 +35,23 @@
 
 ## Data structure - Objects and states
 
-Adapter in ioBroker is independent process, that read and writes objects and states in central data storage.
-Data storage can be represented as database(redis/couchDB) or just text file, but the connection way is always the same - via API. That means, the developer should not care about what the database it is and how the data will be stored and delivered there.
+An adapter in ioBroker is an independent process, that reads and writes objects and states in a central data storage.
+Data storage can be represented as database (redis/couchDB) or just text file, but the connection way is always the same - via API. That means, the developer should not care about what the database it is and how the data will be stored and delivered there.
 
 There are two types of data in the storage:
 
 - Objects
 - States
 
-Objects are static description of some data point. States are the dynamic values of data points. So normally for every state there is a object with description. (But not vice versa).
+Objects are static descriptions of some data point. States are the dynamic values of data points. So normally for every state there is a object with description. (But not vice versa).
 
-Objects additionally describes 
-- configuration of hosts, 
-- description of adapters, 
-- configuration of adapter instances, 
-- content of configuration HTML files, 
-- content of WEB files, 
-- enumerations, 
+Objects additionally describe:
+- configuration of hosts 
+- description of adapters 
+- configuration of adapter instances 
+- content of configuration HTML files 
+- content of WEB files 
+- enumerations 
 - users
 - hierarchies of states (channels and devices)
 
@@ -62,7 +62,7 @@ The states can be found on "States"-tab.
 The name of object consists of different parts. Every part is divided by "." from each other. 
 There is a system objects (name starts with _ or "system.") and adapter objects (name starts with _adapterName_).
 
-**Note:** here and forth **adapterName** is the name of adapter that developer wants to create.
+**Note:** here and forth **adapterName** is the name of the adapter that a developer wants to create.
 
 The states can be grouped in channels and the channels in devices. Here is a example of Homematic groups and channels:
 
@@ -74,9 +74,9 @@ The states can be grouped in channels and the channels in devices. Here is a exa
     - hm-rpc.0.IEQ1234567.0.STATE - state
     - hm-rpc.0.IEQ1234567.0.BATTERY - state
 
-The state ID must always start with channel name and channel name with device name. E.g. in the state name **hm-rpc.0.IEQ1234567.0.INFO** - **hm-rpc.0.IEQ1234567.0** is channel name and **hm-rpc.0.IEQ1234567** is device name.
+The state ID must always start with channel name and channel name with device name. E.g. in the state name **hm-rpc.0.IEQ1234567.0.INFO** above, the part **hm-rpc.0.IEQ1234567.0** is the channel name and **hm-rpc.0.IEQ1234567** is the device name.
 
-It is used by build the coordination of device, channels and states in hierarchy.
+It is used to build the coordination of device, channels and states in hierarchy.
 
 **Note:** If adapter is not so complex, the devices and even channels can be omitted. 
 
@@ -102,14 +102,14 @@ All adapter instance object IDs starts with _adapterName.X_, where X is number o
 
 Objects have different [types](https://github.com/ioBroker/ioBroker/blob/master/doc/SCHEMA.md#object-types) for different purposes.
 
-For every adapter (not the instance) following objects will be created automatically:
+For every adapter (not the instance) the following objects will be created automatically:
 
 - system.adapter.adapterName: Description of adapter (like name, version number, ...)
-- adapterName: Object that consists of HTML/JS/CSS files from "www" directory of adapter. This object wil lbe created only if "www" directory is found in adapter package.
+- adapterName: Object that consists of HTML/JS/CSS files from "www" directory of adapter. This object will be created only if "www" directory is found in adapter package.
 - adapterName.admin: Object that consists of HTML/JS/CSS files from "admin" directory of adapter package.
 
 
-For every adapter instance X following objects will be created automatically:
+For every adapter instance 'X', the following objects will be created automatically:
 
 - system.adapter.adapterName.X: configuration of adapter instance
 - system.adapter.adapterName.X.alive: indication if instance alive (send messages every 30 seconds)
@@ -136,7 +136,7 @@ Adapter package must have some mandatory directories and files:
 - io-package.json - mandatory
 - main.js - mandatory (can be adapterName.js)
 
-**Note**: lib/utils.js is common for all adapters file and used to detect the position of js-controller and accordingly path to iobroker.js-controller/lib/adapter.js. Most actual utils.js can be downloaded [here](https://github.com/ioBroker/ioBroker.build/blob/master/adapters/utils.js). _Do not change this file._
+**Note**: lib/utils.js is a common file for all adapters, used to detect the position of js-controller and accordingly path to iobroker.js-controller/lib/adapter.js. Most actual utils.js can be downloaded [here](https://github.com/ioBroker/ioBroker.build/blob/master/adapters/utils.js). _Do not change this file._
 
 ## File naming
 Adapter must must follow some naming convention to be accepted and started by ioBroker controller.
@@ -159,20 +159,20 @@ Most important fields in **common** are:
 - name: mandatory. Name of adapter without "ioBroker.", like adapterName and not "ioBroker.adapterName"
 - version: mandatory. Must be same as in package.json.
 - title: mandatory. Short name of adapter, like "Adapter name"
-- desc: mandatory. Description of adapter. It can be a string like, "This adapter do this and that" or can be an object like: 
+- desc: mandatory. Description of adapter. It can be a string like, "This adapter does this and that" or can be an object like: 
 
 ```
 {
-   "en": "This adapter do this and that",
-   "de": "Dieser Aadpter mach das und jenes",
+   "en": "This adapter does this and that",
+   "de": "Dieser Aadpter macht dies und jenes",
    "ru": "Этот драйвер делает то и это"
 }
 ```
-If no entry exist for current language the description in English will be shown.
+If no entry exists for the current language, the description in english will be shown.
 
-- platform: mandatory. Actual only "Javascript/Node.js" is supported.
-- mode: mandatory. Mode how the adapter must be started.
-- enabled: optional. It can be defined to true so the instance will be activated after addition.
+- platform: mandatory. Actually only "Javascript/Node.js" is supported.
+- mode: mandatory. The mode how the adapter will be started.
+- enabled: optional. When set to true, the instance will be activated after addition.
 - license": license name under what the adapter is licensed;
 - loglevel": initial log level that will be set after creation of instance. Can be "debug", "info", "warn" or "error"
 - readme": link to readme page in internet. Used by admin adapter to show the link if "?" button clicked.
