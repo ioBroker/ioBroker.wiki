@@ -31,6 +31,8 @@ Following commands are possible:
 - [iobroker state get objectId](#iobroker-state-get)
 - [iobroker state getplain objectId](#iobroker-state-getplain)
 - [iobroker state set objectId newValue](#iobroker-state-set)
+- [iobroker state del objectId](#iobroker-state-del)
+- [iobroker message \<adapter\>\[.instanceid\] \<command\> \[\message\]](#iobroker-message)
 - [iobroker setup](#iobroker-state-setplain)
 - [iobroker clean](#iobroker-clean)
 - [iobroker backup](#iobroker-backup)
@@ -353,6 +355,16 @@ Set value of the state. "ack is by default = false.
 ```>iobroker state set adapter.0.states.temperature 28.5 true```
 
 There is no error message if ID is wrong.
+
+## iobroker state del
+Full syntax: ```iobroker state del stateId```
+
+Remove the state.
+
+## iobroker message
+Full syntax: ```iobroker message adapter.instance command message```
+
+Send a message to the given adapter-instance or all instances of the adapter when instance is not set.
 
 ## iobroker clean
 Cleans all settings of ioBroker. **You cannot restore settings if you call this command.**
