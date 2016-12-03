@@ -45,8 +45,11 @@ Following commands are possible:
 - [iobroker deluser \<user\>](#iobroker-deluser)
 - [iobroker passwd \<user\> \[--password pass\]](#iobroker-passwd)
 - [iobroker file read \<toRead\> \[toWrite\]](#iobroker-file-read)
-- [iobroker file write\<toRead\> \<toWrite\>](#iobroker-file-write)
+- [iobroker file write \<toRead\> \<toWrite\>](#iobroker-file-write)
 - [iobroker version \[adapterName\]](#iobroker-version)
+- [iobroker uuid](#iobroker-uuid)
+- [iobroker status](#iobroker-status)
+- [iobroker repo \[repoName\]](#iobroker-repo)
 
 **Note:** there is a parameter ```--timeout 5000```, that can be used with every command. It specifies the timeout in ms for connection to DB.
 
@@ -527,3 +530,17 @@ Version of admin adapter:
 >iobroker admin --version
 1.5.4
 ```
+
+## iobroker uuid
+Show UUID of this ioBroker installation.
+
+```
+>iobroker uuid
+8f73s7c9-2fd6-3066-189a-cccccccccc
+```
+## iobroker status
+If ioBroker runs or not.
+
+## iobroker repo 
+Show configured repositories or select one.
+
