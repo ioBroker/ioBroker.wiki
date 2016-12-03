@@ -544,3 +544,20 @@ If ioBroker runs or not.
 ## iobroker repo 
 Show configured repositories or select one.
 
+```
+C:\ioBroker>ioBroker repo
+default: conf/sources-dist.json
+online: https://raw.githubusercontent.com/ioBroker/ioBroker.js-controller/master/conf/sources-dist.json
+fast: http://download.iobroker.net/sources-dist.json
+
+Active repo: fast
+```
+
+```
+C:\ioBroker>ioBroker repo default
+default: conf/sources-dist.json
+online: https://raw.githubusercontent.com/ioBroker/ioBroker.js-controller/master/conf/sources-dist.json
+fast: http://download.iobroker.net/sources-dist.json
+
+Active repo: default
+```
