@@ -37,6 +37,8 @@ Following commands are possible:
 - [iobroker clean](#iobroker-clean)
 - [iobroker backup](#iobroker-backup)
 - [iobroker host](#iobroker-host)
+- [iobroker host set](#iobroker-host-set)
+- [iobroker host remove](#iobroker-host-remove)
 - [iobroker restore \<backup name or path\>](#iobroker-restore)
 - [iobroker list \<type\> \[pattern\]](#iobroker-list)
 - [iobroker chmod \<mode\> \[pattern\]](#iobroker-chmod)
@@ -414,7 +416,11 @@ To change some specific host name in the DB to the current host name write ```io
 
 To change any host name (must be only single host system, not for multihosts) write ```iobroker host this```.
 
+## iobroker host set
 You can change host name to some specific (not the computer name). For that you must write: ```iobroker host set newHostName``` to rename from actual computer name or previously specified host name.
+
+## iobroker host remove
+To delete host just write  ```iobroker host remove hostNameToRemove```. Please be careful with it.
 
 ## iobroker list
 With this command it is possible to show different types of object and states in ioBroker. Examples:
