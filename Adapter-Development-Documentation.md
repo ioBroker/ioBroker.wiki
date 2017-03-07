@@ -181,6 +181,7 @@ If no entry exists for the current language, the description in english will be 
 - keywords: key words as array to enable search in admin adapter.
 - localLink: link to adapter "www" files (or adapter server). "http://192.168.0.100"
 - type: following types are possible: hardware, social, storage, visual, api, scripting, weather, other, connection.
+- messagebox: optional. Must be set to **true** if adapter should receive system messages.
 
 **Note:** localLink can have special keys, that will be replaced by real values. 
 
