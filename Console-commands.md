@@ -5,7 +5,7 @@ Note: all commands that start with ```iobroker``` can be called from any directo
 
 Following commands are possible:
 
-- [npm install iorboker.adapterName](#npm-install-iorbokeradaptername)
+- [npm install iobroker.adapterName](#npm-install-iobrokeradaptername)
 - [iobroker start](#iobroker-start)
 - [iobroker stop](#iobroker-stop)
 - [iobroker restart](#iobroker-restart)
@@ -55,7 +55,7 @@ Following commands are possible:
 
 **Note:** there is a parameter ```--timeout 5000```, that can be used with every command. It specifies the timeout in ms for connection to DB.
 
-## npm install iorboker.adapterName
+## npm install iobroker.adapterName
 This command must be called from root directory of ioBroker (Normally ```/opt/iobroker``` or ```C:\Program Files\ioBroker```). It uses the npm manager to install or update given adapter or js-controller. It works always, even if the "admin" or "js-controller" have the problems.
 
 Usage examples:
