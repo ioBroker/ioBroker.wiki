@@ -1,3 +1,5 @@
+** Anleitung ist nicht mehr aktuell. Bitte [hier](http://www.iobroker.net/docu/?page_id=5106&lang=de) nachschauen.
+
 # Installation von ioBroker auf verschiedenen Systemen
 **Übersicht:**
 
@@ -5,7 +7,7 @@ Die Installation von ioBroker ist auf verschiedenen Systemen möglich.
 Einzige Voraussetzung ist eine funktionierende Installation von node.js
 
 Daher ist das übliche Vorgehen:
-- Installation von node.js [http://nodejs.org/](http://nodejs.org/)http://nodejs.org/
+- Installation von node.js [https://nodejs.org/](https://nodejs.org/)
 - Erstellen eines Installationsordners für ioBroker.
 - Wechsel dorthin und Aufruf von ```npm install iobroker```
 
@@ -18,7 +20,7 @@ ioBroker wird unter Windows als Windows-Dienst ausgeführt. Damit ist sichergest
 
 ioBroker verwendet Node.js als Plattform und setzt diese voraus. (Download: [http://nodejs.org/download/](http://nodejs.org/download/))
 
-###Automatische Installation
+### Automatische Installation
 
 Am einfachsten kann ioBroker über die **Installationsroutine von Bluefox:** (Download: [ioBrokerInstaller.0.5.0.exe](http://download.iobroker.org/ioBrokerInstaller.0.5.0.exe)) installiert werden.
 
@@ -26,7 +28,7 @@ Die Installationsroutine benötigt eine aktive Internetverbindung. Sie installie
 
 Nach der Installation steht die ioBroker-Administrationsseite unter `http://localhost:8081` zur Verfügung.
 
-###Manuelle Installation
+### Manuelle Installation
 
 Alle Schritte, die von der Installationsroutine der automatischen Installation durchgeführt werden können auch manuell ausgeführt werden:
 
