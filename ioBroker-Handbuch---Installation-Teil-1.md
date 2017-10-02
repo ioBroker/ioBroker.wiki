@@ -1,4 +1,4 @@
-** Anleitung ist nicht mehr aktuell. Bitte [hier](http://www.iobroker.net/docu/?page_id=5106&lang=de) nachschauen.
+**Anleitung ist nicht mehr aktuell. Bitte [hier](http://www.iobroker.net/docu/?page_id=5106&lang=de) nachschauen.**
 
 # Installation von ioBroker auf verschiedenen Systemen
 **Übersicht:**
