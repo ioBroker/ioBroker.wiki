@@ -1,1 +1,1 @@
-das ioBroker-Handbuch befindet sich jetzt [hier](http://www.iobroker.net/?page_id=2279&lang=de)
+das ioBroker-Handbuch befindet sich jetzt [hier](http://www.iobroker.net/docu/?page_id=2279&lang=de)
