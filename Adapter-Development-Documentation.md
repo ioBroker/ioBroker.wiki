@@ -81,12 +81,12 @@ It is used to build the coordination of device, channels and states in hierarchy
 **Note:** If adapter is not so complex, the devices and even channels can be omitted. 
 
 **Adapter** is just the package of files and placed in _node_modules_ directory. 
-For every adapter can be found the description of this adapter in object "_system.adapter.adapterName_". It is just the fields "common" and "native" from the io-package.json file. This entry is created automatically when _iobroker install adapterName_ or _iobroker add adapterName_ called. If the adapter was installed with _npm install iobroker.adapterName_ no entry will be created till first instance creation. But it is not so important. The required for "updates" information will be read from _io-package.json_ directly.
+For every adapter the description of this adapter can be found in object "_system.adapter.adapterName_". It is just the fields "common" and "native" from the io-package.json file. This entry is created automatically when _iobroker install adapterName_ or _iobroker add adapterName_ called. If the adapter was installed with _npm install iobroker.adapterName_ no entry will be created till first instance creation. But it is not so important. The required for "updates" information will be read from _io-package.json_ directly.
 Full list of common settings for adapter can be found [here](https://github.com/ioBroker/ioBroker/blob/master/doc/SCHEMA.md#adapter)
 
-**Instance** is an instance of adapter. Depends on type of adapter it can be created more than one instances, but for some adapters there is no use to create more, e.g. vis or rickshaw and the instances of them can be created only once. This behavior is controlled by flags in _io-package.json_. 
+**Instance** is an instance of adapter. Depending on type of adapter more than one instance can be created , but for some adapters there is no use to create more than one instance. E.g. in case of vis or rickshaw only one instance can be created. This behavior is controlled by flags in _io-package.json_. 
 
-For every created instance can be found the configuration object in the data storage under "_system.adapter.adapterName.X_" ID, where X is the adapter instance number. It contains the settings for this instance of the adapter. Normally it consist of "common" and "native" settings. Common settings are:
+For each instance the configuration object can be found in the data storage under "_system.adapter.adapterName.X_" ID, where X is the adapter instance number. It contains the settings for this instance of the adapter. Normally it consist of "common" and "native" settings. Common settings are:
 
 - enabled: true/false;
 - host: host name where this instance must run;
@@ -94,7 +94,7 @@ For every created instance can be found the configuration object in the data sto
 
 Description can be found [here](https://github.com/ioBroker/ioBroker/blob/master/doc/SCHEMA.md#instance)
 
-"Native" settings consist of **specific** configuration for this adapter, e.g.: IP address of device, device settings and so on.
+"Native" settings consist of **specific** configurations for this adapter, e.g.: IP address of device, device settings and so on.
 
 **Note:** Instances can run on different hosts (in multi-hosts systems) and the adapters can have different version on different hosts.
 
