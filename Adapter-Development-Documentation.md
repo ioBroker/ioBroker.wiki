@@ -55,9 +55,7 @@ Objects additionally describe:
 - users
 - hierarchies of states (channels and devices)
 
-You can explore the objects in admin adapter on the "Objects"-tab. 
-
-The states can be found on "States"-tab.
+You can explore the objects and the current state values in admin adapter on the "Objects"-tab. 
 
 The name of object consists of different parts. Every part is divided by "." from each other. 
 There is a system objects (name starts with _ or "system.") and adapter objects (name starts with _adapterName_).
