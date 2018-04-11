@@ -13,7 +13,7 @@ Following commands are possible:
 - [iobroker start adapterName.instance](#iobroker-start-adapternameinstance)
 - [iobroker stop adapterName.instance](#iobroker-stop-adapternameinstance)
 - [iobroker restart adapterName.instance](#iobroker-restart-adapternameinstance)
-- [iobroker add adapterName \[--enabled\] \[--host \<host\>\] \[--port \<port\>\]](#)
+- [iobroker add adapterName \[--enabled\] \[--host \<host\>\] \[--port \<port\>\]](#iobroker-add-adaptername)
 - [iobroker install adapterName](#iobroker-install-adaptername)
 - [iobroker upload adapterName](#iobroker-upload-adaptername)
 - [iobroker setup](#iobroker-setup)
@@ -87,8 +87,10 @@ Stops the iobroker if it runs as a daemon. If the ioBroker not started you will 
 ## iobroker restart
 Just the stop and start commands together. See above.
 
-##iobroker isrun
+## iobroker isrun
 Returns the actual status of ioBroker. Is it started or not. If ioBroker is not started the return code is 100.
+
+Same as ```iobroker status```.
 
 ## iobroker start adapterName.instance
 You can start the specified adapter from console. It will automatically enabled and started.
@@ -113,11 +115,11 @@ Usage:
 
 - ```iobroker stop email.0``` - enables and starts adapter instance ioBroker.email.0
 
-##iobroker restart adapterName.instance
+## iobroker restart adapterName.instance
 Just restarts the specified adapter. If it was disabled it will be enabled.
 
 ## iobroker add adapterName
-Full syntax is ```iobroker add adapterName [--enabled] [--host \<host\>] [--port \<port\>]```
+Full syntax is ```iobroker add adapterName [desiredInstanceNumber] [--enabled] [--host \<host\>] [--port \<port\>]```
 
 Installs if not installed and creates the instance of specified adapter. If instance of adapter yet exists the next instance number will be used.
 
@@ -126,6 +128,7 @@ There are some additional parameters:
 - enabled: Adapter instance will be automatically enabled after creation, elsewise the adapter predefined value will be use for that. 
 - host: Host name where the adapter instance must be created. You can get the list of host with ```iobroker list hosts``` command.(Not yet implemented)
 - port: if adapter has settings native.port it will be set to desired value after installation.
+- desiredInstanceNumber: you can specify the desired instance number.
 
 Usage:
 - ```iobroker add dwd``` - Install and create instance of dwd adapter. 
