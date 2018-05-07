@@ -52,6 +52,7 @@ Following commands are possible:
 - [iobroker uuid](#iobroker-uuid)
 - [iobroker status](#iobroker-status)
 - [iobroker repo \[repoName\]](#iobroker-repo)
+- [iobroker info](#iobroker-info)
 
 **Note:** there is a parameter ```--timeout 5000```, that can be used with every command. It specifies the timeout in ms for connection to DB.
 
@@ -570,3 +571,22 @@ fast: http://download.iobroker.net/sources-dist.json
 
 Active repo: default
 ```
+
+## iobroker info
+Collect information about this host.
+
+```
+Platform       : Windows
+Architecture   : x64
+CPUs           : 4
+Speed          : 2496 MHz
+Model          : Intel(R) Core(TM) i7-7660U CPU @ 2.50GHz
+RAM            : 15.9 GB
+System uptime  : 13d. 13:18:04
+Node.js        : v8.11.1
+adapters count : 176
+Disk size      : 949.9 GiB
+Disk free      : 813.3 GiB
+NPM            : v5.8.0
+```
+ 
