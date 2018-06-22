@@ -30,6 +30,7 @@ Following commands are possible:
 - [iobroker set \<instance\> \[settings\]](#iobroker-set)
 - [iobroker state get objectId](#iobroker-state-get)
 - [iobroker state getplain objectId](#iobroker-state-getplain)
+- [iobroker state getvalue objectId](#iobroker-state-getvalue)
 - [iobroker state set objectId newValue](#iobroker-state-set)
 - [iobroker state del objectId](#iobroker-state-del)
 - [iobroker message \<adapter\>\[.instanceid\] \<command\> \[\message\]](#iobroker-message)
@@ -340,7 +341,18 @@ Read JSON value of the state:
 {"val":496,"ack":true,"ts":1425925626,"from":"system.adapter.admin.0","lc":1425925626}
 ```
 
-You can use "--pretty" flag to format the output.
+You can use "--pretty" flag to format the output:
+
+```
+>./iobroker state get system.adapter.admin.0.uptime --pretty
+{
+  "val": 496,
+  "ack": true,
+  "ts": 1425925626,
+  "from": "system.adapter.admin.0",
+  "lc": 1425925626
+}
+```
 
 ## iobroker state getplain
 Full syntax: ```iobroker state getplain stateId```
@@ -353,6 +365,14 @@ true
 system.adapter.admin.0
 1425925701
 1425925701
+```
+## iobroker state getvalue
+Full syntax: ```iobroker state getvalue stateId```
+
+Read plain value of the state as a list attributes:
+```
+>./iobroker state getvalue system.adapter.admin.0.uptime
+571
 ```
 ## iobroker state set
 Full syntax: ```iobroker state set stateId newValue ack```
