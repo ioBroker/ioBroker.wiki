@@ -301,7 +301,7 @@ ID can be a pattern with '\*'. '\*' can be only at the end of pattern.
 ## iobroker object chown
 Format: ```iobroker object chown <user> <group> <id>```
 
-ID can be a pattern with '*'. '*' can be only at the end of pattern.
+ID can be a pattern with '\*'. '\*' can be only at the end of pattern.
 
 ## iobroker object list
 Format: ```iobroker object list <id>```
@@ -322,7 +322,7 @@ rw-r--r-- rw-r--r--          admin  administrator system.adapter.admin.0.alive
 rw-r--r--                    admin  administrator system.adapter.admin.0
 ```
 
-ID can be a pattern with '*'. '*' can be only at the end of pattern.
+ID can be a pattern with '\*'. '\*' can be only at the end of pattern.
 
 ## iobroker set
 Full syntax: ```iobroker set <instance> [--port value] [--enabled true|false] [--ip address] [--auth true|false] [--ssl true|false] [—-ttl value]```
