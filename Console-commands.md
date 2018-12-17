@@ -296,7 +296,7 @@ C:\pWork>iobroker object get system.adapter.admin.0.uptime
 ## iobroker object chmod
 Format: ```iobroker object chmod <object-mode> [state-mode] <id>```
 
-ID can be a pattern with '*'. '*' can be only at the end of pattern.
+ID can be a pattern with '\*'. '\*' can be only at the end of pattern.
 
 ## iobroker object chown
 Format: ```iobroker object chown <user> <group> <id>```
