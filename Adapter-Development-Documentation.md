@@ -622,6 +622,8 @@ State is a javascript object with following attributes:
 - **schedule** - is started by schedule found in system.adapter.<adapter-name>.<instance-number>.common.schedule - reacts on changes of .schedule by rescheduling with new state
 - **once** - this adapter will be started every time the system.adapter.<adapter-name>.<instance-number> object changed. **It will not be restarted after termination.**
 
+If you change the mode of a adapter after release, you need to remove all instances and add them again after the update. If you want to handle this automatically in your adapter, look at this as an example: https://github.com/Apollon77/ioBroker.nut/blob/master/nut.js#L95
+
 Normally adapters should use mode **daemon**.  
 
 If adapter just checks something every X minutes it should use mode "schedule" and define cron schedule in common.schedule (e.g. "1 * * * *" - every hour)
