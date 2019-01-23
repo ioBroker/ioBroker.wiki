@@ -14,7 +14,7 @@ https://github.com/nodejs/Release
 1. **Install needed build tools**: Make sure to also install additional libraries: sudo apt-get install -y build-essential libavahi-compat-libdnssd-dev libudev-dev libpam0g-dev
 
 ### Installing ioBroker
-Please open a SSH shell. You do not need to use a root shell to install ioBroker. If you have a normal unprivilidged user you should start the installation with this user. 
+Please open a SSH shell. You do not need to use a root shell to install ioBroker. If a normal unprivilidged user exists you should start the installation with this user. 
 
 Then execute
 
