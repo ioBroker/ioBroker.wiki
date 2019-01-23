@@ -1,6 +1,7 @@
 # [Home](https://github.com/ioBroker/ioBroker/wiki/)
 ***
 * [Home - English](Home-\(English\))
+     * [Installation Guide](Installation)
      * [Development: Installation and setup](Installation,-setup-and-first-steps-with-an-ioBroker-Development-Environment)
           - [WebStorm](Installation,-setup-and-first-steps-with-an-ioBroker-Development-Environment#download-and-install-webstorm-on-ubuntu-1404)
           - [ioBroker Sources](Installation,-setup-and-first-steps-with-an-ioBroker-Development-Environment#download-of-the-newest-iobroker-sources-and-import-into-a-webstorm-project)
