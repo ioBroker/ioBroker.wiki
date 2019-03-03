@@ -42,6 +42,20 @@ https://github.com/ioBroker/ioBroker/wiki/Console-commands
 ### Detailed Guide
 * German: http://www.iobroker.net/docu/?page_id=8323&lang=de
 
+### Update Installation (Permissions, Access Rights, ...)
+The installation as described above takes also care of setting correct permissions and access rights to files and also about special requirements. The installation logic will be enhances as soon as needed because additional requirements are added.
+
+The version of your installation is included in a file called INSTALLER_INFO.txt in your ioBroker installation directory. You can always check in https://github.com/ioBroker/ioBroker/blob/master/CHANGELOG_INSTALLER_LINUX.md what was updated after you installed ioBroker.
+
+For older installations or to update your installation to the latest installation version we have created a installation fixer script that is capable to update all installations to the same level.
+The changelog of this fixer can be found at https://github.com/ioBroker/ioBroker/blob/master/CHANGELOG_FIXER_LINUX.md
+
+Running the Installation fixer is as easy as installing. Simply execute
+
+`curl -sL https://raw.githubusercontent.com/ioBroker/ioBroker/stable-installer/fix_installation.sh | bash -`
+
+and follow the instructions. You need to stop ioBroker before running the script.
+
 ## Windows
 
 ### Installation
