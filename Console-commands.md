@@ -1,4 +1,7 @@
+***Deprecated***
+
 **The new place for this document is https://github.com/ioBroker/ioBroker.docs/tree/master/docs/en/config/cli.md**
+
 # Console commands for ioBroker
 There is a possibility to do some operations like start, stop or update over console (windows and linux). Here is the description of them. 
 
