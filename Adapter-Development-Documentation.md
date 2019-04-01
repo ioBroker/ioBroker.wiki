@@ -1,3 +1,7 @@
+***Deprecated***
+
+**New file could be found here https://github.com/ioBroker/ioBroker.docs/blob/master/docs/en/dev/adapterdev.md**
+
 # Guide for adapter developers (javascript/NodeJS)
 
 ## Content
