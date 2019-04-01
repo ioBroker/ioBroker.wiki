@@ -1,3 +1,6 @@
+***Deprecated***
+
+**The document is now here https://github.com/ioBroker/ioBroker.docs/tree/master/docs/en/dev/adaptervis.md**
 # Purpose of this document
 
 # Preparations
