@@ -14,7 +14,7 @@ Please open a SSH shell. You do not need to use a root shell to install ioBroker
 
 Then execute
 
-`curl -sL https://raw.githubusercontent.com/ioBroker/ioBroker/stable-installer/installer.sh | bash -`
+`curl -sL https://iobroker.net/install.sh | bash -`
 
 This will install ioBroker in 4 steps and show its progress:
 * Creating ioBroker directory (1/4)
