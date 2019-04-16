@@ -69,4 +69,4 @@ and follow the instructions on screen.
 
 ### Detailed Guide
 
-* German: https://iobroker.github.io/ioBroker.docs/#/install/windows
+* German: https://github.com/ioBroker/ioBroker.docs/blob/master/docs/de/install/windows.md
