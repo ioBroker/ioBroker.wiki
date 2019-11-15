@@ -1,6 +1,6 @@
-**!!! Anleitung ist nicht mehr aktuell. Bitte [hier](http://www.iobroker.net/docu/?page_id=5106&lang=de) nachschauen.**
+#  **!!! Anleitung ist nicht mehr aktuell. Bitte [hier](https://forum.iobroker.net/topic/22866/aufruf-iobroker-f%C3%BCr-windows-version-1-5-11) nachschauen.**
 
-# Installation von ioBroker auf verschiedenen Systemen
+## Installation von ioBroker auf verschiedenen Systemen
 **Übersicht:**
 
 Die Installation von ioBroker ist auf verschiedenen Systemen möglich.
