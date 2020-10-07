@@ -3,51 +3,38 @@ On this page we will show how to install and setup an ioBroker development envir
 Feel free to extend the following information.
 
 
-### Download and install WebStorm on Ubuntu 14.04
+### Download and install WebStorm on Ubuntu (>= 17.04)
 
-Goto the the Webpage from [jetBrains](https://www.jetbrains.com/webstorm/download/) and download WebStorm for your OS. We will focus on Ubuntu 14.04.
-Go to the download directory and move the file to /opt directory with "mv WebStorm-9.0.3.tar.gz /opt/". Unzip/untar it "tar xvzf WebStorm-9.0.3.tar.gz. Open the  "WebStorm-139.1112/bin" and type "./webstorm.sh". Maybe you have to install the Java JDK...
-
-**Install Java JDK:**
-
-1. sudo apt-add-repository ppa:webupd8team/java
-1. sudo apt-get update
-1. sudo apt-get install oracle-java8-installer
-
+Install WebStorm from the Ubuntu Software Store Applikation or any other prefered Web Editor.
 
 **Install NodeJS:**
 
-1. sudo apt-get install nodejs (don't do a "sudo apt-get install node" because node is not nodejs)
-1. Create an alias "node" with the help of "sudo ln -s /usr/bin/nodejs /usr/bin/node"
-
+1. sudo apt install nodejs (don't do a "sudo apt-get install node" because node is not nodejs)
 
 **Install NPM:**
 
-1. sudo apt-get install npm
+1. sudo apt install npm
 
+**Install curl:**
 
+1. sudo apt install curl
 
 
 ### Download of the newest ioBroker Sources and import into a WebStorm Project
 
 1. Open a terminal and go to the /opt directory.
-1. Create a new directory with "mkdir iobroker" and then execute "cd iobroker"
-1. Install iobroker with "npm install iobroker"
-1. Test it with "cd  node_modules/iobroker.js-controller/" and type "chmod +x iobroker" and later "node controller.js"
+1. Create a new directory with "mkdir iobroker" and then execute "cd iobroker" (Change the folder permissions if needed)
+1. Install iobroker with "curl -sL https://iobroker.net/install.sh | bash -"
 1. Open your Browser with "http://localhost:8081" you should see the ioBroker welcome screen.
 ![](https://github.com/sthufnagl/iobrokerWiki/blob/master/images/WelcomeScreen.png)
 1. Go to the terminal window and type "ctrl + c" to interupt iobroker
 
 
-
 ### Config WebStorm to run and debug the ioBroker
 
 1. Open WebStorm with "./webstorm.sh" 
-1. Click File->"New Project from existing files..."
-1. Select the following...
-1. ![](https://github.com/sthufnagl/iobrokerWiki/blob/master/images/CreateNewProject01.png)
-1. Choose your ioBroker directory...(right mouse click on directory to set the project root)
-1. ![](https://github.com/sthufnagl/iobrokerWiki/blob/master/images/CNP03.png)
+1. Click File->"New Project"
+1. Select a Node.js Project - Location is /opt/iobroker/ (node interpreter and Package manager should be correct)
 1. Your new WebStorm- project should look like this...
 1. ![test](https://github.com/sthufnagl/iobrokerWiki/blob/master/images/NewProject01.png)
 
