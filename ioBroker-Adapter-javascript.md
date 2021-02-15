@@ -7,6 +7,7 @@ der javascript-Adapter dient dazu komfortabel Skripte zu erstellen, editieren un
 ![ioBroker_adapter_javascript_konfig.jpg](https://github.com/Homoran/ioBroker_Wiki/blob/master/ioBroker_adapter_javascript_konfig.jpg)
 
 Die eigentliche Konfiguration besteht nur aus der Eingabe der Koordinaten, die für diverse Berechnungen benutzt werden sollen.
+Diese Einstellungen werden nicht aus den allgemeinen Einstellungen des ioBrokers übernommen und müssen hier nochmal eingetragen werden. 
 
 Um diese zu erhalten kann man u.a. google maps ziemlich weit aufzoomen und an der gewünschten Stelle anklicken. 
 
