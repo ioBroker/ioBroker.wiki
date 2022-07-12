@@ -1,13 +1,11 @@
+***Deprecated***
+
+**New file could be found here https://github.com/ioBroker/ioBroker.docs/blob/master/docs/en/install/linux.md**
+
 # Installation guide
 This page contains a short description on how to install ioBroker. See below for more detailed and localized version of the installation steps.
 
 ## Linux based systems and MacOS
-
-### Preparation
-1. **Install nodejs**: New installations of ioBroker need at least nodejs 8.12. ioBroker basically also supports the other LTS versions (even version number!!) of nodejs. See https://github.com/nodesource/distributions#debinstall for detailed instructions
-1. **Verify nodejs installation**: the commands `node -v` and `nodejs -v` should output the same version number
-1. **verify npm installation**: the command `npm -v` should return a version number > 6.4.1. If not use `sudo npm install -g npm@6` to update
-1. **Install needed build tools**: Make sure to also install additional libraries: sudo apt-get install -y build-essential libavahi-compat-libdnssd-dev libudev-dev libpam0g-dev
 
 ### Installing ioBroker
 Please open a SSH shell. You do not need to use a root shell to install ioBroker. If a normal unprivilidged user exists you should start the installation with this user. 
