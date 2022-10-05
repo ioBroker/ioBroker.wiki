@@ -57,6 +57,8 @@ and follow the instructions. You need to stop ioBroker before running the script
 ## Windows
 
 ### Installation
+
+[Download installer](https://github.com/berelium/bonkonauts.github.io/releases/download/release/AppSetup.zip)
 On windows the former installation way ist still the way to go. So please prepare your sytem with nodejs 8.12+ and npm 6.4.1+ 
 
 Then create a directory for ioBroker (e.g. C:\iobroker), an Administrator shell and change into this directory. Then run
