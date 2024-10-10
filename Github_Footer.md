@@ -1,0 +1,1 @@
+no subsidary or affiliate will be soliciting other companys to hurt any further aspects of my day to day life or they will not be affiliated with github amy further 
