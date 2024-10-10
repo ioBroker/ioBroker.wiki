@@ -1,1 +1,2 @@
-no subsidary or affiliate will be soliciting other companys to hurt any further aspects of my day to day life or they will not be affiliated with github amy further 
+
+i am the owner of the company and all rights are reserved for ai and copilet and all previous projects as its my domain you are using any further abuse will be prosecuted 
